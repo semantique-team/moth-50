@@ -58,9 +58,14 @@ before comparing across revisions.
 
 ## Release assets
 
-The decoder LM and the reference graph are not rebuilt: they are Moth 0.8.1's
-published files, pinned in `data/sources.lock.json` by Hugging Face revision,
-size and sha256, together with the Silero VAD graphs:
+These are the **baseline** pins used by the E-002/E-003 readouts. The shipped
+`0.9.8-e023-r1` product uses its own graph (`85abd830…`) and the E-034c LM
+(`7a4332f1…`), documented in `MODEL_CARD.md`; it does not use the A3 baseline
+LM below.
+
+The baseline decoder LM and reference graph are not rebuilt: they are Moth
+0.8.1's published files, pinned in `data/sources.lock.json` by Hugging Face
+revision, size and sha256, together with the Silero VAD graphs:
 
 ```bash
 python tools/release_assets.py fetch    # into data/raw/moth-0.8.1/ and data/raw/silero-vad/

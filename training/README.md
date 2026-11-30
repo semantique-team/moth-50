@@ -1,8 +1,10 @@
 # MOTH-50 trainer
 
-This is the first port of the Moth training path. It reuses Moth's model,
-tokenizer, mel cache, collate, duration batching and evaluator, but owns the
-loop and the MOTH-50 settings:
+This is the trainer used for the E-003 screen and the E-005, E-011, E-023 and
+E-027 runs. The model line is closed (D36); the configs and commands remain
+here so the recipe is reproducible. It reuses Moth's model, tokenizer, mel
+cache, collate, duration batching and evaluator, but owns the loop and the
+MOTH-50 settings:
 
 - `EncoderConfig` is explicit (`base` by default); a base run cannot silently
   become Whisper-tiny;

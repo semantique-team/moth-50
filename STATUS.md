@@ -103,8 +103,9 @@ running, and the exact next commands. Update it at the end of each session.
   **P0 (cross-machine parity) passed** byte-identical; **P1 merged** the frontier
   branch (D24); **P2 found the S1-dev leak** and built E-034c. No training starts
   without an explicit go-ahead. E-027 ran and tied, so **the model line is
-  closed (D36)**; E-008 and the model card are done. The only open work is the
-  D37 repackaging on the Mac (see *Next steps*).
+  closed (D36)**; E-008, the model card, the D37 repackaging and the two
+  publication steps are done. Nothing is being trained and no experiment is
+  planned.
 - **Review 2026-11-21 (proposed):** `docs/review-2026-11-21.md`. dev-macro is
   the wrong ranking target; the LM is the lever and C no longer fits next to the
   E-034 LM; the E-011 ETA loss looks recipe-level. Procedure P0–P11: cross-machine
@@ -428,7 +429,8 @@ The CV 27.0 Italian archive is pinned in `data/sources.lock.json` (sha256
 
 ## Docs map
 
-- `README.md` — project goal and current decisions.
+- `README.md` — project overview, final results, package and usage, architecture,
+  training data and reproduction.
 - `MODEL_CARD.md` — evidence boundary, training data, evaluation, known
   weaknesses, provenance and licences for `0.9.8-e023-r1`.
 - `docs/decisions.md` — D1–D37, including checkpointing (D15), init (D16),
