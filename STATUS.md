@@ -3,6 +3,43 @@
 This is the first file to read when resuming. It records what is done, what is
 running, and the exact next commands. Update it at the end of each session.
 
+## Latest session — 2026-12-08: paper, public release, E-028
+
+**The paper is written and the repository is public-ready (D38, D39).** `paper/`
+holds the arxiv-style preprint (`main.tex`, generated figures, generated E-028
+baseline table, `main.pdf`), `CITATION.cff` and `.zenodo.json` are added, and
+the README now links the preprint and follows the Moth-20 README structure
+(What it does / What it does not do / Using it / Layout / Reproducing /
+Provenance). The CC-BY-NC-4.0 CS-FLEURS-READ set is labelled explicitly in
+`MODEL_CARD.md`, `README.md`, `NOTICE` and the paper; its 176-row manifest is
+gitignored, rebuilt by `tools/build_cs_fleurs_manifest.py`, and **purged from
+the git history** (a pre-rewrite bundle is kept in the session scratch dir).
+**E-028** (new, report-only) runs Whisper large-v3-turbo, Parakeet-TDT-0.6B-v3
+and Canary-1B-v2 on the same manifests (T-600, S1-dev, FLEURS-IT/EN,
+CS-FLEURS-READ) and scores them with the same normalizer and ETA definition;
+`tools/e028_baselines.py`, `tools/e028_table.py`, `runs/E-028/`. The owner
+declined the report-only ceiling read; no new ablation was run (D34). Nothing
+is training. The model line is still closed; the remaining external step is the
+arXiv submission (author/venue confirmation in `paper/README.md`).
+
+### E-028 result (2026-12-08)
+
+All 14 baseline runs finished with 0 errors; `runs/E-028/RESULT.md` has the
+tables. On T-600 Parakeet and Whisper (both modes) tie MOTH-50 on WER (paired
+CIs contain zero), Whisper auto is ahead on ETA (+6.62 pp [+2.91, +10.13]), and
+forced-Italian Canary is clearly worse (+5.65 pp WER, −21.67 pp ETA). On every
+external set (FLEURS-IT/EN, CS-FLEURS) the frontier systems are 8–25 pp better
+in WER with intervals far from zero. MOTH-50 is best only on Italianised terms,
+brand names and acronym ETA (descriptive, 60–100 clips per category). The
+scorer re-scores MOTH-50 from its own hypotheses and reproduces the published
+numbers exactly. Forced-Italian Whisper/Canary translate English-only clips.
+Canary needed an ephemeral `--with librosa` overlay (no lockfile change).
+
+**Remaining:** commit, history purge of `data/manifests/cs-fleurs-read.jsonl`
+(owner approved the force-push 2026-12-08; validated in a scratch clone: 0 blobs
+remain, tag repoints), force-push `main` + tag, verify the blob is gone, then the
+arXiv submission (author/venue confirmation in `paper/README.md`).
+
 - **Remote:** `semantique-team/moth-50`, branch `main`
 - **Current product (D27, 2026-11-23; D37 repackaging done 2026-11-26):
   E-023 R1 seed 0 acoustic + E-034c LM.** Package **49,204,097 B**
@@ -197,6 +234,8 @@ running, and the exact next commands. Update it at the end of each session.
 | E-026 realistic glossary | **done, not exposed (D35)**: 12 cal decodes; A500 harmless at every bonus (WER +0.00…+0.09 pp, CIs never entirely above zero); b\*=5.0, B50 cal **11.1012/80.9272** vs 12.8917/75.6291 (WER −1.7905, ETA +5.2980); S1-dev veto **fails**: WER +0.1315 pp [+0.0283, +0.2597] | `experiments/E-026-e022-glossary.md`, `runs/E-026/RESULT.md` |
 | P3 FLEURS | **done, report-only**: IT **14.8238 %** (−5.3383 pp vs 0.8.1, CI excludes 0), EN **30.2675 %** (−19.5401 pp); FLEURS-IT meets ≤18 % | `runs/E-004/fleurs-RESULT.md` |
 | E-017 R-S1-cal | **done, frozen**: 400 cues reviewed; 400/400 takes, 16.95 min, 19 retakes; raw +16.58 dB vs S1-dev, fixed −16.58 dB copies, 0 clipped after; manifest `split: dev`, 1 shard 0 errors; E-002 §8 written; control E-005 + E-034c **13.9212 % WER / 75.6291 % ETA**; no R1 readout | `../moth-cs-dataset/text-2026-11-cal/`, `manifests/R-S1-cal.jsonl`, `data/shards/s1-cal`, `runs/E-017/` |
+| E-028 frontier baselines | **done, report-only (D39)**: Whisper large-v3-turbo (it/auto), Parakeet-TDT-0.6B-v3 and Canary-1B-v2 on T-600, S1-dev, FLEURS-IT/EN and CS-FLEURS-READ; same normalizer and ETA definition; generated paper table | `experiments/E-028-paper-baselines.md`, `runs/E-028/RESULT.md`, `tools/e028_baselines.py`, `tools/e028_score.py`, `tools/e028_table.py` |
+| Paper (D39) | **done**: arxiv-style preprint, generated figures and baseline table, `main.pdf`; `CITATION.cff` and `.zenodo.json`; public-repo README and NC labelling | `paper/`, `CITATION.cff`, `.zenodo.json` |
 
 The pre-A3 artifacts (`readout.json`, `readout-int8.json`, `release/`,
 `browser-run.json`) are kept for the erratum; they are **not** the final numbers.
@@ -248,9 +287,11 @@ What was run on the training Mac on 2026-11-26:
    GitHub Release with `docs/releases/0.9.8-e023-r1.md`, no binary assets
    (the model is on Hugging Face).
 
-**Still an owner decision, not for the agent:** whether to purge the CS-FLEURS
-transcripts from the git history of `2836a1e` (matters only if the repository is
-or becomes public).
+**Resolved 2026-12-08 (D38):** the CS-FLEURS transcripts were purged from the
+git history of `2836a1e` and its descendants; the repository is public, the
+manifest is rebuilt from the pinned download, and the set is labelled
+CC-BY-NC-4.0 test-only in the model card, README, NOTICE and paper. The paper
+is drafted (D39); the only remaining external step is the arXiv submission.
 
 ### Product and closed work
 
@@ -429,6 +470,11 @@ The CV 27.0 Italian archive is pinned in `data/sources.lock.json` (sha256
 
 ## Docs map
 
+- `paper/` — the arxiv-style preprint (`main.tex`, `main.pdf`, `README.md`,
+  generated figures and `tables/baselines.tex`); build with
+  `cd paper && tectonic -X compile main.tex`.
+- `runs/E-028/RESULT.md` — frontier baselines on the same evaluation sets
+  (report-only; Whisper large-v3-turbo, Parakeet, Canary).
 - `README.md` — project overview, final results, package and usage, architecture,
   training data and reproduction.
 - `MODEL_CARD.md` — evidence boundary, training data, evaluation, known

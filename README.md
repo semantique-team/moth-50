@@ -30,6 +30,10 @@ Web / WASM. Encoder-only CTC, record-then-transcribe: not streaming and not an L
 [Release notes](docs/releases/0.9.8-e023-r1.md) ·
 [Experiment ledger](experiments/README.md)
 
+For reproducible research: the preprint draft is [`paper/main.pdf`](paper/main.pdf)
+([LaTeX source and figures](paper/)), the citation is [`CITATION.cff`](CITATION.cff),
+and the per-utterance hypotheses behind every number are in `runs/`.
+
 ## What it does
 
 Italian sentences with English words and phrases inside them — *"ho spostato il meeting a
@@ -49,7 +53,7 @@ top-k 10, LM weight 0.55, token bonus 2.7.
 | T-600, S3 (never trained) | 200 | 13.37 % | 75.77 % | repeatedly evaluated |
 | FLEURS-IT test (filtered) | 697 | **11.83 %** | — | report-only, read once |
 | FLEURS-EN test (filtered) | 525 | **28.20 %** | — | report-only, read once |
-| CS-FLEURS-READ IT–EN | 176 | **34.81 %** [32.89–36.81] | — | external, one speaker, read once |
+| CS-FLEURS-READ IT–EN | 176 | **34.81 %** [32.89–36.81] | — | external, one speaker, read once; **CC-BY-NC-4.0, test-only, not redistributed** |
 
 On the same repeated T-600, Moth-20 (`moth-stt` 0.8.1) scores 24.08 / 55.23, with FLEURS-IT
 20.16 and FLEURS-EN 49.81. T-600 is a **comparability guard, not an untouched test**; S3 was
@@ -75,8 +79,10 @@ segmentation rule.
   trained on but has been evaluated repeatedly. Do not claim unseen-speaker generalisation
   beyond FLEURS/CS-FLEURS.
 - **One external mixed speaker.** CS-FLEURS-READ is 176 utterances from one speaker; it is a
-  single point, not a speaker range. The model is not validated on spontaneous or overlapping
-  speech, far-field audio, strong non-Italian accents, children or unseen dialects.
+  single point, not a speaker range. It is **CC-BY-NC-4.0, test-only and never training data**; the
+  transcripts are not redistributed (the manifest is rebuilt from the pinned download and was
+  purged from the git history on 2026-12-08). The model is not validated on spontaneous or
+  overlapping speech, far-field audio, strong non-Italian accents, children or unseen dialects.
 - **30 s maximum per recording** and no streaming. Do not use it for safety-critical, medical,
   legal or financial decisions without human review.
 
@@ -179,13 +185,14 @@ The recorded dataset is [`semantique-team/moth-cs`](https://huggingface.co/datas
 The decisions, gates and full history are in [`STATUS.md`](STATUS.md),
 [`docs/decisions.md`](docs/decisions.md) and the per-run `RESULT.md` files.
 
-## Repository layout
+## Layout
 
 | Path | What |
 |---|---|
 | `STATUS.md` | session handoff: what is done, what is running, exact next commands |
 | `MODEL_CARD.md` | evidence boundary, training data, evaluation, weaknesses, provenance, licences |
-| `docs/decisions.md` | D1–D37 |
+| `paper/` | preprint source (`main.tex`), generated figures and the built `main.pdf` |
+| `docs/decisions.md` | D1–D39 |
 | `experiments/` | E-001–E-027 pre-registrations, gates and the experiment ledger |
 | `runs/` | one directory per experiment: configs, logs, metrics, hypotheses, release and browser records |
 | `training/` | trainer, configs, data build, initialization and resume |
@@ -194,7 +201,7 @@ The decisions, gates and full history are in [`STATUS.md`](STATUS.md),
 | `vendor/moth-stt-web/` | browser runtime at upstream `0e15442` + the one-file patch |
 | `data/` | dataset pins, manifests, tokenizer and source lock |
 
-## Reproducing and checking
+## Reproducing
 
 ```bash
 uv sync --frozen
@@ -222,11 +229,14 @@ evidence boundary.
 
 ## Licence and provenance
 
-Code, weights and the release package are Apache-2.0. The Whisper-base encoder is MIT, Silero
-VAD is MIT, and the training data is CC0 / CC-BY-4.0 as listed above. CS-FLEURS and SwitchLingua
-are CC-BY-NC and test-only; they are not in training and are not redistributed. No voice cloning
-of S1/S2/S3 was used, and no commercial-API output was used for labels, text or LM data. The
-repository attribution is in [`NOTICE`](NOTICE); the release package carries its own NOTICE.
+Code, weights and the release package are Apache-2.0; the paper source is Apache-2.0 and uses the
+MIT-licensed arxiv-style template. The Whisper-base encoder is MIT, Silero VAD is MIT, and the
+training data is CC0 / CC-BY-4.0 as listed above. CS-FLEURS and SwitchLingua are CC-BY-NC and
+test-only; they are not in training and are not redistributed. CS-FLEURS transcripts were purged
+from the git history on 2026-12-08; the manifest is rebuilt from the pinned download by
+`tools/build_cs_fleurs_manifest.py`. No voice cloning of S1/S2/S3 was used, and no commercial-API
+output was used for labels, text or LM data. The repository attribution is in [`NOTICE`](NOTICE);
+the release package carries its own NOTICE.
 
 Published at <https://huggingface.co/semantique-team/moth-50>, with the live demo at
 <https://semantique-team-moth-50-demo.static.hf.space> and release notes at

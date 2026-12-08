@@ -14,6 +14,10 @@ The Moth model and paper are:
   https://huggingface.co/semantique-team/moth-stt
   https://github.com/semantique-team/moth-stt
 
+The MOTH-50 paper is:
+  paper/main.pdf (LaTeX source in paper/)
+  https://github.com/semantique-team/moth-50
+
 No dataset audio or model weights are included in this folder.
 
 vendor/moth-stt/assets/mel_filters.bin is Whisper's 80-bin mel filterbank from
@@ -65,8 +69,11 @@ LM/decoder piece IDs (sha256 `d6e1054e9273915db4e706898286f90d4b97e6b703386ed8b8
 - E-027 rendered training audio with Kokoro-82M (Apache-2.0) and Piper
   `it_IT-paola-medium` / `it_IT-serena-medium` (MIT; data CC0 and CC-BY 4.0 as
   below). The audio is not in the repository and not in any shipped model (D36).
-- CS-FLEURS transcripts are not in the repository (gitignored, D37); only
-  MOTH-50's own hypotheses on that audio are (`runs/E-008/`).
+- CS-FLEURS is CC-BY-NC-4.0 and test-only. Its 176 transcripts are not
+  redistributed: the manifest is gitignored, is rebuilt from the pinned download
+  by `tools/build_cs_fleurs_manifest.py`, and was purged from the git history on
+  2026-12-08. Only MOTH-50's own hypotheses on that audio are retained
+  (`runs/E-008/`). SwitchLingua is likewise CC-BY-NC-4.0 and was not used.
 
 ## Planned data and TTS sources (the 2026-11-17 plan, kept for reference)
 

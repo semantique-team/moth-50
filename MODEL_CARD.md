@@ -118,12 +118,21 @@ Paired CIs are 95 % utterance bootstrap, 1,000 resamples.
 | T-600, S3 (never trained) | 200 | 13.3731 % | 75.7746 % | repeatedly evaluated |
 | FLEURS-IT test (filtered) | 697 | **11.8304 %** | — | once, report-only |
 | FLEURS-EN test (filtered) | 525 | **28.1955 %** | — | once, report-only |
-| CS-FLEURS-READ IT–EN | 176 | **34.8085 %** [32.89–36.81] | — | once, external, one speaker |
+| CS-FLEURS-READ IT–EN | 176 | **34.8085 %** [32.89–36.81] | — | once, external, one speaker; CC-BY-NC-4.0, test-only |
 
 The T-600 number is a **declared repeated read** (the set was read in E-004 and
 E-023); S3 is held out from training but has been evaluated repeatedly and is
 not a fresh holdout. FLEURS and CS-FLEURS were read once, report-only, and were
-never used to select anything. CS-FLEURS-READ is CC-BY-NC and test-only.
+never used to select anything.
+
+**External test-set labelling.** CS-FLEURS-READ is **CC-BY-NC-4.0
+(non-commercial), test-only**: it is not training data, it is not used to rank
+the model, and its transcripts are **not redistributed** with this model or
+repository. The 176-row evaluation manifest is rebuilt from the pinned download
+by `tools/build_cs_fleurs_manifest.py`; the file is gitignored and was purged
+from the git history on 2026-12-08. Only MOTH-50's own hypotheses on that audio
+are retained (`runs/E-008/`). SwitchLingua is likewise CC-BY-NC and was not
+used. The recorded moth-cs data are CC-BY-4.0 with consent.
 
 Browser: the release transcript is exact on the smoke clip at **RTFx 28.48**
 (4 threads, isolated, SIMD, load 79.7 ms); 1-thread non-isolated throughput is
@@ -186,8 +195,10 @@ min-runs-3 segmentation rule.
   (static Space staged by `tools/publish_space.py`; the page verifies every
   sha256 before running).
 - Release notes: <https://github.com/semantique-team/moth-50/releases/tag/v0.9.8-e023-r1>.
+- Paper: [`paper/main.pdf`](paper/main.pdf) (LaTeX source in [`paper/`](paper/));
+  citation in [`CITATION.cff`](CITATION.cff).
 - Readouts: `runs/E-023/RESULT.md`, `runs/E-004/fleurs-RESULT.md`,
-  `runs/E-008/RESULT.md`, `runs/E-017/RESULT.md`.
+  `runs/E-008/RESULT.md`, `runs/E-017/RESULT.md`, `runs/E-028/RESULT.md`.
 - Training code and configs: `training/`, `training/configs/base6-e023-r1.toml`.
 - Web runtime: `vendor/moth-stt-web/` (provenance and patch documented there).
 
@@ -198,9 +209,12 @@ Code, weights and the release package are Apache-2.0. The release NOTICE
 the Moth tokenizer and LM-corpus sources, and the training datasets: moth-cs
 (CC-BY-4.0), Common Voice IT (CC0), MLS Italian and LibriSpeech (CC-BY-4.0),
 MUSAN (CC-BY-4.0) and the derived splices. **CS-FLEURS and SwitchLingua
-are CC-BY-NC and are evaluation-only**; they are not in training and not
-redistributed. No voice cloning of S1/S2/S3 was used; no commercial-API output
-was used for labels, text or LM data.
+are CC-BY-NC-4.0 and are evaluation-only**; they are not in training and their
+transcripts are not redistributed. The CS-FLEURS evaluation manifest is rebuilt
+from the pinned download (`tools/build_cs_fleurs_manifest.py`), is gitignored,
+and was purged from the git history on 2026-12-08; only MOTH-50's hypotheses
+remain in `runs/E-008/`. No voice cloning of S1/S2/S3 was used; no
+commercial-API output was used for labels, text or LM data.
 
 **Erratum (2026-11-25, D37; fixed in `0.9.8-e023-r1`).** The NOTICE inside
 `0.9.7-e023-r1` said the decoder LM is "reused unchanged from Moth 0.8.1" and

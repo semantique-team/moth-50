@@ -1,0 +1,774 @@
+\documentclass{article}
+
+\usepackage{arxiv}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{cleveref}
+\usepackage{graphicx}
+\usepackage{natbib}
+\usepackage{doi}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,fit,backgrounds,decorations.pathreplacing}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{float}
+
+\newcommand{\moth}{MOTH-50}
+\newcommand{\mothtwenty}{Moth-20}
+\newcommand{\pp}{\,pp}
+\newcommand{\ie}{i.e.,}
+\newcommand{\eg}{e.g.,}
+
+\title{MOTH-50: A 49.2\,MB Italian--English Code-Switching Speech Recognizer\\Built on a Pretrained Whisper-Base Encoder}
+
+\author{Tancredi Bosi, Roberto Zanolli \\
+  Semantique Team}
+
+\date{December 2026}
+
+\renewcommand{\headeright}{A Preprint}
+\renewcommand{\undertitle}{A Preprint}
+\renewcommand{\shorttitle}{MOTH-50: a 49.2\,MB Italian--English code-switching ASR}
+
+\hypersetup{hidelinks,
+  pdftitle={MOTH-50: A 49.2 MB Italian-English Code-Switching Speech Recognizer Built on a Pretrained Whisper-Base Encoder},
+  pdfauthor={Tancredi Bosi, Roberto Zanolli},
+  pdfkeywords={speech recognition, code-switching, Italian, English, CTC, Whisper, quantization, edge inference},
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Italian technical speech routinely embeds English words and phrases inside Italian sentences.
+Compact open recognizers often force one language per clip and degrade exactly at those switches.
+We present \moth, a record-then-transcribe Italian--English code-switching ASR system whose
+complete required runtime package occupies \textbf{49,204,097 bytes} under a hard 50\,MB ceiling.
+\moth{} starts from a pretrained Whisper-base encoder, adds six pre-layer-norm transformer blocks
+and a linear CTC head over a shared 1{,}024-piece Italian+English SentencePiece vocabulary, and
+removes the autoregressive decoder and the language token. The released product has 39.3\,M
+acoustic parameters and runs on a CPU and in a browser tab through ONNX Runtime Web/WASM. Its
+40{,}000-step recipe trains in 15.8\,h on one 16\,GB laptop. On a 600-utterance scripted mixed test
+set it reaches \textbf{12.30\,\% WER} and \textbf{78.14\,\% English-term accuracy} (ETA), against
+24.08\,\% / 55.23\,\% for the earlier 19.7\,MB Moth-20 system; on filtered FLEURS it reaches
+11.83\,\% WER for Italian and 28.20\,\% for English, and on a one-speaker external mixed set
+34.81\,\% WER. On the same sets, general-purpose systems 14 to 33 times larger (Whisper
+large-v3-turbo, Parakeet-TDT-0.6B-v3) tie \moth{} on scripted mixed-test WER but are far more
+accurate on every external set, and forced-Italian Canary-1B-v2 is worse on the mixed test; the
+contribution is the package size and the measured record, not an accuracy record. We report the full development record, including the clean language-model rebuild
+that removed a 900/960-sentence evaluation leak, and four measured negative or tied arms: a
+term-weighted LM, LLM-written LM text, a realistic glossary and a TTS fine-tune. Model depth, a
+long fine-tune, a clean language-model rebuild and the encoder learning rate produced the measured
+gains; the decoder stayed frozen because the calibration grid did not survive the held-out veto.
+None of the rejected arms was adopted on a point estimate alone. All code-switching quality
+evidence is scripted read speech from three known voices, and the external mixed set has one
+speaker. The paper makes no claim of spontaneous code-switching or unseen-speaker generalisation
+on the mixed task.
+\end{abstract}
+
+\keywords{speech recognition \and code-switching \and Italian \and CTC \and Whisper \and
+quantization \and on-device inference}
+
+\section{Introduction}
+
+Italian technical speech is routinely bilingual: ``ho spostato il \emph{meeting} a domani'',
+``mandami il \emph{feedback} sul \emph{deploy}'', ``facciamo un \emph{quick sync} dopo la
+\emph{call}''. The English material is not a foreign-language sentence; it is a short, often
+domain-specific insertion inside an Italian utterance. A recognizer for this setting must
+transcribe both languages into one output stream, must not choose a single language for the whole
+clip, and must keep short technical terms intact.
+
+Large multilingual systems handle such input well when they are allowed to be large. The design
+constraint here is the opposite: the complete set of required model assets must fit in 50\,MB,
+the model must run on a CPU and in a browser tab, and the work must be reproducible on a single
+16\,GB laptop with no paid compute. Under that constraint the standard Whisper recipe is a poor
+fit. Its decoder is autoregressive, its language token is chosen once per 30\,s window---exactly
+the granularity at which code-switching happens---and the released package carries a decoder that
+the task does not need.
+
+This paper describes \moth, a 50\,MB-class successor to the 19.7\,MB Moth-20 system
+\citep{moth2026}. A pretrained Whisper-base encoder supplies acoustic representations learned from
+a large weakly supervised corpus. Six additional pre-layer-norm transformer blocks and a linear
+CTC head map those representations to a single shared Italian+English SentencePiece vocabulary.
+There is no decoder and no language token: every frame emits either a subword or a blank. A
+packed n-gram language model is used only during beam-search decoding, and a voice-activity
+detector gates silence. The shipped artifact has 39.3\,M acoustic parameters and occupies
+49,204,097 bytes, 795,903 bytes under the ceiling.
+
+The scientific interest is not the architecture, which is deliberately conventional. It is the
+measured development record under a hard byte budget and the gap between what looks like progress
+on a development set and what survives on the deployed artifact. The paper reports a lineage of
+accepted and rejected experiments, including a clean language-model rebuild after a corpus-overlap
+audit found that 900 of 960 held-out development sentences were present in the LM corpus, and four
+negative or tied arms that were measured and not adopted. It also reports what the deployment
+costs: the INT8 gap, the browser-versus-Python gap, and the per-speaker and per-category spread
+that a single headline number hides.
+
+\paragraph{What the paper reports.}
+\begin{itemize}
+  \item A complete, open-weight Italian--English code-switching system at 49.2\,MB: 39.3\,M
+        acoustic parameters, a 40.0\,MB INT8 ONNX graph, a 7.79\,MB packed LM and a 1.29\,MB VAD.
+        It runs record-then-transcribe on CPU and in the browser via ONNX Runtime Web.
+  \item Main results on a scripted mixed test set (12.30\,\% WER, 78.14\,\% ETA on 600
+        utterances), a held-out S1 evaluation session (13.38\,\% / 75.15\,\% on 960 takes),
+        filtered FLEURS-IT (11.83\,\%) and FLEURS-EN (28.20\,\%), and a one-speaker external
+        mixed set (34.81\,\% WER, 95\,\% CI 32.89--36.81).
+  \item A frontier comparison on the same evaluation sets (Whisper large-v3-turbo, NVIDIA
+        Parakeet-TDT-0.6B-v3 and Canary-1B-v2), scored with the same normalizer and ETA
+        definition, together with the artifact sizes that make the comparison a trade-off rather
+        than a ranking.
+  \item A measured account of decode-side calibration, LM rebuild, quantization cost, browser
+        cost and seed variability, each with paired confidence intervals and the conditions under
+        which the number was produced.
+  \item A negative-results section that separates recipe properties from seed artifacts: the
+        term-weighted LM changed probabilities but no calibration decision; LLM-written LM text
+        was leakage-clean and in budget but gave a calibration tie; a realistic glossary helped
+        calibration and failed the held-out veto; the TTS fine-tune tied the same-length control
+        and closed the model line.
+  \item An explicit validity boundary. Every code-switching quality number comes from scripted
+        read speech and three known voices; the public FLEURS numbers are read speech from other
+        speakers; the external mixed set has one speaker. There is no spontaneous code-switching
+        test and no unseen speaker in the mixed test.
+\end{itemize}
+
+\paragraph{What the paper does not claim.}
+It does not claim a new architecture, state-of-the-art accuracy, or general code-switching
+competence. It does not claim that the comparisons are matched in pretraining data, compute or
+decoding budget. It does not treat a confidence interval that includes zero as proof of
+equivalence. The system is a small, working artifact and the paper is a case study of how it was
+measured.
+
+\section{Related Work}
+
+\paragraph{Code-switching ASR.}
+Code-switching has a long evaluation history, from the SEAME and ASCEND corpora
+\citep{lyu2010seame,lovenia2022ascend} to the LINCE benchmark \citep{aguilar2020lince} and
+survey work on bilingual modelling \citep{sitaram2019survey}. A recurring failure of
+language-conditional systems is that the language decision is made at a coarser granularity than
+the switch \citep{sitaram2019survey}. Monolingual data splicing and language-agnostic subword
+vocabularies are common mitigations \citep{zeng2019endtoend}; we use both.
+
+\paragraph{Compact and edge ASR.}
+Whisper showed that weak supervision over a large corpus yields robust multilingual recognition
+\citep{radford2023whisper}. Distillation \citep{gandhi2023distilwhisper} and small native models
+such as Moonshine \citep{jeffries2024moonshine} reduce the cost of that recipe. The NVIDIA NeMo
+family supplies strong multilingual baselines and teachers \citep{nemo2024,canary2025,parakeet2025}. A parallel line
+keeps a pretrained encoder and replaces the decoder with a CTC head
+\citep{graves2006ctc,graves2012sequence,hannun2014deepspeech}; this is the decomposition we use,
+and it is the same decomposition as Moth-20 \citep{moth2026}. Conformer and self-supervised
+encoders \citep{gulati2020conformer,baevski2020wav2vec,babu2022xlsr,hsu2021hubert} are stronger
+but do not fit the byte and compute budget together with a browser runtime.
+
+\paragraph{Quantization and deployment.}
+Post-training INT8 quantization of weights and activations is the standard route to a small CPU
+graph \citep{jacob2018quantization,krishnamoorthi2018quantizing}. We use ONNX Runtime
+\citep{onnxruntime2024} and its Web/WASM backend, and we report the INT8 gap and the
+browser-versus-Python gap rather than assuming they are zero.
+
+\paragraph{Evaluation honesty.}
+Word error rate on a reused test set is a weak estimate of deployment quality. ETA, a
+language-model-independent measure of English-term accuracy, was introduced with Moth-20
+\citep{moth2026}; we keep it, report per-category and per-speaker rows, and use paired
+utterance-level bootstrap intervals \citep{efron1993bootstrap} throughout.
+
+\section{System}
+
+\subsection{Task and text normalization}
+
+Input is mono 16\,kHz audio, at most 30\,s per recording. Output is a single lower-case stream
+with no punctuation and no casing. The one text rule, applied to training targets, references and
+every system's hypotheses, is Unicode NFKC and lower-casing; typographic apostrophes folded;
+time-like colons split; digit runs converted to words with an Italian \texttt{lang\_hint};
+hyphens, dashes and slashes split; only \texttt{a--z}, the Italian accented vowels and the
+apostrophe kept \citep{moth2026}. The digit rule is a known limitation: a number read in English
+is scored as its Italian spelling, which matters on the external mixed set (27 of 176 rows).
+
+\subsection{Acoustic model}
+
+The encoder is the pretrained Whisper-base encoder: six layers, width 512, eight heads and a
+2{,}048-wide feed-forward network. On top we add six pre-layer-norm transformer blocks of the same
+width and a linear CTC head. The extra blocks are identity-initialized, so the model starts as the
+pretrained encoder plus a linear probe and depth is added as a measured intervention rather than a
+random restart. The acoustic model has 39,259,649 parameters. There is no decoder, no language
+token and no cross-attention. The graph consumes log-mel features at 50\,Hz and emits
+\texttt{log\_probs} at 50\,Hz over the 1{,}024-piece vocabulary plus blank.
+Figure~\ref{fig:arch} shows the full path; the only learned components are the
+encoder, the six extra blocks and the CTC head.
+
+\begin{figure}[t]
+  \centering
+  \begin{tikzpicture}[
+      node distance=6mm and 7mm,
+      box/.style={draw, rounded corners=2pt, align=center, font=\scriptsize,
+                  minimum height=7mm, inner sep=3pt, fill=white},
+      arr/.style={-{Latex[length=1.6mm]}, line width=0.5pt}]
+    \node[box, fill=gray!8] (audio) {16\,kHz\\audio};
+    \node[box, right=of audio] (mel) {log-mel\\80 bins, 50\,Hz};
+    \node[box, right=of mel, fill=blue!8] (enc) {Whisper-base encoder\\6 layers, 512};
+    \node[box, right=of enc, fill=blue!14] (extra) {6 pre-LN\\transformer blocks};
+    \node[box, right=of extra, fill=orange!10] (ctc) {linear CTC\\1{,}024 + blank};
+    \node[box, below=of ctc, fill=gray!8] (lm) {packed n-gram LM\\beam 12, top-k 10};
+    \node[box, left=of lm, fill=gray!8] (vad) {Silero VAD\\16\,kHz};
+    \draw[arr] (audio) -- (mel);
+    \draw[arr] (mel) -- (enc);
+    \draw[arr] (enc) -- (extra);
+    \draw[arr] (extra) -- (ctc);
+    \draw[arr] (ctc) -- (lm);
+    \draw[arr] (vad) |- (audio);
+  \end{tikzpicture}
+  \caption{The \moth{} path. The autoregressive decoder and the language token are removed; the
+  language model is used only inside beam search. The VAD gates silence before features.}
+  \label{fig:arch}
+\end{figure}
+
+\subsection{Tokenizer}
+
+The tokenizer is a 1{,}024-piece SentencePiece BPE model trained on normalized Italian--English
+transcripts and an English-term list, pinned by SHA-256. It is shared by both languages and by the
+CTC head and the LM, so a switch is a change of token, not a change of vocabulary. The small
+vocabulary is a budget decision: it keeps the CTC head and the output layer small, at the cost of
+longer sequences for rare English terms.
+
+\subsection{Decoding}
+
+Decoding is CTC beam search with beam 12, top-$k$ 10, LM weight 0.55 and token bonus 2.7. The
+token bonus is not optional: without it the beam under-emits and short utterances lose words. The
+LM is a packed n-gram model over the same BPE pieces, stored as a lossless 10-bit codebook
+(MOTHLMB2) of 7,787,184 bytes. The packed LM is rebuilt from Moth's frozen E-031 corpus with the
+E-034 recipe, all bigrams and trigrams, and term weight $\times 1$ (E-034c). It is not the earlier
+A3 LM and it is not Moth-20's LM.
+
+\subsection{Runtime, VAD and packaging}
+
+The runtime is ONNX Runtime Web/WASM in the browser and ONNX Runtime on CPU. A Silero 16\,kHz VAD
+\citep{silero2021vad} runs once per recording and splits only multiple speech runs; clips that fit
+one 30\,s segment are not split unless there are three or more VAD runs (E-016b). The browser
+page verifies every SHA-256 before loading. The complete required package is 49,204,097 bytes:
+the 40,039,997-byte INT8 graph, the 7,787,184-byte LM, the 1,289,603-byte VAD, a 64,320-byte mel
+filterbank, a 17,193-byte vocabulary, and config and NOTICE. Web page assets, ORT Web/WASM and
+Python dependencies are excluded, following Moth's accounting.
+
+\section{Data}
+
+\subsection{Open corpora}
+
+Training uses open, human-transcribed speech with commercially usable licences, plus the recorded
+code-switching data described below. Table~\ref{tab:data} gives the per-epoch mixture. The
+Italian side is Common Voice IT 27 \citep{ardila2020commonvoice} and MLS Italian
+\citep{pratap2020mls}; the English side is LibriSpeech train-clean-100
+\citep{panayotov2015librispeech}; MUSAN \citep{snyder2015musan} supplies noise for the noisy half
+of Common Voice; 20,623 spliced Italian--English clips provide switch exposure. One epoch is
+about 595.7 audio-hours before repeats.
+
+\begin{table}[t]
+  \centering
+  \small
+  \begin{tabular}{lrrl}
+    \toprule
+    Source & Clips & Hours & Licence \\
+    \midrule
+    Common Voice IT 27, clean-50 & 56{,}769 & 84.22 & CC0 \\
+    Common Voice IT 27, noisy-50 & 56{,}349 & 83.56 & CC0; MUSAN noise (CC-BY-4.0) \\
+    MLS Italian train & 40{,}953 & 169.89 & CC-BY-4.0 \\
+    LibriSpeech train-clean-100 & 28{,}370 & 100.00 & CC-BY-4.0 \\
+    Spliced IT+EN & 20{,}623 & 110.00 & derived from the above \\
+    Gold v1.0.0, repeated $\times 50$ & 1{,}413 & 0.96 ($\times 50 = 48.0$) & CC-BY-4.0 \\
+    \midrule
+    Epoch total (with the $\times 50$ gold repeat) & 204{,}477 & 595.7 & \\
+    \bottomrule
+  \end{tabular}
+  \caption{Training mixture per epoch. The recorded gold set is oversampled $\times 50$; S1-dev
+  and R-S1-cal are never trained on.}
+  \label{tab:data}
+\end{table}
+
+\subsection{Recorded mixed speech}
+
+The recorded dataset is \texttt{semantique-team/moth-cs} v1.0.0 \citep{mothcs2026}, CC-BY-4.0:
+1{,}413 reviewed gold clips (0.96\,h) from two voices, with a category label and aligned English
+spans for every English term. The same recording programme provides the evaluation sets:
+
+\begin{itemize}
+  \item \textbf{T-600}: 600 scripted mixed utterances from S1, S2 and S3 (200 each), the
+        comparability test inherited from Moth-20. S1 and S2 also supply training audio; S3 was
+        never trained on but has been evaluated repeatedly.
+  \item \textbf{S1-dev}: 960 held-out S1 takes recorded in a separate session (51.30\,min), never
+        trained on.
+  \item \textbf{R-S1-cal}: 400 reviewed S1 calibration cues (16.95\,min), frozen before any R1
+        readout and used only for ranking, never for the S1-dev veto.
+\end{itemize}
+
+\subsection{Splicing and noise}
+
+The spliced set concatenates Italian and English utterances from the open corpora at word
+boundaries and is used only as exposure, not as a clean benchmark. The noisy half of Common Voice
+mixes MUSAN and room tone at a fixed SNR; it must be built with the noisy-CV tool, not the clean
+mel builder, or the noise becomes a silent no-op. Noise is not a claim of robustness: no
+unseen-room test was run for \moth.
+
+\subsection{The LM corpus and the leakage audit}
+
+The LM corpus is Moth's frozen E-031 corpus, re-derived from its receipt, with the E-034 recipe.
+At first the corpus also contained \texttt{text/pool.jsonl}, from which S1-dev had been drawn. A
+four-gram overlap audit found \textbf{900 of 960} S1-dev cues as exact sentences in the corpus and
+a 61.16\,\% four-gram share, against 9.75\,\% on T-600. Every pre-E-034c S1-dev number was
+therefore optimistic. The E-034c rebuild removes the pool and the affected sentences; all product
+numbers in this paper use E-034c, and the historical E-034 B and E-011 S1-dev figures are
+withdrawn as product evidence. The 60 long S1-dev cues that were not in the pool were already
+clean.
+
+\subsection{Evaluation sets and their status}
+
+FLEURS-IT and FLEURS-EN \citep{conneau2022fleurs} are the filtered public test subsets. They have
+no aligned English spans, so ETA is undefined. CS-FLEURS-READ is a 176-utterance, 0.51\,h,
+one-speaker Italian--English read set derived from CS-FLEURS \citep{csfleurs2025}, licensed
+CC-BY-NC-4.0 and used \emph{test-only}, never for training and never redistributed. T-600 is a
+declared repeated read. FLEURS and CS-FLEURS were read once for the product, report-only, and
+never used to select a model, seed, decoder or LM.
+
+\section{Training}
+
+\subsection{Hardware, budget and cost}
+
+All training ran on one Apple M5 Pro laptop with 16\,GB of unified memory. Per-block activation
+checkpointing reduces peak memory from 13.37\,GB to 3.68\,GB and is the default. The 40{,}000-step
+product run took 15.78\,h (seed 0) and 15.80\,h (seed 1), with a peak of 9.82\,GB and zero
+non-finite steps. There is no external compute in the record.
+
+\subsection{Recipe}
+
+The product is E-023 R1 seed 0: base+6, pretrained Whisper-base encoder, identity-initialized
+extra blocks, 40{,}000 optimizer steps ($\approx 2.97$ epochs), AdamW with warmup and cosine
+decay, encoder learning rate $3\times10^{-5}$, head learning rate $3\times10^{-4}$, EMA 0.9998,
+bf16, and a 192-audio-second / 32-clip batch cap. A random-init run is invalid: it measured 99\,\%
+dev WER after 4{,}000 steps. The trainer's greedy dev WER is monitoring only; the gate is beam 12
+with the packed LM.
+
+\subsection{Lineage}
+
+The accepted lineage is short. E-003 screened depth and chose base+6. E-005 extended the winner
+to 16{,}000 steps and passed the E-002 gate against Moth-20 (17.56\,\% vs 23.02\,\% dev-macro).
+E-010 raised the encoder learning rate to $1\times10^{-4}$ and won on dev, but E-011, which
+combined that rate with a longer schedule and EMA, won dev-macro and failed the S1-dev ETA veto
+($-2.20\pp$ on seed 0, CI excluding zero), so it was not adopted. E-023 R1 changed one variable
+back to $3\times10^{-5}$ and passed the amended gate; seed 0 was selected on R-S1-cal ETA and
+passed a pre-declared T-600 release guard. Figure~\ref{fig:lineage} shows the dev-macro path.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.82\linewidth]{figures/fig_lineage.pdf}
+  \caption{Accepted acoustic lineage on dev-macro. E-011 won dev-macro but was not adopted
+  because of its S1-dev ETA loss; E-023 R1 changed the encoder learning rate back to
+  $3\times10^{-5}$ and passed the amended gate.}
+  \label{fig:lineage}
+\end{figure}
+
+\subsection{Selection, gates and the amended gate}
+
+The evaluation protocol is frozen in E-002. The dev-macro gate combines MLS-IT and LS-EN dev,
+3{,}939 utterances, and is used for model selection. The S1-dev veto protects the held-out
+recording session. R-S1-cal is the calibration set added after E-005 to give ranking enough power.
+T-600 is a comparability and release guard; FLEURS and CS-FLEURS are report-only.
+
+E-023 R1 passed gates 1, 2 (pooled), 3 and 4, but missed clause 2b: on R-S1-cal, \texttt{switch}
+and \texttt{control\_en} were 2.43 and 1.83 points below E-005, beyond the 0.5-point clause. The
+clause was post-hoc amended (E-002 \S9, D26) because it contradicted the protocol's own rule that
+R-S1-cal category ETA is report-only, and because 0.5 points on that set is 1.5 and 0.72 words;
+the amendment is labelled as post-hoc. The seed was then chosen on R-S1-cal alone and the T-600
+guard was fixed before any further readout. This is the paper's clearest example of a nominal win
+that required an explicit protocol decision rather than a silent adoption.
+
+\section{Evaluation Protocol}
+
+WER is word-level Levenshtein distance after the one normalizer, over reference words. ETA is the
+share of reference English-term words aligned as exact matches, computed from the aligned English
+spans; hypotheses alone cannot produce it. Insertion rate is insertions per 100 reference words.
+Per-category and per-speaker breakdowns are reported rather than collapsed. Confidence intervals
+are 95\,\% utterance-level bootstrap with 1{,}000 resamples (seed 0); paired comparisons use the
+same resamples and report candidate minus control.
+
+Three rules constrain the claims. First, no tuning on T-600, FLEURS or CS-FLEURS: they are
+report-only, and T-600 is declared repeated. Second, a tie is not a win; a CI that includes zero
+is reported as a tie even when the point estimate is favourable. Third, every external number is
+labelled with its speaker range and licence; one speaker is not a range.
+
+The frontier baselines in Section~\ref{sec:frontier} are different hypothesis producers; they
+never touch the decoder, the LM or the model. They are scored with the same normalizer and ETA
+definition as \moth, on the same manifests, and their package sizes are reported so the comparison
+is a cost-accuracy trade-off rather than a leaderboard.
+
+\section{Results}
+
+\subsection{Main results}
+
+Table~\ref{tab:main} gives the product numbers. On the 600-utterance T-600 set the product reaches
+\textbf{12.2993\,\% WER} and \textbf{78.1400\,\% ETA} with an insertion rate of 0.4014\,\%. On the
+held-out S1 session (S1-dev, 960 takes) it reaches 13.3820\,\% / 75.1465\,\%. R-S1-cal, the
+ranking set, is 12.8469\,\% / 75.4967\,\%. Dev-macro is 14.3274\,\% (IT 19.5016, EN 9.1533). On
+the external sets: FLEURS-IT 11.8304\,\%, FLEURS-EN 28.1955\,\%, and CS-FLEURS-READ 34.8085\,\%
+[32.8929, 36.8120].
+
+\begin{table}[t]
+  \centering
+  \small
+  \begin{tabular}{lrrrr}
+    \toprule
+    Set & $n$ & WER (\%) & ETA (\%) & Notes \\
+    \midrule
+    dev-macro (MLS-IT + LS-EN dev) & 3{,}939 & 14.3274 & --- & IT 19.5016 / EN 9.1533 \\
+    S1-dev (held-out S1 takes) & 960 & 13.3820 & 75.1465 & S1 voice \\
+    R-S1-cal (calibration cues) & 400 & 12.8469 & 75.4967 & S1 voice, ranking set \\
+    T-600 (S1+S2+S3, read) & 600 & \textbf{12.2993} & \textbf{78.1400} & repeated read, declared \\
+    \quad T-600, S1 & 200 & 10.0602 & 81.1940 & \\
+    \quad T-600, S2 & 200 & 13.4666 & 77.6204 & \\
+    \quad T-600, S3 (never trained) & 200 & 13.3731 & 75.7746 & repeatedly evaluated \\
+    FLEURS-IT test (filtered) & 697 & \textbf{11.8304} & --- & once, report-only \\
+    FLEURS-EN test (filtered) & 525 & \textbf{28.1955} & --- & once, report-only \\
+    CS-FLEURS-READ IT--EN & 176 & \textbf{34.8085} & --- & once, external, one speaker \\
+    \bottomrule
+  \end{tabular}
+  \caption{Product results for \moth{} 0.9.8-e023-r1: INT8 graph, E-034c LM, frozen decoder
+  (beam 12, top-$k$ 10, LM weight 0.55, token bonus 2.7). CS-FLEURS 95\,\% CI is
+  32.8929--36.8120. ETA is undefined where no aligned English spans exist.}
+  \label{tab:main}
+\end{table}
+
+The T-600 improvement over Moth-20 is large: 12.30\,\% against 24.08\,\% WER and 78.14\,\%
+against 55.23\,\% ETA on the same 600 clips. The improvement is not a single trick. Part is the
+larger encoder and six extra blocks; part is the clean E-034c LM; part is the longer schedule and
+the encoder learning rate. The paper does not attribute the gain to any one of them without the
+paired readout that isolated it, and the decoder itself did not move.
+
+\subsection{Frontier baselines}
+\label{sec:frontier}
+
+Table~\ref{tab:baseline} places \moth{} next to three general-purpose systems on the same sets,
+and Table~\ref{tab:paired} gives the paired differences. The comparison is deliberately not matched
+in pretraining data, parameter count or compute; Whisper large-v3-turbo, Parakeet-TDT-0.6B-v3 and
+Canary-1B-v2 are 0.6--3.9\,GB models trained on orders of magnitude more data, and are 14 to 80
+times the size of \moth. The purpose is to show the shape of the trade-off, not to rank a 49\,MB
+artifact against them.
+
+\input{tables/baselines.tex}
+
+\input{tables/baselines_paired.tex}
+
+\paragraph{The scripted mixed test is a tie, not a deficit.} On T-600 the interval for
+Parakeet and for Whisper large-v3-turbo contains zero on WER (Parakeet $-0.06$\,pp, Whisper with
+automatic language detection $-0.34$\,pp, Whisper forced to Italian $-2.15$\,pp with an interval
+that reaches zero). Whisper with automatic language detection is ahead of \moth{} on ETA
+($+6.62$\,pp [$+2.91$, $+10.13$]); the other ETA differences are ties. Canary-1B-v2 forced to
+Italian is clearly worse on both metrics ($+5.65$\,pp WER, $-21.67$\,pp ETA).
+
+\paragraph{Every external set is a large gap.} On filtered FLEURS-IT and FLEURS-EN and on the
+external CS-FLEURS mixed set, every frontier system is far ahead and every paired interval is far
+from zero: Whisper with automatic language detection reaches 2.30 / 4.35 / 10.06\,\% against
+\moth's 11.83 / 28.20 / 34.81\,\%, and Parakeet 3.70 / 5.85 / 12.73\,\%. The T-600 tie should
+therefore not be read as general parity. T-600 comes from the same recording programme as the
+1{,}413 gold clips that \moth{} trained on (repeated $\times 50$), which the frontier systems
+never saw; the tie measures in-domain fit as much as general accuracy. CS-FLEURS is mixed read
+speech from a different text source and speaker, and there the gap is 20 to 25\,pp. Pretraining overlap on the frontier side is also uncontrolled, since their corpora are large and
+partly undisclosed, so the comparison is descriptive rather than a clean generalisation test.
+
+\paragraph{The language decision matters.} Forced-Italian decoding translates English-only
+speech: on the English control category Whisper forced to Italian has 33.33\,\% WER and Canary
+100.69\,\% (it outputs Italian translations of the English-only clips, so insertions push the
+rate above 100\,\%). Canary also fails on mid-sentence switches (36.84\,\% WER on \texttt{switch} against
+16.01\,\% for \moth). Automatic language detection repairs the English control for Whisper
+(1.39\,\% WER) but costs Italian-category accuracy (brand 21.12 against 11.82\,\% WER, Italianised
+11.80 against 7.77\,\%). Parakeet has no language token and avoids this failure, at 2.78\,\% on the
+English control, but it is weak on Italianised terms (12.60\,\% WER, 63.75\,\% ETA).
+
+\paragraph{Where the small model is ahead.} Per category on T-600, \moth{} has the best WER and
+ETA of the five systems on Italianised terms (3.75\,\% WER, 96.25\,\% ETA against 7.77--12.87\,\%
+and 58.75--76.25\,\% for the frontier systems), the best brand-name WER and ETA (7.36\,\% and
+87.25\,\% against 11.82--21.12\,\% and 77.85--83.22\,\%), and the best acronym ETA (85.00\,\%
+against 66.67--78.33\,\%). It is not ahead on acronym WER, where both Whisper modes are better
+(10.06 and 10.67 against 10.98\,\%). These categories have 60--100 clips and no paired interval was
+computed per category, so they are descriptive, and they are also the categories the recorded
+training data was built around. The table is a trade-off, not a leaderboard. \moth's advantage is
+the 49.2\,MB package and CPU/browser deployment, and, in-domain, Italian morphology on English
+terms; a user who needs general multilingual accuracy should choose a larger model.
+
+\subsection{Per-speaker and per-category behaviour}
+
+Figure~\ref{fig:breakdown} breaks T-600 down. S3, never trained on,
+is 13.37\,\% / 75.77\,\%---within 0.1\,pp WER of S2 and 3.3\,pp behind S1---so the extra blocks
+did not simply memorize the training voices. The category spread is the honest weakness: on
+T-600, WER is 3.75\,\% on \texttt{italianized} and 7.36\,\% on \texttt{brand}, but 16.01\,\% on
+\texttt{switch} and 18.86\,\% on \texttt{phrase}. ETA is 96.25\,\% on \texttt{italianized} and
+87.25\,\% on \texttt{brand}, but 60.28\,\% on \texttt{phrase}. The residual risk is explicit: the
+E-023 recipe improved S1-dev but did not improve \texttt{switch} on T-600 ($-2.03\pp$ ETA, 60
+clips) or R-S1-cal ($-2.43\pp$).
+
+\begin{figure}[t]
+  \centering
+  \begin{minipage}{0.49\linewidth}\centering
+    \includegraphics[width=\linewidth]{figures/fig_speakers.pdf}
+  \end{minipage}\hfill
+  \begin{minipage}{0.49\linewidth}\centering
+    \includegraphics[width=\linewidth]{figures/fig_categories.pdf}
+  \end{minipage}
+  \caption{T-600 by speaker (left) and by category (right). S3 was never trained on but has been
+  evaluated repeatedly; category ETA is report-only on R-S1-cal and shown here for T-600.}
+  \label{fig:breakdown}
+\end{figure}
+
+\subsection{Quantization and browser deployment}
+
+The product is INT8 only. On dev-macro the FP32 graph is 14.2633\,\% against 14.3274\,\% INT8, a
+0.064\,pp cost whose CI includes zero; the E-027 fine-tunes show 0.05--0.08\,pp. The package is
+7.79\,MB of LM plus a 40.0\,MB graph, and the budget is tight by design.
+
+The browser path is measured, not assumed. With four threads, cross-origin isolation and SIMD,
+the release transcript is exact on the smoke clip at RTFx 28.48 (5-run median, 79.7\,ms load).
+Without isolation, on one thread, throughput is 10.93$\times$, 19.74$\times$ and 21.17$\times$ at
+5, 10 and 20\,s, passing the 8$\times$ gate. On S1-dev the browser WER is 13.7180\,\% against
+13.3820\,\% in Python (+0.34\,pp [$-0.13$, $+0.79$], a tie) with the min-runs-3 segmentation rule.
+The residual is VAD segmentation, not resampling; the same class of numerical near-ties that
+Moth-20 measured. App Nap throttles a background window to about RTFx 4.8, an environment effect
+that any re-run should control.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.78\linewidth]{figures/fig_browser.pdf}
+  \caption{Browser throughput on the released package. The 1-thread bars are the public-demo
+  condition (no cross-origin isolation); the 4-thread bar is the isolated reference.}
+  \label{fig:browser}
+\end{figure}
+
+\subsection{Seeds and selection}
+
+E-023 ran two seeds. The seed mean is 14.3578\,\% dev-macro, 13.7911\,\% / 74.6826\,\% S1-dev and
+12.6679\,\% / 75.4305\,\% R-S1-cal. Seed 0 was selected on R-S1-cal pooled ETA (75.4967 vs
+75.3642\,\%) before the T-600 guard, not on the guard result. The two seeds differ by 0.06\,pp
+dev-macro and 0.8\,pp S1-dev; the selection rule is reported because selecting the best seed on
+the guard would have inflated the guard. Seed 1 was never read on T-600 or FLEURS.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.78\linewidth]{figures/fig_training.pdf}
+  \caption{Monitoring curve for E-023 R1 seed 0. Greedy dev WER is not the gate; the beam+LM
+  readout is.}
+  \label{fig:training}
+\end{figure}
+
+\section{Negative Results}
+
+The model line closed on measured negative or tied results, not on a lack of ideas. Each arm was
+pre-registered with a gate before it ran.
+
+\paragraph{E-009: decoder calibration.}
+A 20-point dev-macro grid preferred LM weight 0.45 and token bonus 2.0 over the frozen 0.55/2.7,
+but the gain was 0.06\,pp and the S1-dev veto regressed (+0.58\,pp WER, $-1.12\pp$ ETA). The
+frozen decoder stayed. A decoder is not adopted on dev-macro alone.
+
+\paragraph{E-011: longer schedule and EMA.}
+E-011 won dev-macro (15.86/15.79\,\% vs 17.56\,\%) but lost S1-dev ETA on seed 0 ($-2.20\pp$, CI
+excluding zero). It was not adopted. The lesson is that dev-macro is the wrong ranking target for
+this model; the calibration and held-out sets have the final word.
+
+\paragraph{E-024: term-weighted LM.}
+Rebuilding the LM with $\times 3$ term weighting changed probabilities but no R-S1-cal decision:
+the hypotheses were byte-identical (12.8469\,\% / 75.4967\,\%, 0.0\,pp) and S1-dev was a tie
+(+0.0146 / $-0.0488\pp$, 4/960 clips). E-034c stayed.
+
+\paragraph{E-025/E-020: LLM-written LM text.}
+6{,}000 generated sentences yielded 3{,}521 filtered rows after 249 evaluation four-gram drops.
+The packed LM was leak-clean and in budget, but R-S1-cal was 12.8917\,\% / 75.6291\,\% against
+12.8469 / 75.4967 (WER +0.045, ETA +0.133, both ties, 7/400 clips). No further sets were read.
+
+\paragraph{E-026: realistic glossary.}
+A fixed $\sim$500-term distractor list was harmless on R-S1-cal at every bonus, and partial recall
+$p=0.5$ at $b^\star=5.0$ gave 11.1012\,\% / 80.9272\,\% against 12.8917 / 75.6291 (WER
+$-1.79\pp$, ETA $+5.30\pp$). The single S1-dev veto failed: WER +0.1315\,pp [+0.0283, +0.2597],
+inside the +0.25\,pp margin but with a CI entirely above zero. The glossary stayed unexposed. A
+post-hoc look showed the harm was real: 30 of 960 hypotheses changed, 11 worse and 3 better,
+mostly short words pulled toward listed terms.
+
+\paragraph{E-027: TTS fine-tune.}
+Four permissive voices rendered 19{,}276 clips (20.827\,h, 0 QC drops), added at 9.49\,\% of the
+epoch audio to four 8{,}000-step fine-tunes of R1 seed 0, with a same-length control. The TTS arm
+tied the control on R-S1-cal (12.5112 / 76.0927 vs 13.0260 / 75.6954; WER $-0.515\pp$
+[$-1.367$, $+0.271$]) and lost dev-macro (+0.150\,pp [+0.038, +0.269]). Gate 1 and gate 4 failed;
+the control was neutral against the product, so there was no fallback. The pre-registered stop
+rule closed the model line.
+
+\paragraph{E-018: no mixed teacher.}
+Parakeet, Whisper large-v3-turbo and Canary were measured on the 1{,}413-clip gold set as
+pseudo-label teachers. None met WER $\le 7$\,\%, ETA $\ge 85$\,\% and Italianised ETA $\ge
+72.3$\,\%. Parakeet was best on English-only clips but weak on Italianised terms; Whisper and
+Canary were good on Italian-only but translated English-only audio. No teacher labelled mixed
+audio; E-019 stayed monolingual Italian. The same systems reappear in Section~\ref{sec:frontier}
+as baselines, not as teachers.
+
+\section{Validity and Discussion}
+
+\paragraph{Scripted, read speech.}
+Training and the S1/S2/S3 evaluation are read cues, not spontaneous conversation. The model is
+not validated on spontaneous or overlapping speech, far-field or noisy meeting audio, strong
+non-Italian accents, children, or unseen dialects. A code-switching read set with embedded
+English terms is a useful stress test, but it is not a conversation.
+
+\paragraph{Known voices.}
+S1, S2 and S3 are the voices in the recording programme. S3 was never trained on, but the model
+was selected and tuned with S1 and S2 in the loop, and S3 has been evaluated repeatedly. The S3
+number is evidence against pure memorization, not evidence of unseen-speaker generalization.
+
+\paragraph{One external mixed speaker.}
+CS-FLEURS-READ has one speaker; it is a single point, not a speaker range. FLEURS-IT and
+FLEURS-EN are external read sets with many speakers but no ETA annotation. The external evidence
+is therefore stronger on monolingual read speech than on mixed speech.
+
+\paragraph{Repeated T-600 and one-read external sets.}
+T-600 has been read more than once; treat it as a comparability guard, not an untouched test.
+FLEURS and CS-FLEURS were read once for the product selection, report-only. The frontier baselines
+in this paper are additional reads by other systems; they do not re-select \moth.
+
+\paragraph{The leakage correction.}
+The 900/960 S1-dev overlap is the most important methodological event in the project. It changed
+the LM, withdrew a set of historical numbers, and made the calibration set necessary. A paper
+that reported the pre-E-034c S1-dev gain as a product result would have been wrong by about
+2\,pp; the corrected gain against a clean LM is about 0.44\,pp, and the product numbers use the
+clean LM.
+
+\paragraph{What would change the conclusion.}
+A new speaker, a spontaneous code-switching corpus, or a proper unseen-room noise test could
+change the validity boundary but not the byte budget. The 50\,MB ceiling is the design constant;
+the 100\,MB tier was evaluated and rejected. The remaining headroom is 0.79\,MB, which is not
+enough for a second acoustic stage or a much larger LM.
+
+\paragraph{Ethics and licences.}
+The recorded data are CC-BY-4.0 with consent; Common Voice is CC0; MLS, LibriSpeech and MUSAN are
+CC-BY-4.0. CS-FLEURS and SwitchLingua are CC-BY-NC and evaluation-only; they are not in training
+and are not redistributed. The browser demo runs locally in the tab and does not send audio to a
+server. The model is not a safety-critical component and should be used with human review.
+
+\section{Conclusion}
+
+\moth{} is a 49.2\,MB Italian--English code-switching recognizer built from a pretrained
+Whisper-base encoder, six extra transformer blocks and a linear CTC head. It reaches 12.30\,\%
+WER and 78.14\,\% ETA on a 600-utterance scripted mixed test, 13.38\,\% / 75.15\,\% on a held-out
+S1 session, 11.83\,\% on FLEURS-IT and 34.81\,\% on a one-speaker external mixed set, and it runs
+in a browser tab. The paper's contribution is the measured record: a clean LM rebuild after a
+leakage audit, a calibration set and an amended gate, a frontier comparison on the same sets, and
+four negative or tied arms that were not adopted. The model line is closed. The evidence is
+scripted read speech from three known voices, and the external mixed set has one speaker; the
+paper does not claim more.
+
+\section*{Acknowledgements}
+
+We thank the Common Voice, MLS, LibriSpeech, MUSAN, FLEURS and CS-FLEURS communities for the open
+data and tools, and the Semantique Team for the recording programme.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\appendix
+
+\section{Release Manifest}
+\label{app:release}
+
+\begin{table}[h]
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{lrl}
+    \toprule
+    File & Bytes & Role \\
+    \midrule
+    \texttt{model.int8.onnx} & 40{,}039{,}997 & acoustic INT8 graph \\
+    \texttt{lm\_bpe3.bin} & 7{,}787{,}184 & E-034c packed MOTHLMB2 LM \\
+    \texttt{silero\_vad.onnx} & 1{,}289{,}603 & 16\,kHz Silero VAD \\
+    \texttt{mel\_filters.bin} & 64{,}320 & Whisper mel filterbank \\
+    \texttt{vocab.json} & 17{,}193 & 1{,}024-piece BPE vocabulary \\
+    \texttt{config.json} + \texttt{NOTICE} & 1{,}359 + 4{,}441 & hashes, decoder, attribution \\
+    \midrule
+    \textbf{Required total} & \textbf{49{,}204{,}097} & 795{,}903 B under 50{,}000{,}000 \\
+    \bottomrule
+  \end{tabular}
+  \caption{The seven-file release package. Version \texttt{0.9.8-e023-r1}; the INT8 graph is
+  \texttt{85abd830\ldots} and the packed LM is \texttt{7a4332f1\ldots}.}
+  \label{tab:release}
+\end{table}
+
+The package is published at \url{https://huggingface.co/semantique-team/moth-50}; the live static
+demo is \url{https://semantique-team-moth-50-demo.static.hf.space}; the GitHub release is
+\url{https://github.com/semantique-team/moth-50/releases/tag/v0.9.8-e023-r1}.
+
+\section{Experiment Index}
+\label{app:experiments}
+
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{p{0.08\linewidth}p{0.33\linewidth}p{0.52\linewidth}}
+  \toprule
+  ID & Question & Outcome \\
+  \midrule
+  \endhead
+  E-001 & Reproduce the Moth baseline & 24.08 WER / 55.23 ETA, matches the prior record \\
+  E-002 & Freeze the protocol & Frozen; \S6 amendment, \S8 calibration, \S9 post-hoc gate \\
+  E-003 & Encoder depth & base+6 wins the screen \\
+  E-004 & Spend the freed bytes on the LM & Arm B adopted; S1-dev evidence later withdrawn \\
+  E-005 & Long fine-tune & Gate pass; 17.56\,\% dev-macro, 47.84\,MB package \\
+  E-008 & External mixed number & CS-FLEURS-READ 34.81\,\% [32.89, 36.81] \\
+  E-009 & Decoder grid & No adoption; S1-dev veto \\
+  E-010 & Encoder LR & $1\times10^{-4}$ wins dev \\
+  E-011 & Longer schedule + EMA & Dev win, S1-dev ETA fail, not adopted \\
+  E-012 & 16\,kHz VAD and lossless LM packing & Both adopted \\
+  E-016 & Browser runtime and parity & 1-thread gate pass; min-runs-3 adopted \\
+  E-017 & Calibration set & 400 cues, level-matched, frozen \\
+  E-018 & Teacher bake-off & No mixed teacher \\
+  E-019 & Italian data arm & Kept monolingual; not run \\
+  E-020/E-025 & LLM-written LM text & Calibration tie, not adopted \\
+  E-022 & Keyterm oracle & Positive ceiling, not shipped \\
+  E-023 & Encoder LR back to $3\times10^{-5}$ & Adopted after amendment and guard \\
+  E-024 & $\times 3$-term LM & Calibration identical, not adopted \\
+  E-026 & Realistic glossary & Cal win, S1-dev veto fail, not exposed \\
+  E-027 & TTS fine-tune & Tie, dev-macro loss, model line closed \\
+  E-028 & Frontier baselines on the same sets & Report-only comparison (this paper) \\
+  \bottomrule
+\end{longtable}
+
+\section{Reproduction Notes}
+\label{app:repro}
+
+The repository is \url{https://github.com/semantique-team/moth-50}. A clean clone can re-score
+every committed hypothesis with the vendored normalizer and evaluator, rebuild the figures from
+the retained JSON, and re-export the package from a checkpoint. It cannot retrain the model,
+because checkpoints, raw audio and mel shards are not in git. The three reproducibility tiers are:
+
+\begin{enumerate}
+  \item \textbf{Re-score}: WER/ETA, per-speaker and per-category tables, and every figure, from
+        \texttt{runs/} JSON and hypothesis files.
+  \item \textbf{Re-export}: rebuild the INT8 graph and the release package from a private
+        checkpoint with \texttt{tools/export\_release.py}; every asset is SHA-256 verified.
+  \item \textbf{Retrain}: re-run E-023 from the open corpora and the recorded dataset; this needs
+        the external corpora, the recorded audio and the mel shards.
+\end{enumerate}
+
+The frozen decoder is beam 12, top-$k$ 10, LM weight 0.55, token bonus 2.7. The evaluation
+semantics are copied from Moth-20 at a pinned commit. The LM is resolved by SHA-256 through
+\texttt{tools/release\_assets.py}; a different LM requires an explicit flag and is not
+gate-eligible. The browser runtime is vendored at a pinned commit with a documented one-file
+patch.
+
+\paragraph{Data and code availability.}
+Code, experiment records, per-utterance hypotheses and the paper source are in the public
+repository. The model and the seven-file package are on Hugging Face; the recorded dataset is
+\texttt{semantique-team/moth-cs} v1.0.0 under CC-BY-4.0. The CS-FLEURS-READ transcripts are
+CC-BY-NC-4.0, test-only and are **not redistributed**: the evaluation manifest is rebuilt from
+the pinned download by a script in the repository, and was removed from the git history on
+2026-12-08. Only MOTH-50's own hypotheses on that audio are retained.
+
+\end{document}

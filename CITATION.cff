@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use MOTH-50, please cite this software record and the paper."
+type: software
+title: "MOTH-50: a 49.2 MB Italian–English code-switching speech recognizer"
+abstract: >-
+  MOTH-50 is a very small open Italian + English code-switching speech-to-text
+  model: a pretrained Whisper-base encoder, six additional pre-LN transformer
+  blocks and a linear CTC head over a shared IT+EN SentencePiece BPE. Release
+  0.9.8-e023-r1 is a 40.0 MB INT8 ONNX graph in a 49,204,097-byte package and
+  runs in the browser via ONNX Runtime Web. It reaches 12.30% WER / 78.14%
+  English-term accuracy on a 600-utterance scripted mixed test set and 11.83% /
+  28.20% WER on filtered FLEURS-IT / FLEURS-EN.
+authors:
+  - family-names: Bosi
+    given-names: Tancredi
+  - family-names: Zanolli
+    given-names: Roberto
+  - name: "Semantique Team"
+version: 0.9.8-e023-r1
+date-released: 2026-11-26
+license: Apache-2.0
+url: "https://github.com/semantique-team/moth-50"
+repository-code: "https://github.com/semantique-team/moth-50"
+identifiers:
+  - type: url
+    value: "https://huggingface.co/semantique-team/moth-50"
+    description: "Model weights and browser demo package"
+  - type: url
+    value: "https://huggingface.co/datasets/semantique-team/moth-cs"
+    description: "Recorded Italian–English code-switching dataset (CC-BY-4.0)"
+  - type: url
+    value: "https://github.com/semantique-team/moth-50/blob/main/paper/main.pdf"
+    description: "Preprint (PDF)"
+keywords:
+  - speech recognition
+  - code-switching
+  - Italian
+  - English
+  - Whisper
+  - CTC
+  - ONNX
+  - browser

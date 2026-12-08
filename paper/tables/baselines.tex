@@ -1,0 +1,24 @@
+\begin{table}[t]
+  \centering
+  \small
+  \begin{tabular}{lrlrrrr}
+    \toprule
+    System & Size & T-600 WER & T-600 ETA & FLEURS-IT & FLEURS-EN & CS-FLEURS \\
+    \midrule
+    Moth-20 0.8.1 & 19.7\,MB & 24.08 & 55.23 & 20.16 & 49.81 & -- \\
+    \moth{} (product) & 49.2\,MB & 12.30 & 78.14 & 11.83 & 28.20 & 34.81 \\
+    Whisper large-v3-turbo, forced it & 1.62\,GB & 10.15 & 80.54 & -- & -- & 9.99 \\
+    Whisper large-v3-turbo, auto & 1.62\,GB & 11.96 & 84.76 & 2.30 & 4.35 & 10.06 \\
+    Parakeet-TDT-0.6B-v3 & 0.67\,GB & 12.24 & 81.88 & 3.70 & 5.85 & 12.73 \\
+    Canary-1B-v2, forced it & 3.92\,GB & 17.95 & 56.47 & 2.23 & -- & 14.56 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Frontier comparison on the same manifests. WER/ETA are percentages; ETA is
+  undefined on FLEURS and CS-FLEURS (no aligned English spans). A dash is a cell that was
+  not run or is undefined; forced-Italian decoding was not run on English-only FLEURS-EN,
+  nor for Whisper on FLEURS-IT. Sizes are the released
+  artifact (INT8 or fp16 checkpoint as published), not the runtime or dependencies. The
+  comparison is not matched in pretraining data, parameters or compute. Rows are
+  report-only and did not select the product.}
+  \label{tab:baseline}
+\end{table}

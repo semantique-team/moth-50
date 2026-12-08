@@ -20,6 +20,14 @@ runs/**/checkpoints/
 .idea/
 .vscode/
 
+# Paper build intermediates (main.pdf is tracked)
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.toc
+
 # Derived release packages (large binaries); keep the export report
 runs/**/release/
 runs/**/release-*/

@@ -873,6 +873,52 @@ sha256 is `ea1759b6…`, every runtime asset kept its sha256, the package is
   history of `2836a1e`; removing it from history is the owner's call. The
   hypotheses in `runs/E-008/` are MOTH-50 output and stay.
 
+## D38 — Public repository and the CC-BY-NC test set (2026-12-08)
+
+The repository is public and the paper is being released with it. The
+CC-BY-NC-4.0 CS-FLEURS-READ transcripts must not be redistributed, and the
+model card, README and paper say so.
+
+- `data/manifests/cs-fleurs-read.jsonl` (176 CC-BY-NC transcripts) is
+  gitignored and is **purged from the git history** with a history rewrite on
+  2026-12-08. The manifest is rebuilt reproducibly from the pinned download by
+  `tools/build_cs_fleurs_manifest.py` (report `runs/E-008/cs-fleurs-read-report.json`,
+  output sha256 `848c2eae…`).
+- Only MOTH-50's own hypotheses on that audio stay in `runs/E-008/`; they are
+  model output, not dataset text.
+- The label is explicit in `MODEL_CARD.md` (*External test-set labelling*), in
+  `README.md`, in the repository `NOTICE` and in the paper (data and validity
+  sections): **CC-BY-NC-4.0, test-only, never training, not redistributed**.
+- SwitchLingua is likewise CC-BY-NC-4.0 and was not used.
+- The rewrite was backed up as a git bundle before the force-push; the
+  annotated release tag is re-pointed to the rewritten release commit and the
+  GitHub Release is kept.
+
+## D39 — Paper and citation (2026-12-08)
+
+`paper/` holds the preprint source: the unmodified MIT `arxiv.sty` template,
+`main.tex`, generated figures, the generated E-028 baseline table and
+`main.pdf`. The paper is a system/case-study report with an explicit evidence
+boundary; it does not claim spontaneous code-switching or unseen-speaker
+generalisation on the mixed task.
+
+- **E-028 (new, report-only):** the frontier systems are run on the same
+  manifests (T-600, S1-dev, FLEURS-IT/EN, CS-FLEURS-READ) and scored with the
+  same normalizer and ETA definition. They never select the product. Outcome:
+  Parakeet and Whisper tie MOTH-50 on T-600 WER (paired CIs contain zero),
+  Whisper auto is ahead on T-600 ETA, forced-Italian Canary is worse, and every
+  frontier system is 8–25 pp better on FLEURS and CS-FLEURS. The paper reports
+  this as a trade-off (package size, CPU/browser deployment) and not as an
+  accuracy claim; the T-600 tie is in-domain and is not read as general parity.
+  Coverage was trimmed to one laptop and a paired comparison was added post hoc;
+  both are disclosed in `experiments/E-028-paper-baselines.md`.
+- **No ceiling read** (owner decision 2026-12-08): the report-only
+  teacher/frontier-API ceiling from E-008 is not run.
+- **No new ablations** (D34): E-013/E-014/E-019 arm A stay not planned; the
+  paper reports them as not run.
+- `CITATION.cff` and `.zenodo.json` are added; both cite the model, the dataset
+  and the paper and carry the Apache-2.0 software licence.
+
 ## Open questions
 
 - ~~Exact S1 recording plan: how many hours, which sessions, and which held-out
@@ -899,5 +945,7 @@ sha256 is `ea1759b6…`, every runtime asset kept its sha256, the package is
 - Is a later 25 Hz / conv-adapter variant worth testing once the 50 MB baseline
   exists? E-015 (25 Hz, only if the 1-thread browser gate fails) and E-014
   (convolution in the extra blocks).
-- Which NC external test set is acceptable for the paper, and how is it labelled
-  in the model card?
+- ~~Which NC external test set is acceptable for the paper, and how is it
+  labelled in the model card?~~ Resolved by D38: CS-FLEURS-READ, CC-BY-NC-4.0,
+  test-only and not redistributed; labelled in the model card, README, NOTICE
+  and paper, and purged from the git history.
