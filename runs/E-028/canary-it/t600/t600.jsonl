@@ -1,0 +1,600 @@
+{"id": "T-0001", "hyp": "Ho spostato il meeting a domani.", "latency_s": 0.5578}
+{"id": "T-0004", "hyp": "La deadline è fissata per venerdì.", "latency_s": 0.2014}
+{"id": "T-0007", "hyp": "Mi passi il file aggiornato.", "latency_s": 0.165}
+{"id": "T-0010", "hyp": "C'è un update importante da condividere.", "latency_s": 0.1995}
+{"id": "T-0013", "hyp": "Il backlog è pieno di richieste.", "latency_s": 0.1823}
+{"id": "T-0016", "hyp": "Mandami il link della riunione.", "latency_s": 0.1772}
+{"id": "T-0019", "hyp": "Il server non risponde da stamattina.", "latency_s": 0.2131}
+{"id": "T-0022", "hyp": "Ho trovato un bug nel codice.", "latency_s": 0.1771}
+{"id": "T-0025", "hyp": "Il merdo ha creato un conflitto.", "latency_s": 0.1788}
+{"id": "T-0028", "hyp": "Abbiamo raggiunto la prima milestone.", "latency_s": 0.181}
+{"id": "T-0031", "hyp": "Il nuovo collega è iniziato per inconscio di un bonding.", "latency_s": 0.2197}
+{"id": "T-0034", "hyp": "Ti mando un recap della riunione.", "latency_s": 0.1704}
+{"id": "T-0037", "hyp": "Manca uno slide nella presentazione.", "latency_s": 0.1738}
+{"id": "T-0040", "hyp": "Il forecast delle vendite è positivo?", "latency_s": 0.1668}
+{"id": "T-0043", "hyp": "L'azienda offre un bon welfare.", "latency_s": 0.1757}
+{"id": "T-0046", "hyp": "Il coworking chiude per le feste.", "latency_s": 0.1824}
+{"id": "T-0049", "hyp": "Facciamo una break di dieci minuti?", "latency_s": 0.1884}
+{"id": "T-0052", "hyp": "La delivery è prevista per venerdì.", "latency_s": 0.1734}
+{"id": "T-0055", "hyp": "La start-up ha raccolto un finanziamento.", "latency_s": 0.1818}
+{"id": "T-0058", "hyp": "Il manager ha convocato tutti.", "latency_s": 0.154}
+{"id": "T-0061", "hyp": "È un profilo senior molto richiesto.", "latency_s": 0.1674}
+{"id": "T-0064", "hyp": "I dati del mese sono pronti.", "latency_s": 0.1418}
+{"id": "T-0067", "hyp": "Il website è ancora in costruzione.", "latency_s": 0.1666}
+{"id": "T-0070", "hyp": "I pagamenti e le altre bombine.", "latency_s": 0.1614}
+{"id": "T-0073", "hyp": "La shipping è gratuita, sopra i cinquanta euro.", "latency_s": 0.2092}
+{"id": "T-0076", "hyp": "La warranty copre due anni.", "latency_s": 0.1513}
+{"id": "T-0079", "hyp": "Il bot risponde automaticamente.", "latency_s": 0.1559}
+{"id": "T-0082", "hyp": "Il modello risponde in fretta.", "latency_s": 0.1718}
+{"id": "T-0085", "hyp": "Il sito chiede di accettare i cookie.", "latency_s": 0.19}
+{"id": "T-0088", "hyp": "Ho ricevuto un tentativo di phishing.", "latency_s": 0.1781}
+{"id": "T-0091", "hyp": "Il programma antivirus ha trovato un problema.", "latency_s": 0.1825}
+{"id": "T-0094", "hyp": "Serve un restante per applicare le modifiche.", "latency_s": 0.2037}
+{"id": "T-0097", "hyp": "Premi Start per iniziare.", "latency_s": 0.154}
+{"id": "T-0100", "hyp": "Metti in pose la musica.", "latency_s": 0.1513}
+{"id": "T-0103", "hyp": "Guardo lo streaming sul portatile.", "latency_s": 0.1928}
+{"id": "T-0106", "hyp": "Il login non funziona.", "latency_s": 0.1405}
+{"id": "T-0109", "hyp": "Ho creato una folder nuova.", "latency_s": 0.1573}
+{"id": "T-0112", "hyp": "Mi mandi uno scag in shot?", "latency_s": 0.1562}
+{"id": "T-0115", "hyp": "Quel meme è diventente.", "latency_s": 0.1476}
+{"id": "T-0118", "hyp": "Ho lasciato un comment sotto la foto.", "latency_s": 0.1703}
+{"id": "T-0121", "hyp": "Ho fatto un follow subito.", "latency_s": 0.1434}
+{"id": "T-0124", "hyp": "Ho messo un like alla foto.", "latency_s": 0.1679}
+{"id": "T-0127", "hyp": "Questo weekend resto a casa.", "latency_s": 0.1405}
+{"id": "T-0130", "hyp": "Ascolto un podcast mentre cucino.", "latency_s": 0.1843}
+{"id": "T-0133", "hyp": "Ho cambiato smartphone quest'anno.", "latency_s": 0.174}
+{"id": "T-0136", "hyp": "Il computer si è bloccato.", "latency_s": 0.1459}
+{"id": "T-0139", "hyp": "Lo scanner non legge i documenti.", "latency_s": 0.1748}
+{"id": "T-0142", "hyp": "Ho letto la mia email stamattina.", "latency_s": 0.1717}
+{"id": "T-0145", "hyp": "Abbiamo prenotato un hostel in centro.", "latency_s": 0.1778}
+{"id": "T-0148", "hyp": "Siamo andati in un club fino a tardi.", "latency_s": 0.1736}
+{"id": "T-0151", "hyp": "Mi hanno chiesto un quick update sul progetto.", "latency_s": 0.202}
+{"id": "T-0154", "hyp": "Il gruppo ha fatto una code review ieri.", "latency_s": 0.1939}
+{"id": "T-0157", "hyp": "Il servizio di customer care è migliorato.", "latency_s": 0.1718}
+{"id": "T-0160", "hyp": "Facciamo smatto a King due giorni a settimana.", "latency_s": 0.2261}
+{"id": "T-0163", "hyp": "Abbiamo mangiato in un fast food.", "latency_s": 0.1682}
+{"id": "T-0166", "hyp": "Dobbiamo check out entro le undici.", "latency_s": 0.1677}
+{"id": "T-0169", "hyp": "Kick-off del progetto è lunedì.", "latency_s": 0.1809}
+{"id": "T-0172", "hyp": "Hanno fatto uno spin-off della divisione.", "latency_s": 0.2169}
+{"id": "T-0175", "hyp": "Ho preparato una to-do list per domani.", "latency_s": 0.172}
+{"id": "T-0178", "hyp": "Se avete un proof of concept prima di partire.", "latency_s": 0.1911}
+{"id": "T-0181", "hyp": "Test, end to end.", "latency_s": 0.1391}
+{"id": "T-0184", "hyp": "Cerchiamo uno sviluppatore full stack.", "latency_s": 0.1796}
+{"id": "T-0187", "hyp": "Il corso copre le soft skills.", "latency_s": 0.1579}
+{"id": "T-0190", "hyp": "La roadmap è stata condivisa.", "latency_s": 0.1593}
+{"id": "T-0193", "hyp": "La landing page non converte.", "latency_s": 0.1569}
+{"id": "T-0196", "hyp": "Gestiamo i social media dell'azienda.", "latency_s": 0.175}
+{"id": "T-0199", "hyp": "Curo il mio personal brand.", "latency_s": 0.1359}
+{"id": "T-0202", "hyp": "Il decision making è troppo lento.", "latency_s": 0.1602}
+{"id": "T-0205", "hyp": "Facciamo un brainstorming domani.", "latency_s": 0.1691}
+{"id": "T-0208", "hyp": "Ho comprato uno smartphone nuovo.", "latency_s": 0.1553}
+{"id": "T-0211", "hyp": "Ho una video call alle dieci.", "latency_s": 0.1371}
+{"id": "T-0214", "hyp": "Il file sharing è bloccato.", "latency_s": 0.1625}
+{"id": "T-0217", "hyp": "Il firewall blocca il traffico.", "latency_s": 0.1723}
+{"id": "T-0220", "hyp": "Devo log out prima di uscire.", "latency_s": 0.1736}
+{"id": "T-0223", "hyp": "Ho fatto check out dal sito.", "latency_s": 0.1527}
+{"id": "T-0226", "hyp": "Fai zoom in sulla foto.", "latency_s": 0.1472}
+{"id": "T-0229", "hyp": "Scorri scroll up all'inizio.", "latency_s": 0.1814}
+{"id": "T-0232", "hyp": "Attiva la dark mode la sera.", "latency_s": 0.1509}
+{"id": "T-0235", "hyp": "Guardo il film in full screen.", "latency_s": 0.1618}
+{"id": "T-0238", "hyp": "Facciamo un sincap veloce.", "latency_s": 0.1717}
+{"id": "T-0241", "hyp": "La release note è pronta.", "latency_s": 0.1505}
+{"id": "T-0244", "hyp": "Il product owner ha deciso.", "latency_s": 0.1405}
+{"id": "T-0247", "hyp": "Il bailey stand up è alle nove.", "latency_s": 0.1528}
+{"id": "T-0250", "hyp": "Manca l'acceptance criteria nella richiesta.", "latency_s": 0.2118}
+{"id": "T-0253", "hyp": "Ho comprato le cuffie su Amazon.", "latency_s": 0.1707}
+{"id": "T-0256", "hyp": "Pago tutto con PayPal?", "latency_s": 0.1786}
+{"id": "T-0259", "hyp": "Scrivo tutto su Notion.", "latency_s": 0.1472}
+{"id": "T-0262", "hyp": "La ciate su slak.", "latency_s": 0.1353}
+{"id": "T-0265", "hyp": "Ho caricato il video su YouTube.", "latency_s": 0.1512}
+{"id": "T-0268", "hyp": "La diretta è su Twitch?", "latency_s": 0.1388}
+{"id": "T-0271", "hyp": "La mail a su Gmail", "latency_s": 0.1372}
+{"id": "T-0274", "hyp": "Il progetto è sotterrello?", "latency_s": 0.1514}
+{"id": "T-0277", "hyp": "Ho prenotato con Booking.", "latency_s": 0.1464}
+{"id": "T-0280", "hyp": "Il viaggio sul Flexboost.", "latency_s": 0.1541}
+{"id": "T-0283", "hyp": "Ho ordinato su Justit?", "latency_s": 0.1418}
+{"id": "T-0286", "hyp": "Il mobile è di Ikea?", "latency_s": 0.1378}
+{"id": "T-0289", "hyp": "Il gioco è su Xbox?", "latency_s": 0.1452}
+{"id": "T-0292", "hyp": "La serie è su Disney Plus?", "latency_s": 0.1505}
+{"id": "T-0295", "hyp": "Il podcast è su Audible.", "latency_s": 0.1438}
+{"id": "T-0298", "hyp": "Il backup sui cloud", "latency_s": 0.146}
+{"id": "T-0301", "hyp": "Il documento è su One Drive.", "latency_s": 0.1473}
+{"id": "T-0304", "hyp": "La chat su WhatsApp.", "latency_s": 0.1612}
+{"id": "T-0307", "hyp": "La riunione su Webex?", "latency_s": 0.1587}
+{"id": "T-0310", "hyp": "Il sito è su WordPress?", "latency_s": 0.1542}
+{"id": "T-0313", "hyp": "Il CRM è su Saleforce?", "latency_s": 0.1919}
+{"id": "T-0316", "hyp": "Il codice è su Bitbucket.", "latency_s": 0.1628}
+{"id": "T-0319", "hyp": "Il database è su MongoDB.", "latency_s": 0.1665}
+{"id": "T-0322", "hyp": "La password è sul Last Pass.", "latency_s": 0.161}
+{"id": "T-0325", "hyp": "La musica è subtitol?", "latency_s": 0.1462}
+{"id": "T-0328", "hyp": "Il telefono è un iPhone?", "latency_s": 0.1373}
+{"id": "T-0331", "hyp": "Le cuffie sono Apple's.", "latency_s": 0.151}
+{"id": "T-0334", "hyp": "La casa è smart con Alexa?", "latency_s": 0.1503}
+{"id": "T-0337", "hyp": "Ho noleggiato un monopattino Lime", "latency_s": 0.1718}
+{"id": "T-0340", "hyp": "La cena è da Burger King.", "latency_s": 0.1494}
+{"id": "T-0343", "hyp": "Il gelato è di Baskin Robbins.", "latency_s": 0.1745}
+{"id": "T-0346", "hyp": "La cioccolata è di Cadbury?", "latency_s": 0.1734}
+{"id": "T-0349", "hyp": "Ho prenotato un tavolo con The Fox.", "latency_s": 0.17}
+{"id": "T-0352", "hyp": "I eroi della campagna e altri.", "latency_s": 0.1514}
+{"id": "T-0355", "hyp": "Il cefo vuole i numeri?", "latency_s": 0.1499}
+{"id": "T-0358", "hyp": "Repanto IT è in riunione.", "latency_s": 0.1655}
+{"id": "T-0361", "hyp": "Il servizio PI è documentato bene?", "latency_s": 0.1518}
+{"id": "T-0364", "hyp": "Ho aggiunto RAM al puntatile.", "latency_s": 0.1594}
+{"id": "T-0367", "hyp": "Ti mando il PDF firmato?", "latency_s": 0.1523}
+{"id": "T-0370", "hyp": "Il CHM è aggiornato.", "latency_s": 0.1483}
+{"id": "T-0373", "hyp": "Il PIN è sbagliato?", "latency_s": 0.1544}
+{"id": "T-0376", "hyp": "Mi è arrivato un sms di conferma.", "latency_s": 0.1678}
+{"id": "T-0379", "hyp": "Il tempo eta è di due giorni.", "latency_s": 0.1747}
+{"id": "T-0382", "hyp": "Il Roy non copre i costi.", "latency_s": 0.1543}
+{"id": "T-0385", "hyp": "Il CFO ha chiesto un taglio.", "latency_s": 0.1702}
+{"id": "T-0388", "hyp": "Gli OKR cambiano ogni trimestre.", "latency_s": 0.1474}
+{"id": "T-0391", "hyp": "La CPU è al novanta per cento.", "latency_s": 0.1769}
+{"id": "T-0394", "hyp": "Il disco SSD è più veloce.", "latency_s": 0.1689}
+{"id": "T-0397", "hyp": "L'indirizzo URL è cambiato.", "latency_s": 0.1722}
+{"id": "T-0400", "hyp": "Il sistema ERP costa troppo.", "latency_s": 0.1655}
+{"id": "T-0403", "hyp": "Il codice OTP è scaduto.", "latency_s": 0.1758}
+{"id": "T-0406", "hyp": "Lo strumento EI ha risposto male.", "latency_s": 0.1716}
+{"id": "T-0409", "hyp": "Il KPI di vendita è basso.", "latency_s": 0.1759}
+{"id": "T-0412", "hyp": "Ho forwardato il messaggio al capo.", "latency_s": 0.1592}
+{"id": "T-0415", "hyp": "Crollato la pagina fino in fondo.", "latency_s": 0.1614}
+{"id": "T-0418", "hyp": "Ho postato una foto ieri sera.", "latency_s": 0.159}
+{"id": "T-0421", "hyp": "Mi sono loggato con le credenziali nuove.", "latency_s": 0.1862}
+{"id": "T-0424", "hyp": "Ho schedulato la riunione per giovedì.", "latency_s": 0.1796}
+{"id": "T-0427", "hyp": "Ho fissato l'errore in produzione.", "latency_s": 0.171}
+{"id": "T-0430", "hyp": "Ho pushato le modifiche sul ramo.", "latency_s": 0.1686}
+{"id": "T-0433", "hyp": "Ho flaggato il messaggio come urgente.", "latency_s": 0.1944}
+{"id": "T-0436", "hyp": "Ho upgradato il programma.", "latency_s": 0.1542}
+{"id": "T-0439", "hyp": "Ho droppato la funzione dal progetto.", "latency_s": 0.165}
+{"id": "T-0442", "hyp": "Ho strimmato la partita.", "latency_s": 0.139}
+{"id": "T-0445", "hyp": "Ho photoshoppato la foto?", "latency_s": 0.1506}
+{"id": "T-0448", "hyp": "Ho stoppato il programma?", "latency_s": 0.139}
+{"id": "T-0451", "hyp": "Ho formattato il disco?", "latency_s": 0.1414}
+{"id": "T-0454", "hyp": "Ho mailato il resoconto?", "latency_s": 0.15}
+{"id": "T-0457", "hyp": "Il nuovo collega è stato onbordato?", "latency_s": 0.1585}
+{"id": "T-0460", "hyp": "Ho picciato la proposta?", "latency_s": 0.1405}
+{"id": "T-0463", "hyp": "Ho commentato la foto?", "latency_s": 0.1371}
+{"id": "T-0466", "hyp": "Ho unfollowato quel profilo?", "latency_s": 0.1485}
+{"id": "T-0469", "hyp": "Ho scioppato tutto il pomeriggio.", "latency_s": 0.1577}
+{"id": "T-0472", "hyp": "Dobbiamo taggare le foto dell'evento?", "latency_s": 0.2105}
+{"id": "T-0475", "hyp": "Devo downloadare il programma.", "latency_s": 0.1581}
+{"id": "T-0478", "hyp": "Possiamo chattare domani?", "latency_s": 0.1489}
+{"id": "T-0481", "hyp": "Dobbiamo settare il calendario.", "latency_s": 0.1492}
+{"id": "T-0484", "hyp": "Possiamo splittare il lavoro?", "latency_s": 0.1587}
+{"id": "T-0487", "hyp": "Dobbiamo pecciare il sistema.", "latency_s": 0.1477}
+{"id": "T-0490", "hyp": "Possiamo immergere il ramo?", "latency_s": 0.1448}
+{"id": "T-0493", "hyp": "Secondo me, we would wait ancora un giorno.", "latency_s": 0.2177}
+{"id": "T-0496", "hyp": "Non capisco what you mean.", "latency_s": 0.1417}
+{"id": "T-0499", "hyp": "Secondo me, è un'ottima idea.", "latency_s": 0.1763}
+{"id": "T-0502", "hyp": "Il cliente ha detto We need it now.", "latency_s": 0.1517}
+{"id": "T-0505", "hyp": "Non è colpa mia, il sistema è rotto.", "latency_s": 0.1824}
+{"id": "T-0508", "hyp": "Non ci credo, that's amazing.", "latency_s": 0.1682}
+{"id": "T-0511", "hyp": "Il piano è chiaro, let's us start!", "latency_s": 0.1749}
+{"id": "T-0514", "hyp": "Non ho capito, can you repeat that?", "latency_s": 0.1663}
+{"id": "T-0517", "hyp": "Il caffè è pronto? Come and get it!", "latency_s": 0.1803}
+{"id": "T-0520", "hyp": "Il treno è in ritardo, as usual.", "latency_s": 0.1734}
+{"id": "T-0523", "hyp": "La serie era bella, I Want to See It Again.", "latency_s": 0.2091}
+{"id": "T-0526", "hyp": "Il capo è arrabbiato, we should be careful.", "latency_s": 0.1955}
+{"id": "T-0529", "hyp": "La strada è chiusa, abbiamo bisogno di un'altra via.", "latency_s": 0.2073}
+{"id": "T-0532", "hyp": "Ho visto il messaggio, I will reply later.", "latency_s": 0.1717}
+{"id": "T-0535", "hyp": "Domani piove, dovremmo stare dentro.", "latency_s": 0.1612}
+{"id": "T-0538", "hyp": "La bici è rotta, I will walk instead.", "latency_s": 0.2037}
+{"id": "T-0541", "hyp": "Offinito Il Libro, era davvero buono.", "latency_s": 0.1972}
+{"id": "T-0544", "hyp": "Il mio telefono è scarico, do you have a charger?", "latency_s": 0.2055}
+{"id": "T-0547", "hyp": "Il progetto è complicato, we need more people.", "latency_s": 0.1778}
+{"id": "T-0550", "hyp": "La giornata è stata lunga, I am going to bed.", "latency_s": 0.1996}
+{"id": "T-0553", "hyp": "Ho comprato il pane e il latte al mercato.", "latency_s": 0.1757}
+{"id": "T-0556", "hyp": "Il treno per Milano parte alle sette.", "latency_s": 0.165}
+{"id": "T-0559", "hyp": "Ho dimenticato le chiavi in ufficio.", "latency_s": 0.1855}
+{"id": "T-0562", "hyp": "La lavatrice si è rotta ieri sera.", "latency_s": 0.1811}
+{"id": "T-0565", "hyp": "Mia sorella si sposa a giugno.", "latency_s": 0.1722}
+{"id": "T-0568", "hyp": "Abbiamo visto una mostra molto bella.", "latency_s": 0.1519}
+{"id": "T-0571", "hyp": "Il cuoco ha preparato una zuppa calda.", "latency_s": 0.178}
+{"id": "T-0574", "hyp": "D'estate andiamo al mare con i bambini.", "latency_s": 0.1768}
+{"id": "T-0577", "hyp": "La cena è pronta alle otto e mezza.", "latency_s": 0.1753}
+{"id": "T-0580", "hyp": "La festa di paese è durata fino tardi.", "latency_s": 0.1765}
+{"id": "T-0583", "hyp": "Il dispiegamento è programmato per stasera.", "latency_s": 0.1878}
+{"id": "T-0586", "hyp": "Il treno è in ritardo di nuovo.", "latency_s": 0.1551}
+{"id": "T-0589", "hyp": "Il tempo è bello oggi.", "latency_s": 0.1358}
+{"id": "T-0592", "hyp": "I bambini stanno giocando nel giardino.", "latency_s": 0.1822}
+{"id": "T-0595", "hyp": "Sta cercando un nuovo lavoro.", "latency_s": 0.1331}
+{"id": "T-0598", "hyp": "Ho lasciato le chiavi in ufficio.", "latency_s": 0.1664}
+{"id": "T-0002", "hyp": "Oggi è una folcone il capo.", "latency_s": 0.1642}
+{"id": "T-0005", "hyp": "Il budget del progetto è finito.", "latency_s": 0.1539}
+{"id": "T-0008", "hyp": "Il team è cresciuto quest'anno.", "latency_s": 0.1528}
+{"id": "T-0011", "hyp": "Il deploy è andato a buon fine.", "latency_s": 0.1975}
+{"id": "T-0014", "hyp": "Prepariamo una demo per il cliente.", "latency_s": 0.168}
+{"id": "T-0017", "hyp": "Ho cambiato le impostazioni del mio account.", "latency_s": 0.1793}
+{"id": "T-0020", "hyp": "Ho salvato tutto sul cloud.", "latency_s": 0.1543}
+{"id": "T-0023", "hyp": "Ho fatto un commit con le modifiche.", "latency_s": 0.1588}
+{"id": "T-0026", "hyp": "La release esce la prossima settimana.", "latency_s": 0.1744}
+{"id": "T-0029", "hyp": "Partecipa a un workshop domani.", "latency_s": 0.1727}
+{"id": "T-0032", "hyp": "Lo stand up è alle nove.", "latency_s": 0.1312}
+{"id": "T-0035", "hyp": "Il brief è pronto per il cliente.", "latency_s": 0.1733}
+{"id": "T-0038", "hyp": "Il template ha troppe colonne.", "latency_s": 0.1508}
+{"id": "T-0041", "hyp": "Abbiamo raggiunto il target trimestrale.", "latency_s": 0.1687}
+{"id": "T-0044", "hyp": "Ho comprato uno smartwatch per allenarmi.", "latency_s": 0.193}
+{"id": "T-0047", "hyp": "Ho lasciato la bici nel box.", "latency_s": 0.1522}
+{"id": "T-0050", "hyp": "Il lunch è offerto dall'azienda.", "latency_s": 0.1802}
+{"id": "T-0053", "hyp": "Il launch del progetto è a maggio.", "latency_s": 0.1738}
+{"id": "T-0056", "hyp": "La scale up assume dieci persone.", "latency_s": 0.1622}
+{"id": "T-0059", "hyp": "Il director ha approvato il piano.", "latency_s": 0.1607}
+{"id": "T-0062", "hyp": "Hanno assunto un junior per il supporto.", "latency_s": 0.1849}
+{"id": "T-0065", "hyp": "L'hosting costa troppo.", "latency_s": 0.1583}
+{"id": "T-0068", "hyp": "La landing non converte abbastanza.", "latency_s": 0.1603}
+{"id": "T-0071", "hyp": "La invoice è stata inviata.", "latency_s": 0.154}
+{"id": "T-0074", "hyp": "Il tracking dice che arriva domani.", "latency_s": 0.1584}
+{"id": "T-0077", "hyp": "Il customer ha scritto al supporto.", "latency_s": 0.1663}
+{"id": "T-0080", "hyp": "Ho aperto una chat con l'assistenza.", "latency_s": 0.1724}
+{"id": "T-0083", "hyp": "Il token scade tra un'ora.", "latency_s": 0.1504}
+{"id": "T-0086", "hyp": "È apparso un pop-up fastidioso.", "latency_s": 0.1662}
+{"id": "T-0089", "hyp": "Il malware ha bloccato tutto.", "latency_s": 0.1435}
+{"id": "T-0092", "hyp": "Ho fatto un upgrade del sistema.", "latency_s": 0.1516}
+{"id": "T-0095", "hyp": "Dopo il reboot funziona tutto.", "latency_s": 0.1608}
+{"id": "T-0098", "hyp": "Permi stop per fermare tutto.", "latency_s": 0.1376}
+{"id": "T-0101", "hyp": "Premi i record per registrare.", "latency_s": 0.1448}
+{"id": "T-0104", "hyp": "Il do-load è quasi finito.", "latency_s": 0.171}
+{"id": "T-0107", "hyp": "Ho fatto log out per sicurezza.", "latency_s": 0.1447}
+{"id": "T-0110", "hyp": "Il desktop è pieno di icone.", "latency_s": 0.1688}
+{"id": "T-0113", "hyp": "Ci siamo fatti un selfie al mare.", "latency_s": 0.1527}
+{"id": "T-0116", "hyp": "Mi ha mandato una GIF buffa.", "latency_s": 0.1683}
+{"id": "T-0119", "hyp": "Ho fatto share del messaggio.", "latency_s": 0.1466}
+{"id": "T-0122", "hyp": "Ho dovuto bloccare quel contatto.", "latency_s": 0.1726}
+{"id": "T-0125", "hyp": "Ho trovato un match interessante.", "latency_s": 0.1481}
+{"id": "T-0128", "hyp": "Ho fatto shopping tutto il pomeriggio.", "latency_s": 0.1654}
+{"id": "T-0131", "hyp": "Ho visto il trailer ieri sera.", "latency_s": 0.1503}
+{"id": "T-0134", "hyp": "Uso il tablet per leggere.", "latency_s": 0.1447}
+{"id": "T-0137", "hyp": "Il mouse non funziona più.", "latency_s": 0.145}
+{"id": "T-0140", "hyp": "Il router è sul tavolo.", "latency_s": 0.1365}
+{"id": "T-0143", "hyp": "Ho comprato tutto online.", "latency_s": 0.1245}
+{"id": "T-0146", "hyp": "Faccio running tre volte a settimana.", "latency_s": 0.168}
+{"id": "T-0149", "hyp": "Ci vediamo al pub alle sei.", "latency_s": 0.1435}
+{"id": "T-0152", "hyp": "Facciamo un ketchup domani mattina.", "latency_s": 0.1783}
+{"id": "T-0155", "hyp": "Ho aperto una pull request per la correzione.", "latency_s": 0.1868}
+{"id": "T-0158", "hyp": "Studiamo machine learning all'università.", "latency_s": 0.1817}
+{"id": "T-0161", "hyp": "La squadra ha fatto team building in montagna.", "latency_s": 0.1819}
+{"id": "T-0164", "hyp": "Prendiamo il cibo tecaway stasera.", "latency_s": 0.1863}
+{"id": "T-0167", "hyp": "Ti scrivo per un follow up sulla proposta.", "latency_s": 0.1651}
+{"id": "T-0170", "hyp": "Dobbiamo roll out la funzione a tutti.", "latency_s": 0.1591}
+{"id": "T-0173", "hyp": "La startup ha trovato un investitore.", "latency_s": 0.1655}
+{"id": "T-0176", "hyp": "Seguiamo le best practices del settore.", "latency_s": 0.1639}
+{"id": "T-0179", "hyp": "Il return on investment è ancora basso.", "latency_s": 0.1613}
+{"id": "T-0182", "hyp": "I dati arrivano in real time.", "latency_s": 0.1368}
+{"id": "T-0185", "hyp": "Il lavoro sul front-end è finito.", "latency_s": 0.1543}
+{"id": "T-0188", "hyp": "Manca una hard skill nel gruppo.", "latency_s": 0.1691}
+{"id": "T-0191", "hyp": "La timeline è troppo stretta.", "latency_s": 0.1464}
+{"id": "T-0194", "hyp": "La home page è lenta.", "latency_s": 0.1405}
+{"id": "T-0197", "hyp": "Facciamo digital marketing da un anno.", "latency_s": 0.1516}
+{"id": "T-0200", "hyp": "Ho seguito un corso di public speaking.", "latency_s": 0.1683}
+{"id": "T-0203", "hyp": "Miglioro il mio time management.", "latency_s": 0.1605}
+{"id": "T-0206", "hyp": "Cambio mindset ogni tanto.", "latency_s": 0.1431}
+{"id": "T-0209", "hyp": "Lo touchscreen non risponde.", "latency_s": 0.1626}
+{"id": "T-0212", "hyp": "Partecipa a una conference con le lunghe.", "latency_s": 0.1795}
+{"id": "T-0215", "hyp": "Il cloud storage è quasi pieno.", "latency_s": 0.1611}
+{"id": "T-0218", "hyp": "Ho fatto un backup dei file.", "latency_s": 0.1438}
+{"id": "T-0221", "hyp": "Ho fatto sign up al servizio.", "latency_s": 0.1366}
+{"id": "T-0224", "hyp": "Dovevo pagare il caricatore?", "latency_s": 0.1546}
+{"id": "T-0227", "hyp": "Fai zoom out per vedere tutto.", "latency_s": 0.1468}
+{"id": "T-0230", "hyp": "Fai swipe left per cancellare.", "latency_s": 0.1736}
+{"id": "T-0233", "hyp": "Uso la light mod di giorno.", "latency_s": 0.1361}
+{"id": "T-0236", "hyp": "Uso lo split screen sul portatile.", "latency_s": 0.1706}
+{"id": "T-0239", "hyp": "Abbiamo fatto un wrap up della giornata.", "latency_s": 0.173}
+{"id": "T-0242", "hyp": "Il bug reporter è stato chiuso.", "latency_s": 0.157}
+{"id": "T-0245", "hyp": "Lo scrum master ha convocato il gruppo.", "latency_s": 0.176}
+{"id": "T-0248", "hyp": "Prepariamo il pitch deck per lunedì.", "latency_s": 0.1767}
+{"id": "T-0251", "hyp": "Apri Spotify e metti la playlist.", "latency_s": 0.1682}
+{"id": "T-0254", "hyp": "Prenota un appartamento su Airbnb.", "latency_s": 0.1687}
+{"id": "T-0257", "hyp": "Ho salvato il documento su Google Drive.", "latency_s": 0.1683}
+{"id": "T-0260", "hyp": "Il design è su Figma.", "latency_s": 0.1364}
+{"id": "T-0263", "hyp": "Facciamo una call su Zoom.", "latency_s": 0.1504}
+{"id": "T-0266", "hyp": "La foto è su Instagram.", "latency_s": 0.1356}
+{"id": "T-0269", "hyp": "Ascolto musica su Apple Music.", "latency_s": 0.1487}
+{"id": "T-0272", "hyp": "Il file è su Dropbox.", "latency_s": 0.1587}
+{"id": "T-0275", "hyp": "Il task è su Asana.", "latency_s": 0.1373}
+{"id": "T-0278", "hyp": "Il volo è su Skyscanner.", "latency_s": 0.1552}
+{"id": "T-0281", "hyp": "La corsa è con Uber.", "latency_s": 0.132}
+{"id": "T-0284", "hyp": "Il vestito è di Zalando.", "latency_s": 0.1415}
+{"id": "T-0287", "hyp": "Il gioco è su Steam.", "latency_s": 0.132}
+{"id": "T-0290", "hyp": "La partita è su Nintendo Switch.", "latency_s": 0.1559}
+{"id": "T-0293", "hyp": "Lo sport è sulla zona.", "latency_s": 0.1311}
+{"id": "T-0296", "hyp": "Il libro è su Kindle.", "latency_s": 0.1326}
+{"id": "T-0299", "hyp": "La nota è su Apple Noods.", "latency_s": 0.149}
+{"id": "T-0302", "hyp": "Il foglio è su Excel.", "latency_s": 0.1365}
+{"id": "T-0305", "hyp": "Il messaggio su Telegram.", "latency_s": 0.1417}
+{"id": "T-0308", "hyp": "La lavagna è su Miro.", "latency_s": 0.1409}
+{"id": "T-0311", "hyp": "Il negozio è su Shopify.", "latency_s": 0.1543}
+{"id": "T-0314", "hyp": "Il ticket è su Zendesk.", "latency_s": 0.1521}
+{"id": "T-0317", "hyp": "La build è su Jenkins.", "latency_s": 0.1335}
+{"id": "T-0320", "hyp": "Il Cita sul Cloudflare.", "latency_s": 0.1394}
+{"id": "T-0323", "hyp": "Le foto sono su Shatterstock.", "latency_s": 0.1571}
+{"id": "T-0326", "hyp": "Il file è sui transfer.", "latency_s": 0.1408}
+{"id": "T-0329", "hyp": "Il tablet è un iPad.", "latency_s": 0.1326}
+{"id": "T-0332", "hyp": "Lo speaker è un eco.", "latency_s": 0.1447}
+{"id": "T-0335", "hyp": "Il robot è rumba.", "latency_s": 0.1313}
+{"id": "T-0338", "hyp": "La colazione è di Starbucks.", "latency_s": 0.1411}
+{"id": "T-0341", "hyp": "Il pollo è di KFC.", "latency_s": 0.1411}
+{"id": "T-0344", "hyp": "Le patatine sono di Walkers.", "latency_s": 0.1584}
+{"id": "T-0347", "hyp": "lo shampoo e le head and shoulders.", "latency_s": 0.1959}
+{"id": "T-0350", "hyp": "Il ristorante è su TripAdvisor.", "latency_s": 0.1939}
+{"id": "T-0353", "hyp": "Il Sio ha scritto a tutti.", "latency_s": 0.1727}
+{"id": "T-0356", "hyp": "Il CEO segue le operazioni.", "latency_s": 0.1522}
+{"id": "T-0359", "hyp": "Gli occhiali sono stati definiti.", "latency_s": 0.1468}
+{"id": "T-0362", "hyp": "La CPU è al massimo.", "latency_s": 0.1398}
+{"id": "T-0365", "hyp": "Il disco SSD è quasi pieno.", "latency_s": 0.1711}
+{"id": "T-0368", "hyp": "Il urlo non è valido.", "latency_s": 0.1325}
+{"id": "T-0371", "hyp": "Il sistema IRP è andato in tilt.", "latency_s": 0.1609}
+{"id": "T-0374", "hyp": "Ho ricevuto un ATP sul telefono.", "latency_s": 0.1716}
+{"id": "T-0377", "hyp": "Lo strumento AI ci aiuta a scrivere.", "latency_s": 0.185}
+{"id": "T-0380", "hyp": "Rispondi, Asappe, per favore.", "latency_s": 0.1788}
+{"id": "T-0383", "hyp": "Il Sio arriva domani.", "latency_s": 0.1372}
+{"id": "T-0386", "hyp": "Il reparto di Char organizza il colloquio.", "latency_s": 0.1779}
+{"id": "T-0389", "hyp": "Il prodotto MVP esce a giugno.", "latency_s": 0.172}
+{"id": "T-0392", "hyp": "La GPU è trocca.", "latency_s": 0.1533}
+{"id": "T-0395", "hyp": "La chiave USB nel cassetto.", "latency_s": 0.1561}
+{"id": "T-0398", "hyp": "Le FAQ non rispondono alla domanda.", "latency_s": 0.1621}
+{"id": "T-0401", "hyp": "Il piano Sass è mensile.", "latency_s": 0.1402}
+{"id": "T-0404", "hyp": "Il codice QR è nel tavolo.", "latency_s": 0.1536}
+{"id": "T-0407", "hyp": "Il POC richiede due settimane.", "latency_s": 0.161}
+{"id": "T-0410", "hyp": "Manda tutto a Zappa.", "latency_s": 0.1285}
+{"id": "T-0413", "hyp": "Mi hanno taggato in una foto.", "latency_s": 0.1472}
+{"id": "T-0416", "hyp": "Ho dunque lodato il documento sul portatile.", "latency_s": 0.1756}
+{"id": "T-0419", "hyp": "Abbiamo chattato per un'ora.", "latency_s": 0.1477}
+{"id": "T-0422", "hyp": "Ho settato il calendario per lunedì.", "latency_s": 0.1603}
+{"id": "T-0425", "hyp": "Abbiamo splittato il lavoro in due parti.", "latency_s": 0.1614}
+{"id": "T-0428", "hyp": "Ho pacciato il sistema.", "latency_s": 0.1343}
+{"id": "T-0431", "hyp": "Ho merggiato il ramo principale.", "latency_s": 0.1561}
+{"id": "T-0434", "hyp": "Ho rifresciato la pagina.", "latency_s": 0.1468}
+{"id": "T-0437", "hyp": "Ho becappato i lati.", "latency_s": 0.1336}
+{"id": "T-0440", "hyp": "Ho bannato l'utente.", "latency_s": 0.1391}
+{"id": "T-0443", "hyp": "O Google è dolnome!", "latency_s": 0.1257}
+{"id": "T-0446", "hyp": "Ho zoomato sull'immagine.", "latency_s": 0.1465}
+{"id": "T-0449", "hyp": "Ho strattato il sistema.", "latency_s": 0.1276}
+{"id": "T-0452", "hyp": "Ho printato il documento.", "latency_s": 0.1326}
+{"id": "T-0455", "hyp": "Ho pingato il sistema.", "latency_s": 0.1267}
+{"id": "T-0458", "hyp": "Ho briffato la squadra.", "latency_s": 0.1468}
+{"id": "T-0461", "hyp": "Ho taggettato il pubblico giusto.", "latency_s": 0.1658}
+{"id": "T-0464", "hyp": "Ho scerato il documento.", "latency_s": 0.1354}
+{"id": "T-0467", "hyp": "Ho bloccato quel contatto.", "latency_s": 0.1324}
+{"id": "T-0470", "hyp": "Dobbiamo deponiare Endroverdi.", "latency_s": 0.1663}
+{"id": "T-0473", "hyp": "Voglio linkare il documento nel messaggio.", "latency_s": 0.1579}
+{"id": "T-0476", "hyp": "Provo a fare il documento.", "latency_s": 0.1363}
+{"id": "T-0479", "hyp": "Devi cliccare sul pulsante.", "latency_s": 0.1515}
+{"id": "T-0482", "hyp": "Prova a risettare il telefono.", "latency_s": 0.1703}
+{"id": "T-0485", "hyp": "Dobbiamo testare la funzione.", "latency_s": 0.138}
+{"id": "T-0488", "hyp": "Voglio committere le modifiche.", "latency_s": 0.1473}
+{"id": "T-0491", "hyp": "Va bene, parliamo di questo domani mattina.", "latency_s": 0.1786}
+{"id": "T-0494", "hyp": "Oggi sono stanco e nida brek.", "latency_s": 0.1596}
+{"id": "T-0497", "hyp": "Domani una riunione in Denai e Mfri.", "latency_s": 0.1855}
+{"id": "T-0500", "hyp": "Sono d'accordo, l'età sdurata.", "latency_s": 0.1756}
+{"id": "T-0503", "hyp": "Guarda, te l'ho detto.", "latency_s": 0.1484}
+{"id": "T-0506", "hyp": "Domani parto, non posso aspettare.", "latency_s": 0.1586}
+{"id": "T-0509", "hyp": "Ci vediamo dopo, sono in ritardo.", "latency_s": 0.148}
+{"id": "T-0512", "hyp": "Mi dispiace, non ho visto il tuo messaggio.", "latency_s": 0.1779}
+{"id": "T-0515", "hyp": "Il tempo è finito, we have to stop!", "latency_s": 0.1566}
+{"id": "T-0518", "hyp": "L'aggiorno è lunga, io mi annoio.", "latency_s": 0.1838}
+{"id": "T-0521", "hyp": "Dov'è il manifesto? Possiamo scivolare in.", "latency_s": 0.2034}
+{"id": "T-0524", "hyp": "Laspice bronda, letta sgohoum.", "latency_s": 0.1833}
+{"id": "T-0527", "hyp": "Abbiamo finito. Buon lavoro, tutti.", "latency_s": 0.1561}
+{"id": "T-0530", "hyp": "Non è che io sia troppo stanco.", "latency_s": 0.1486}
+{"id": "T-0533", "hyp": "La casa è grande, ma ha bisogno di lavoro.", "latency_s": 0.1637}
+{"id": "T-0536", "hyp": "Il volo è cancellato, what a disaster!", "latency_s": 0.1871}
+{"id": "T-0539", "hyp": "Il negozio è chiuso, let us try later.", "latency_s": 0.1705}
+{"id": "T-0542", "hyp": "Il bambino dorme, per favore, sii quiet.", "latency_s": 0.1954}
+{"id": "T-0545", "hyp": "Non trovo il biglietto e penso che l'ho perso.", "latency_s": 0.1876}
+{"id": "T-0548", "hyp": "Ho cambiato idea, I am not coming.", "latency_s": 0.1559}
+{"id": "T-0551", "hyp": "Oggi piove, resto a casa tutto il giorno.", "latency_s": 0.1725}
+{"id": "T-0554", "hyp": "La nonna prepara la pasta la domenica.", "latency_s": 0.175}
+{"id": "T-0557", "hyp": "Devo portare il cane dal veterinario.", "latency_s": 0.1723}
+{"id": "T-0560", "hyp": "Il bambino ha imparato a leggere.", "latency_s": 0.1552}
+{"id": "T-0563", "hyp": "Ho pagato la bolletta della luce.", "latency_s": 0.1588}
+{"id": "T-0566", "hyp": "Cerco un regalo per il compleanno di mio padre.", "latency_s": 0.1906}
+{"id": "T-0569", "hyp": "La biblioteca chiude alle otto.", "latency_s": 0.1565}
+{"id": "T-0572", "hyp": "Ho lasciato l'ombrello sul treno.", "latency_s": 0.1625}
+{"id": "T-0575", "hyp": "Il gatto dorme sul divano tutto il pomeriggio.", "latency_s": 0.1821}
+{"id": "T-0578", "hyp": "Abbiamo comprato una casa in campagna.", "latency_s": 0.157}
+{"id": "T-0581", "hyp": "Devo procurarmi il biglietto prima della riunione.", "latency_s": 0.205}
+{"id": "T-0584", "hyp": "Per favore, consultate il rapporto e inviatemi i vostri commenti.", "latency_s": 0.2284}
+{"id": "T-0587", "hyp": "Ti chiamerò quando tornerò a casa.", "latency_s": 0.1535}
+{"id": "T-0590", "hyp": "Andiamo in spiaggia questo fine settimana.", "latency_s": 0.1673}
+{"id": "T-0593", "hyp": "Devo studiare per l'esame.", "latency_s": 0.1542}
+{"id": "T-0596", "hyp": "Abbiamo bisogno di più tempo per completare il progetto.", "latency_s": 0.1768}
+{"id": "T-0599", "hyp": "Vuoi venire con noi?", "latency_s": 0.1406}
+{"id": "T-0003", "hyp": "Ho aperto un biglietto per il problema.", "latency_s": 0.1581}
+{"id": "T-0006", "hyp": "Devo finire il record entro stasera.", "latency_s": 0.1786}
+{"id": "T-0009", "hyp": "Ho ricevuto un feedback positivo.", "latency_s": 0.1799}
+{"id": "T-0012", "hyp": "Lo sprint finisce la prossima settimana.", "latency_s": 0.1816}
+{"id": "T-0015", "hyp": "Ho completato il task più urgente.", "latency_s": 0.159}
+{"id": "T-0018", "hyp": "Ho cambiato la password ieri.", "latency_s": 0.1501}
+{"id": "T-0021", "hyp": "Il database contiene i dati dei clienti.", "latency_s": 0.2113}
+{"id": "T-0024", "hyp": "Lavoro su un branch separato.", "latency_s": 0.1527}
+{"id": "T-0027", "hyp": "La roadmap è stata aggiornata.", "latency_s": 0.1567}
+{"id": "T-0030", "hyp": "Seguo un webinar nel pomeriggio.", "latency_s": 0.1704}
+{"id": "T-0033", "hyp": "", "latency_s": 0.0957}
+{"id": "T-0036", "hyp": "Stiamo preparando il pitch per gli investitori.", "latency_s": 0.1739}
+{"id": "T-0039", "hyp": "La dashboard mostra i numeri del mese.", "latency_s": 0.1749}
+{"id": "T-0042", "hyp": "Il benefit arriva con lo stipendio.", "latency_s": 0.1617}
+{"id": "T-0045", "hyp": "Lavora in remote da due anni.", "latency_s": 0.155}
+{"id": "T-0048", "hyp": "Mi prendo un caffè prima della riunione.", "latency_s": 0.1679}
+{"id": "T-0051", "hyp": "Il kick-off del progetto è lunedì.", "latency_s": 0.1769}
+{"id": "T-0054", "hyp": "Ho visto il prototipo del nuovo prodotto.", "latency_s": 0.1567}
+{"id": "T-0057", "hyp": "Il fondatore ha lasciato l'azienda.", "latency_s": 0.1891}
+{"id": "T-0060", "hyp": "Il leader del progetto è in ferie.", "latency_s": 0.1569}
+{"id": "T-0063", "hyp": "Lavoro come freelance da anni.", "latency_s": 0.1472}
+{"id": "T-0066", "hyp": "Ho comprato un nuovo domein.", "latency_s": 0.1393}
+{"id": "T-0069", "hyp": "Il check-out non funziona.", "latency_s": 0.1467}
+{"id": "T-0072", "hyp": "Il mio ordine è stato spedito.", "latency_s": 0.1489}
+{"id": "T-0075", "hyp": "Ho chiesto il refund per il prodotto.", "latency_s": 0.1541}
+{"id": "T-0078", "hyp": "Il supporto risponde in giornata.", "latency_s": 0.1663}
+{"id": "T-0081", "hyp": "Ho scritto un prompto più chiaro.", "latency_s": 0.1604}
+{"id": "T-0084", "hyp": "Ho aperto il browser per controllare.", "latency_s": 0.1599}
+{"id": "T-0087", "hyp": "Mi è arrivato troppo spam oggi.", "latency_s": 0.1544}
+{"id": "T-0090", "hyp": "Il firewall ha bloccato la connessione.", "latency_s": 0.1721}
+{"id": "T-0093", "hyp": "Ho provato un reset del sistema.", "latency_s": 0.1414}
+{"id": "T-0096", "hyp": "Il shutdown è programmato per stasera.", "latency_s": 0.1851}
+{"id": "T-0099", "hyp": "Premi play sul comando.", "latency_s": 0.131}
+{"id": "T-0102", "hyp": "La live inizia alle nove.", "latency_s": 0.1343}
+{"id": "T-0105", "hyp": "La procedura di upload delle foto è lenta.", "latency_s": 0.1817}
+{"id": "T-0108", "hyp": "Ho fatto un backup dei dati.", "latency_s": 0.1351}
+{"id": "T-0111", "hyp": "Ho cambiato il wallpaper.", "latency_s": 0.1564}
+{"id": "T-0114", "hyp": "Ho risposto con un emoji.", "latency_s": 0.1468}
+{"id": "T-0117", "hyp": "Ho pubblicato un post ieri.", "latency_s": 0.15}
+{"id": "T-0120", "hyp": "Ho iniziato a follow quel profilo.", "latency_s": 0.1441}
+{"id": "T-0123", "hyp": "Ho messo a miotte durante la riunione.", "latency_s": 0.1623}
+{"id": "T-0126", "hyp": "Aundate Sasera", "latency_s": 0.1203}
+{"id": "T-0129", "hyp": "Ho creato una playlist per il viaggio.", "latency_s": 0.1727}
+{"id": "T-0132", "hyp": "Non farmi spoiler sulla serie.", "latency_s": 0.142}
+{"id": "T-0135", "hyp": "Il laptop è troppo pesante.", "latency_s": 0.1419}
+{"id": "T-0138", "hyp": "Ho comprato un monitor nuovo.", "latency_s": 0.1303}
+{"id": "T-0141", "hyp": "Il Wi-Fi va e viene.", "latency_s": 0.1523}
+{"id": "T-0144", "hyp": "Ieri sera ho guardato il replay della partita.", "latency_s": 0.1754}
+{"id": "T-0147", "hyp": "Ho preso la bike per tornare.", "latency_s": 0.1478}
+{"id": "T-0150", "hyp": "Ho bisogno di un break, adesso.", "latency_s": 0.1481}
+{"id": "T-0153", "hyp": "Dobbiamo fare un deep dive sui numeri.", "latency_s": 0.1666}
+{"id": "T-0156", "hyp": "Lavoriamo su una user experience più semplice.", "latency_s": 0.1789}
+{"id": "T-0159", "hyp": "Il corso di data science inizia a marzo.", "latency_s": 0.1838}
+{"id": "T-0162", "hyp": "Ci vediamo per un happy hour dopo il lavoro.", "latency_s": 0.1715}
+{"id": "T-0165", "hyp": "Facciamo un check-in in albergo alle tre.", "latency_s": 0.1919}
+{"id": "T-0168", "hyp": "Facciamo un 1-2 nella prossima settimana.", "latency_s": 0.2}
+{"id": "T-0171", "hyp": "Vogliamo scalare up il gruppo entro l'anno.", "latency_s": 0.1979}
+{"id": "T-0174", "hyp": "Il work in progress è sul muro.", "latency_s": 0.1438}
+{"id": "T-0177", "hyp": "Abbiamo scritto un case study sul cliente.", "latency_s": 0.1737}
+{"id": "T-0180", "hyp": "Difiniamo la strategia go-to-market.", "latency_s": 0.1763}
+{"id": "T-0183", "hyp": "Usiamo solo software open source.", "latency_s": 0.1518}
+{"id": "T-0186", "hyp": "Il back-end è più complesso.", "latency_s": 0.1401}
+{"id": "T-0189", "hyp": "Nel tempo libero ho un side project.", "latency_s": 0.1547}
+{"id": "T-0192", "hyp": "Ho preparato una checklist per il viaggio.", "latency_s": 0.1786}
+{"id": "T-0195", "hyp": "Il website è in manutenzione.", "latency_s": 0.15}
+{"id": "T-0198", "hyp": "Lavoro come content creator.", "latency_s": 0.1409}
+{"id": "T-0201", "hyp": "Serve problem solving in questa situazione.", "latency_s": 0.1791}
+{"id": "T-0204", "hyp": "Il teamwork è fondamentale.", "latency_s": 0.1327}
+{"id": "T-0207", "hyp": "Cerco un work-life balance migliore.", "latency_s": 0.1728}
+{"id": "T-0210", "hyp": "Guardo una live streaming stasera.", "latency_s": 0.1612}
+{"id": "T-0213", "hyp": "Uso la screen sharing durante la riunione.", "latency_s": 0.1987}
+{"id": "T-0216", "hyp": "Database aggiornato.", "latency_s": 0.1298}
+{"id": "T-0219", "hyp": "Prova login con la nuova password.", "latency_s": 0.163}
+{"id": "T-0222", "hyp": "Dobbiamo set up la stanza.", "latency_s": 0.1397}
+{"id": "T-0225", "hyp": "Premi switch off sul telecomando.", "latency_s": 0.1468}
+{"id": "T-0228", "hyp": "Scorri scroll down per leggere.", "latency_s": 0.1551}
+{"id": "T-0231", "hyp": "Fai swipe right per accettare.", "latency_s": 0.155}
+{"id": "T-0234", "hyp": "Imposta la night mode sul telefono.", "latency_s": 0.1482}
+{"id": "T-0237", "hyp": "Il stand-up dura quindici minuti.", "latency_s": 0.1635}
+{"id": "T-0240", "hyp": "Il rollback ha risolto il problema.", "latency_s": 0.1683}
+{"id": "T-0243", "hyp": "La feature request è in backlog.", "latency_s": 0.1674}
+{"id": "T-0246", "hyp": "La Sprint Review è venerdì.", "latency_s": 0.1534}
+{"id": "T-0249", "hyp": "La user story è troppo grande.", "latency_s": 0.156}
+{"id": "T-0252", "hyp": "Guardo le serie su Netflix.", "latency_s": 0.1458}
+{"id": "T-0255", "hyp": "Il pacco è arrivato con globo.", "latency_s": 0.1477}
+{"id": "T-0258", "hyp": "La riunione è su Microsoft Teams.", "latency_s": 0.1869}
+{"id": "T-0261", "hyp": "Il codice è su GitHub.", "latency_s": 0.1545}
+{"id": "T-0264", "hyp": "La presentazione è su PowerPoint.", "latency_s": 0.161}
+{"id": "T-0267", "hyp": "Il video è su TikTok.", "latency_s": 0.1381}
+{"id": "T-0270", "hyp": "La mappa è su Google Maps.", "latency_s": 0.149}
+{"id": "T-0273", "hyp": "La nota è su Evernote.", "latency_s": 0.1432}
+{"id": "T-0276", "hyp": "La fattura è su Stripe.", "latency_s": 0.1426}
+{"id": "T-0279", "hyp": "Ho prenotato un hotel su Trivago.", "latency_s": 0.1553}
+{"id": "T-0282", "hyp": "Il cibo è arrivato con delivery.", "latency_s": 0.1613}
+{"id": "T-0285", "hyp": "Le scarpe sono di Decathlon.", "latency_s": 0.1589}
+{"id": "T-0288", "hyp": "La console è una PlayStation.", "latency_s": 0.1588}
+{"id": "T-0291", "hyp": "Il film è su Prime Video.", "latency_s": 0.1426}
+{"id": "T-0294", "hyp": "La musica è su SoundCloud.", "latency_s": 0.1527}
+{"id": "T-0297", "hyp": "Le foto sono su Google Foto.", "latency_s": 0.143}
+{"id": "T-0300", "hyp": "Il calendario su Google Calendar", "latency_s": 0.133}
+{"id": "T-0303", "hyp": "La mail è su Outlook.", "latency_s": 0.139}
+{"id": "T-0306", "hyp": "La chiamata è su Skype.", "latency_s": 0.1474}
+{"id": "T-0309", "hyp": "Il prototipo è su Invision.", "latency_s": 0.154}
+{"id": "T-0312", "hyp": "La campagna è su Melchimp.", "latency_s": 0.1486}
+{"id": "T-0315", "hyp": "Il progetto è su gira.", "latency_s": 0.1329}
+{"id": "T-0318", "hyp": "Il server è su AWS.", "latency_s": 0.14}
+{"id": "T-0321", "hyp": "Il dominio è su Godeddy.", "latency_s": 0.1428}
+{"id": "T-0324", "hyp": "Il video è su Vimeo.", "latency_s": 0.1375}
+{"id": "T-0327", "hyp": "Il computer è un MacBook.", "latency_s": 0.1532}
+{"id": "T-0330", "hyp": "L'orologio è Apple Watch.", "latency_s": 0.1535}
+{"id": "T-0333", "hyp": "La TV è un grande cast.", "latency_s": 0.1381}
+{"id": "T-0336", "hyp": "Aspirapolvere ed Isen", "latency_s": 0.13}
+{"id": "T-0339", "hyp": "Il pranzo è da sabbia.", "latency_s": 0.147}
+{"id": "T-0342", "hyp": "Ordiniamo la pizzat.", "latency_s": 0.1397}
+{"id": "T-0345", "hyp": "Inti dei Twinings", "latency_s": 0.1166}
+{"id": "T-0348", "hyp": "Identificio di oral B.", "latency_s": 0.1414}
+{"id": "T-0351", "hyp": "KPI del trimestre è in crescita.", "latency_s": 0.1479}
+{"id": "T-0354", "hyp": "Il CTO ha approvato la scelta.", "latency_s": 0.1703}
+{"id": "T-0357", "hyp": "Il reparto di Char ha aperto una posizione.", "latency_s": 0.18}
+{"id": "T-0360", "hyp": "Il nostro MVP è pronto.", "latency_s": 0.1432}
+{"id": "T-0363", "hyp": "GPU scalda troppo.", "latency_s": 0.1389}
+{"id": "T-0366", "hyp": "Porto USB non funziona.", "latency_s": 0.1445}
+{"id": "T-0369", "hyp": "Le FAC sono sul sito.", "latency_s": 0.145}
+{"id": "T-0372", "hyp": "Usiamo un servizio SaaS.", "latency_s": 0.1505}
+{"id": "T-0375", "hyp": "Codice QR non si legge.", "latency_s": 0.1487}
+{"id": "T-0378", "hyp": "Il POC è stato approvato.", "latency_s": 0.1466}
+{"id": "T-0381", "hyp": "Il KPI principale è la retention.", "latency_s": 0.1605}
+{"id": "T-0384", "hyp": "Il CTO ha lasciato l'azienda.", "latency_s": 0.1666}
+{"id": "T-0387", "hyp": "Il supporto IT risponde tardi.", "latency_s": 0.1712}
+{"id": "T-0390", "hyp": "Servizio API ha cambiato versione.", "latency_s": 0.1651}
+{"id": "T-0393", "hyp": "Comprato ram nuova.", "latency_s": 0.1281}
+{"id": "T-0396", "hyp": "PDF è troppo grande.", "latency_s": 0.1339}
+{"id": "T-0399", "hyp": "CRM non si sincronizza.", "latency_s": 0.1474}
+{"id": "T-0402", "hyp": "Dimenticato il pin della carta.", "latency_s": 0.1478}
+{"id": "T-0405", "hyp": "Ho letto il messaggio SMS solo ora.", "latency_s": 0.1652}
+{"id": "T-0408", "hyp": "Il tempo età non è credibile.", "latency_s": 0.1443}
+{"id": "T-0411", "hyp": "Abbiamo deployato la nuova versione ieri sera.", "latency_s": 0.184}
+{"id": "T-0414", "hyp": "Ho linkato il documento nella nota.", "latency_s": 0.1487}
+{"id": "T-0417", "hyp": "Appato le foto sul profilo.", "latency_s": 0.1424}
+{"id": "T-0420", "hyp": "Ho cliccato sul pulsante sbagliato.", "latency_s": 0.1919}
+{"id": "T-0423", "hyp": "Resettato il telefono.", "latency_s": 0.1288}
+{"id": "T-0426", "hyp": "Ho testato la funzione prima di consegnarla.", "latency_s": 0.1762}
+{"id": "T-0429", "hyp": "Ho committato le modifiche.", "latency_s": 0.1498}
+{"id": "T-0432", "hyp": "Ho buildato il progetto.", "latency_s": 0.1267}
+{"id": "T-0435", "hyp": "Ho aggiornato il documento.", "latency_s": 0.1342}
+{"id": "T-0438", "hyp": "Ho shippato la nuova versione.", "latency_s": 0.1527}
+{"id": "T-0441", "hyp": "Spoilerato il finale.", "latency_s": 0.131}
+{"id": "T-0444", "hyp": "Mi ha Whatsappato ieri.", "latency_s": 0.1362}
+{"id": "T-0447", "hyp": "Ho schippato l'introduzione.", "latency_s": 0.1528}
+{"id": "T-0450", "hyp": "Ora è startato il portatile.", "latency_s": 0.1366}
+{"id": "T-0453", "hyp": "scannato i documenti", "latency_s": 0.1163}
+{"id": "T-0456", "hyp": "O stato il sito.", "latency_s": 0.1185}
+{"id": "T-0459", "hyp": "Ho debriefato la riunione.", "latency_s": 0.1473}
+{"id": "T-0462", "hyp": "Ho likeato il commento.", "latency_s": 0.1263}
+{"id": "T-0465", "hyp": "Ho followato quel profilo.", "latency_s": 0.1269}
+{"id": "T-0468", "hyp": "Ho meccato con una ragazza.", "latency_s": 0.1489}
+{"id": "T-0471", "hyp": "Puoi forwardare il messaggio al cliente.", "latency_s": 0.1641}
+{"id": "T-0474", "hyp": "Continua a scrollare la pagina.", "latency_s": 0.1605}
+{"id": "T-0477", "hyp": "Vorrei postare una foto.", "latency_s": 0.1342}
+{"id": "T-0480", "hyp": "Prova a loggare con le credenziali nuove.", "latency_s": 0.1817}
+{"id": "T-0483", "hyp": "Dobbiamo schedulare la riunione.", "latency_s": 0.1539}
+{"id": "T-0486", "hyp": "Prova a fissare l'errore.", "latency_s": 0.1674}
+{"id": "T-0489", "hyp": "Devo pusciare il ramo.", "latency_s": 0.1388}
+{"id": "T-0492", "hyp": "Non lo so, leggmi check e ti dico.", "latency_s": 0.183}
+{"id": "T-0495", "hyp": "Il progetto va bene, but we need more time.", "latency_s": 0.1699}
+{"id": "T-0498", "hyp": "Mi piace, ma è troppo costoso.", "latency_s": 0.1594}
+{"id": "T-0501", "hyp": "Non ho tempo, forse la prossima settimana.", "latency_s": 0.1846}
+{"id": "T-0504", "hyp": "Va bene, lo invierò più tardi.", "latency_s": 0.1574}
+{"id": "T-0507", "hyp": "Ehi, Badalore, amo questo posto.", "latency_s": 0.1682}
+{"id": "T-0510", "hyp": "Ho finito e ora posso rilassarmi.", "latency_s": 0.1625}
+{"id": "T-0513", "hyp": "Per me va bene, see you tomorrow.", "latency_s": 0.1697}
+{"id": "T-0516", "hyp": "Oggi lavoro da casa, it is raining outside.", "latency_s": 0.1916}
+{"id": "T-0519", "hyp": "Non ho mangiato, I am really hungry.", "latency_s": 0.1698}
+{"id": "T-0522", "hyp": "Ho perso le chiavi, non le trovo.", "latency_s": 0.1617}
+{"id": "T-0525", "hyp": "Il computer è lento, ai nidi a New One.", "latency_s": 0.1854}
+{"id": "T-0528", "hyp": "Non è un problema, possiamo risolverlo.", "latency_s": 0.1647}
+{"id": "T-0531", "hyp": "Il pranzo è pronto, lavate le mani.", "latency_s": 0.1833}
+{"id": "T-0534", "hyp": "Il cane affamato, lasciatelo nutrire.", "latency_s": 0.1757}
+{"id": "T-0537", "hyp": "Ho comprato il pane do you want some?", "latency_s": 0.1501}
+{"id": "T-0540", "hyp": "La partita è iniziata, where is the remote?", "latency_s": 0.1787}
+{"id": "T-0543", "hyp": "La cena è fredda al Kenyon Hirelop.", "latency_s": 0.199}
+{"id": "T-0546", "hyp": "La riunione è finita, andiamo a prendere un caffè.", "latency_s": 0.2106}
+{"id": "T-0549", "hyp": "Il ristorante è pieno, dovremmo prenotare un tavolo.", "latency_s": 0.2082}
+{"id": "T-0552", "hyp": "Domani mattina vado dal medico per la visita.", "latency_s": 0.1885}
+{"id": "T-0555", "hyp": "Abbiamo prenotavato un tavolo al ristorante.", "latency_s": 0.1764}
+{"id": "T-0558", "hyp": "La riunione è stata rimandata a giovedì.", "latency_s": 0.1772}
+{"id": "T-0561", "hyp": "Facciamo una passeggiata nel parco.", "latency_s": 0.1685}
+{"id": "T-0564", "hyp": "Il vicino ha tagliato l'erba del giardino.", "latency_s": 0.1868}
+{"id": "T-0567", "hyp": "Il museo apre alle 10.", "latency_s": 0.152}
+{"id": "T-0570", "hyp": "Devo studiare per le esame di lunedì.", "latency_s": 0.1734}
+{"id": "T-0573", "hyp": "La strada per la montagna è stretta.", "latency_s": 0.1606}
+{"id": "T-0576", "hyp": "Ho scritto una lettera a mia zia.", "latency_s": 0.1631}
+{"id": "T-0579", "hyp": "Il medico mi ha consigliato di riposare.", "latency_s": 0.1837}
+{"id": "T-0582", "hyp": "Prendiamo un caffè dopo la festa.", "latency_s": 0.1686}
+{"id": "T-0585", "hyp": "Dovremmo prenotare un tavolo per otto.", "latency_s": 0.1915}
+{"id": "T-0588", "hyp": "Puoi inviarmi il link della cartella?", "latency_s": 0.1732}
+{"id": "T-0591", "hyp": "Ha dimenticato l'ombrello sul bus.", "latency_s": 0.1706}
+{"id": "T-0594", "hyp": "Il ristorante è chiuso il lunedì.", "latency_s": 0.1611}
+{"id": "T-0597", "hyp": "Il film è stato migliore del libro.", "latency_s": 0.1467}
+{"id": "T-0600", "hyp": "L'incontro è stato spostato a venerdì.", "latency_s": 0.183}

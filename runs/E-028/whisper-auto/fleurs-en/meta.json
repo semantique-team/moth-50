@@ -1,0 +1,18 @@
+{
+  "tool": "tools/e028_baselines.py",
+  "family": "whisper",
+  "model_dir": "/private/var/folders/x0/5y3qlknn6ylgcjkh_65vp0tr0000gn/T/opencode/moth50-baselines/models/whisper-large-v3-turbo",
+  "manifest": "../moth-stt/data/manifests/fleurs_en_test.jsonl",
+  "audio_root": "/private/var/folders/x0/5y3qlknn6ylgcjkh_65vp0tr0000gn/T/opencode/moth50-baselines/audio",
+  "set": "fleurs-en",
+  "language": "auto",
+  "device": "mps",
+  "clips": 525,
+  "errors": [],
+  "audio_seconds": 4995.56,
+  "wall_seconds": 886.52,
+  "rtfx": 5.635,
+  "latency_s_mean": 1.6859,
+  "latency_s_p50": 1.6728,
+  "output": "/Users/tancredi/Desktop/semantique/moth-50/runs/E-028/whisper-auto/fleurs-en/fleurs-en.jsonl"
+}

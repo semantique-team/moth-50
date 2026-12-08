@@ -1,0 +1,18 @@
+{
+  "tool": "tools/e028_baselines.py",
+  "family": "parakeet",
+  "model_dir": "/private/var/folders/x0/5y3qlknn6ylgcjkh_65vp0tr0000gn/T/opencode/moth50-baselines/models/parakeet-tdt-0.6b-v3-int8",
+  "manifest": "data/manifests/cs-fleurs-read.jsonl",
+  "audio_root": "data/raw/cs-fleurs/read/test",
+  "set": "cs-fleurs",
+  "language": "it",
+  "device": "mps",
+  "clips": 176,
+  "errors": [],
+  "audio_seconds": 1830.48,
+  "wall_seconds": 57.38,
+  "rtfx": 31.901,
+  "latency_s_mean": 0.3233,
+  "latency_s_p50": 0.3102,
+  "output": "/Users/tancredi/Desktop/semantique/moth-50/runs/E-028/parakeet/cs-fleurs/cs-fleurs.jsonl"
+}

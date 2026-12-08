@@ -1,0 +1,7252 @@
+{
+  "n_utterances": 600,
+  "overall": {
+    "n": 600,
+    "ref_words": 3488,
+    "sub": 452,
+    "del": 137,
+    "ins": 37,
+    "wer": 0.17947247706422018,
+    "insertion_rate": 1.0607798165137614,
+    "eta": 0.5647171620325983,
+    "eta_errors": [
+      {
+        "id": "T-0025",
+        "term": "merge",
+        "got": "merdo"
+      },
+      {
+        "id": "T-0031",
+        "term": "onboarding",
+        "got": "bonding"
+      },
+      {
+        "id": "T-0055",
+        "term": "startup",
+        "got": "up"
+      },
+      {
+        "id": "T-0064",
+        "term": "data",
+        "got": "dati"
+      },
+      {
+        "id": "T-0070",
+        "term": "payment",
+        "got": "i"
+      },
+      {
+        "id": "T-0082",
+        "term": "model",
+        "got": "modello"
+      },
+      {
+        "id": "T-0094",
+        "term": "restart",
+        "got": "restante"
+      },
+      {
+        "id": "T-0100",
+        "term": "pause",
+        "got": "pose"
+      },
+      {
+        "id": "T-0112",
+        "term": "screenshot",
+        "got": "shot"
+      },
+      {
+        "id": "T-0121",
+        "term": "unfollow",
+        "got": "follow"
+      },
+      {
+        "id": "T-0160",
+        "term": "smart",
+        "got": "a"
+      },
+      {
+        "id": "T-0160",
+        "term": "working",
+        "got": "king"
+      },
+      {
+        "id": "T-0190",
+        "term": "road",
+        "got": null
+      },
+      {
+        "id": "T-0190",
+        "term": "map",
+        "got": "roadmap"
+      },
+      {
+        "id": "T-0205",
+        "term": "brain",
+        "got": null
+      },
+      {
+        "id": "T-0205",
+        "term": "storming",
+        "got": "brainstorming"
+      },
+      {
+        "id": "T-0208",
+        "term": "smart",
+        "got": null
+      },
+      {
+        "id": "T-0208",
+        "term": "phone",
+        "got": "smartphone"
+      },
+      {
+        "id": "T-0217",
+        "term": "fire",
+        "got": null
+      },
+      {
+        "id": "T-0217",
+        "term": "wall",
+        "got": "firewall"
+      },
+      {
+        "id": "T-0238",
+        "term": "sync",
+        "got": null
+      },
+      {
+        "id": "T-0238",
+        "term": "up",
+        "got": "sincap"
+      },
+      {
+        "id": "T-0247",
+        "term": "daily",
+        "got": "stand"
+      },
+      {
+        "id": "T-0247",
+        "term": "standup",
+        "got": "up"
+      },
+      {
+        "id": "T-0250",
+        "term": "acceptance",
+        "got": "l'acceptance"
+      },
+      {
+        "id": "T-0262",
+        "term": "chat",
+        "got": null
+      },
+      {
+        "id": "T-0262",
+        "term": "slack",
+        "got": "slak"
+      },
+      {
+        "id": "T-0274",
+        "term": "trello",
+        "got": "sotterrello"
+      },
+      {
+        "id": "T-0280",
+        "term": "flixbus",
+        "got": "flexboost"
+      },
+      {
+        "id": "T-0283",
+        "term": "just",
+        "got": null
+      },
+      {
+        "id": "T-0283",
+        "term": "eat",
+        "got": "justit"
+      },
+      {
+        "id": "T-0298",
+        "term": "icloud",
+        "got": "cloud"
+      },
+      {
+        "id": "T-0301",
+        "term": "onedrive",
+        "got": "drive"
+      },
+      {
+        "id": "T-0313",
+        "term": "salesforce",
+        "got": "saleforce"
+      },
+      {
+        "id": "T-0322",
+        "term": "lastpass",
+        "got": "pass"
+      },
+      {
+        "id": "T-0325",
+        "term": "tidal",
+        "got": "subtitol"
+      },
+      {
+        "id": "T-0331",
+        "term": "airpods",
+        "got": "apple's"
+      },
+      {
+        "id": "T-0349",
+        "term": "fork",
+        "got": "fox"
+      },
+      {
+        "id": "T-0352",
+        "term": "roi",
+        "got": "eroi"
+      },
+      {
+        "id": "T-0355",
+        "term": "cfo",
+        "got": "cefo"
+      },
+      {
+        "id": "T-0361",
+        "term": "api",
+        "got": "pi"
+      },
+      {
+        "id": "T-0370",
+        "term": "crm",
+        "got": "chm"
+      },
+      {
+        "id": "T-0382",
+        "term": "roi",
+        "got": "roy"
+      },
+      {
+        "id": "T-0406",
+        "term": "ai",
+        "got": "ei"
+      },
+      {
+        "id": "T-0415",
+        "term": "scrollato",
+        "got": "crollato"
+      },
+      {
+        "id": "T-0427",
+        "term": "fixato",
+        "got": "fissato"
+      },
+      {
+        "id": "T-0442",
+        "term": "streammato",
+        "got": "strimmato"
+      },
+      {
+        "id": "T-0457",
+        "term": "onboardato",
+        "got": "onbordato"
+      },
+      {
+        "id": "T-0460",
+        "term": "pitchato",
+        "got": "picciato"
+      },
+      {
+        "id": "T-0469",
+        "term": "shoppato",
+        "got": "scioppato"
+      },
+      {
+        "id": "T-0487",
+        "term": "patchare",
+        "got": "pecciare"
+      },
+      {
+        "id": "T-0490",
+        "term": "mergiare",
+        "got": "immergere"
+      },
+      {
+        "id": "T-0493",
+        "term": "should",
+        "got": "would"
+      },
+      {
+        "id": "T-0496",
+        "term": "do",
+        "got": null
+      },
+      {
+        "id": "T-0499",
+        "term": "it",
+        "got": null
+      },
+      {
+        "id": "T-0499",
+        "term": "is",
+        "got": null
+      },
+      {
+        "id": "T-0499",
+        "term": "a",
+        "got": "è"
+      },
+      {
+        "id": "T-0499",
+        "term": "good",
+        "got": "un'ottima"
+      },
+      {
+        "id": "T-0505",
+        "term": "the",
+        "got": "il"
+      },
+      {
+        "id": "T-0505",
+        "term": "system",
+        "got": "sistema"
+      },
+      {
+        "id": "T-0505",
+        "term": "is",
+        "got": "è"
+      },
+      {
+        "id": "T-0505",
+        "term": "broken",
+        "got": "rotto"
+      },
+      {
+        "id": "T-0508",
+        "term": "that",
+        "got": null
+      },
+      {
+        "id": "T-0508",
+        "term": "is",
+        "got": "that's"
+      },
+      {
+        "id": "T-0511",
+        "term": "let",
+        "got": "let's"
+      },
+      {
+        "id": "T-0529",
+        "term": "we",
+        "got": "bisogno"
+      },
+      {
+        "id": "T-0529",
+        "term": "need",
+        "got": "di"
+      },
+      {
+        "id": "T-0529",
+        "term": "another",
+        "got": "un'altra"
+      },
+      {
+        "id": "T-0529",
+        "term": "way",
+        "got": "via"
+      },
+      {
+        "id": "T-0535",
+        "term": "we",
+        "got": null
+      },
+      {
+        "id": "T-0535",
+        "term": "should",
+        "got": "dovremmo"
+      },
+      {
+        "id": "T-0535",
+        "term": "stay",
+        "got": "stare"
+      },
+      {
+        "id": "T-0535",
+        "term": "inside",
+        "got": "dentro"
+      },
+      {
+        "id": "T-0541",
+        "term": "it",
+        "got": null
+      },
+      {
+        "id": "T-0541",
+        "term": "was",
+        "got": "era"
+      },
+      {
+        "id": "T-0541",
+        "term": "really",
+        "got": "davvero"
+      },
+      {
+        "id": "T-0541",
+        "term": "good",
+        "got": "buono"
+      },
+      {
+        "id": "T-0583",
+        "term": "the",
+        "got": "il"
+      },
+      {
+        "id": "T-0583",
+        "term": "deploy",
+        "got": "dispiegamento"
+      },
+      {
+        "id": "T-0583",
+        "term": "is",
+        "got": "è"
+      },
+      {
+        "id": "T-0583",
+        "term": "scheduled",
+        "got": "programmato"
+      },
+      {
+        "id": "T-0583",
+        "term": "for",
+        "got": "per"
+      },
+      {
+        "id": "T-0583",
+        "term": "tonight",
+        "got": "stasera"
+      },
+      {
+        "id": "T-0586",
+        "term": "the",
+        "got": "è"
+      },
+      {
+        "id": "T-0586",
+        "term": "train",
+        "got": "in"
+      },
+      {
+        "id": "T-0586",
+        "term": "is",
+        "got": "ritardo"
+      },
+      {
+        "id": "T-0586",
+        "term": "late",
+        "got": "di"
+      },
+      {
+        "id": "T-0586",
+        "term": "again",
+        "got": "nuovo"
+      },
+      {
+        "id": "T-0589",
+        "term": "the",
+        "got": "il"
+      },
+      {
+        "id": "T-0589",
+        "term": "weather",
+        "got": "tempo"
+      },
+      {
+        "id": "T-0589",
+        "term": "is",
+        "got": "è"
+      },
+      {
+        "id": "T-0589",
+        "term": "nice",
+        "got": "bello"
+      },
+      {
+        "id": "T-0589",
+        "term": "today",
+        "got": "oggi"
+      },
+      {
+        "id": "T-0592",
+        "term": "the",
+        "got": null
+      },
+      {
+        "id": "T-0592",
+        "term": "kids",
+        "got": "i"
+      },
+      {
+        "id": "T-0592",
+        "term": "are",
+        "got": "bambini"
+      },
+      {
+        "id": "T-0592",
+        "term": "playing",
+        "got": "stanno"
+      },
+      {
+        "id": "T-0592",
+        "term": "in",
+        "got": "giocando"
+      },
+      {
+        "id": "T-0592",
+        "term": "the",
+        "got": "nel"
+      },
+      {
+        "id": "T-0592",
+        "term": "garden",
+        "got": "giardino"
+      },
+      {
+        "id": "T-0595",
+        "term": "he",
+        "got": null
+      },
+      {
+        "id": "T-0595",
+        "term": "is",
+        "got": null
+      },
+      {
+        "id": "T-0595",
+        "term": "looking",
+        "got": "sta"
+      },
+      {
+        "id": "T-0595",
+        "term": "for",
+        "got": "cercando"
+      },
+      {
+        "id": "T-0595",
+        "term": "a",
+        "got": "un"
+      },
+      {
+        "id": "T-0595",
+        "term": "new",
+        "got": "nuovo"
+      },
+      {
+        "id": "T-0595",
+        "term": "job",
+        "got": "lavoro"
+      },
+      {
+        "id": "T-0598",
+        "term": "i",
+        "got": "ho"
+      },
+      {
+        "id": "T-0598",
+        "term": "left",
+        "got": "lasciato"
+      },
+      {
+        "id": "T-0598",
+        "term": "my",
+        "got": "le"
+      },
+      {
+        "id": "T-0598",
+        "term": "keys",
+        "got": "chiavi"
+      },
+      {
+        "id": "T-0598",
+        "term": "the",
+        "got": null
+      },
+      {
+        "id": "T-0598",
+        "term": "office",
+        "got": "ufficio"
+      },
+      {
+        "id": "T-0002",
+        "term": "call",
+        "got": null
+      },
+      {
+        "id": "T-0032",
+        "term": "standup",
+        "got": "up"
+      },
+      {
+        "id": "T-0056",
+        "term": "scaleup",
+        "got": "up"
+      },
+      {
+        "id": "T-0065",
+        "term": "hosting",
+        "got": "l'hosting"
+      },
+      {
+        "id": "T-0086",
+        "term": "popup",
+        "got": "up"
+      },
+      {
+        "id": "T-0104",
+        "term": "download",
+        "got": "load"
+      },
+      {
+        "id": "T-0107",
+        "term": "logout",
+        "got": "out"
+      },
+      {
+        "id": "T-0122",
+        "term": "block",
+        "got": "bloccare"
+      },
+      {
+        "id": "T-0152",
+        "term": "catch",
+        "got": null
+      },
+      {
+        "id": "T-0152",
+        "term": "up",
+        "got": "ketchup"
+      },
+      {
+        "id": "T-0164",
+        "term": "take",
+        "got": null
+      },
+      {
+        "id": "T-0164",
+        "term": "away",
+        "got": "tecaway"
+      },
+      {
+        "id": "T-0173",
+        "term": "start",
+        "got": null
+      },
+      {
+        "id": "T-0173",
+        "term": "up",
+        "got": "startup"
+      },
+      {
+        "id": "T-0176",
+        "term": "practice",
+        "got": "practices"
+      },
+      {
+        "id": "T-0191",
+        "term": "time",
+        "got": null
+      },
+      {
+        "id": "T-0191",
+        "term": "line",
+        "got": "timeline"
+      },
+      {
+        "id": "T-0206",
+        "term": "mind",
+        "got": null
+      },
+      {
+        "id": "T-0206",
+        "term": "set",
+        "got": "mindset"
+      },
+      {
+        "id": "T-0209",
+        "term": "touch",
+        "got": null
+      },
+      {
+        "id": "T-0209",
+        "term": "screen",
+        "got": "touchscreen"
+      },
+      {
+        "id": "T-0212",
+        "term": "call",
+        "got": "le"
+      },
+      {
+        "id": "T-0218",
+        "term": "back",
+        "got": null
+      },
+      {
+        "id": "T-0218",
+        "term": "up",
+        "got": "backup"
+      },
+      {
+        "id": "T-0224",
+        "term": "plug",
+        "got": "dovevo"
+      },
+      {
+        "id": "T-0224",
+        "term": "in",
+        "got": "pagare"
+      },
+      {
+        "id": "T-0233",
+        "term": "mode",
+        "got": "mod"
+      },
+      {
+        "id": "T-0242",
+        "term": "report",
+        "got": "reporter"
+      },
+      {
+        "id": "T-0293",
+        "term": "dazn",
+        "got": "zona"
+      },
+      {
+        "id": "T-0299",
+        "term": "notes",
+        "got": "noods"
+      },
+      {
+        "id": "T-0323",
+        "term": "shutterstock",
+        "got": "shatterstock"
+      },
+      {
+        "id": "T-0326",
+        "term": "wetransfer",
+        "got": "transfer"
+      },
+      {
+        "id": "T-0332",
+        "term": "echo",
+        "got": "eco"
+      },
+      {
+        "id": "T-0335",
+        "term": "roomba",
+        "got": "rumba"
+      },
+      {
+        "id": "T-0353",
+        "term": "ceo",
+        "got": "sio"
+      },
+      {
+        "id": "T-0356",
+        "term": "coo",
+        "got": "ceo"
+      },
+      {
+        "id": "T-0359",
+        "term": "okr",
+        "got": "occhiali"
+      },
+      {
+        "id": "T-0368",
+        "term": "url",
+        "got": "urlo"
+      },
+      {
+        "id": "T-0371",
+        "term": "erp",
+        "got": "irp"
+      },
+      {
+        "id": "T-0374",
+        "term": "otp",
+        "got": "atp"
+      },
+      {
+        "id": "T-0380",
+        "term": "asap",
+        "got": "asappe"
+      },
+      {
+        "id": "T-0383",
+        "term": "ceo",
+        "got": "sio"
+      },
+      {
+        "id": "T-0386",
+        "term": "hr",
+        "got": "char"
+      },
+      {
+        "id": "T-0401",
+        "term": "saas",
+        "got": "sass"
+      },
+      {
+        "id": "T-0410",
+        "term": "asap",
+        "got": "zappa"
+      },
+      {
+        "id": "T-0416",
+        "term": "downloadato",
+        "got": "lodato"
+      },
+      {
+        "id": "T-0428",
+        "term": "patchato",
+        "got": "pacciato"
+      },
+      {
+        "id": "T-0431",
+        "term": "mergiato",
+        "got": "merggiato"
+      },
+      {
+        "id": "T-0434",
+        "term": "refreshato",
+        "got": "rifresciato"
+      },
+      {
+        "id": "T-0437",
+        "term": "backuppato",
+        "got": "becappato"
+      },
+      {
+        "id": "T-0443",
+        "term": "googlato",
+        "got": "google"
+      },
+      {
+        "id": "T-0446",
+        "term": "zoommato",
+        "got": "zoomato"
+      },
+      {
+        "id": "T-0449",
+        "term": "startato",
+        "got": "strattato"
+      },
+      {
+        "id": "T-0458",
+        "term": "briefato",
+        "got": "briffato"
+      },
+      {
+        "id": "T-0461",
+        "term": "targettato",
+        "got": "taggettato"
+      },
+      {
+        "id": "T-0464",
+        "term": "sharato",
+        "got": "scerato"
+      },
+      {
+        "id": "T-0467",
+        "term": "blockato",
+        "got": "bloccato"
+      },
+      {
+        "id": "T-0470",
+        "term": "deployare",
+        "got": null
+      },
+      {
+        "id": "T-0476",
+        "term": "uppare",
+        "got": "fare"
+      },
+      {
+        "id": "T-0482",
+        "term": "resettare",
+        "got": "risettare"
+      },
+      {
+        "id": "T-0488",
+        "term": "committare",
+        "got": "committere"
+      },
+      {
+        "id": "T-0491",
+        "term": "let",
+        "got": null
+      },
+      {
+        "id": "T-0491",
+        "term": "us",
+        "got": null
+      },
+      {
+        "id": "T-0491",
+        "term": "talk",
+        "got": "parliamo"
+      },
+      {
+        "id": "T-0491",
+        "term": "about",
+        "got": "di"
+      },
+      {
+        "id": "T-0491",
+        "term": "it",
+        "got": "questo"
+      },
+      {
+        "id": "T-0494",
+        "term": "i",
+        "got": null
+      },
+      {
+        "id": "T-0494",
+        "term": "need",
+        "got": "e"
+      },
+      {
+        "id": "T-0494",
+        "term": "a",
+        "got": "nida"
+      },
+      {
+        "id": "T-0494",
+        "term": "break",
+        "got": "brek"
+      },
+      {
+        "id": "T-0497",
+        "term": "and",
+        "got": null
+      },
+      {
+        "id": "T-0497",
+        "term": "then",
+        "got": "in"
+      },
+      {
+        "id": "T-0497",
+        "term": "i",
+        "got": "denai"
+      },
+      {
+        "id": "T-0497",
+        "term": "am",
+        "got": "e"
+      },
+      {
+        "id": "T-0497",
+        "term": "free",
+        "got": "mfri"
+      },
+      {
+        "id": "T-0500",
+        "term": "let",
+        "got": null
+      },
+      {
+        "id": "T-0500",
+        "term": "us",
+        "got": null
+      },
+      {
+        "id": "T-0500",
+        "term": "do",
+        "got": "l'età"
+      },
+      {
+        "id": "T-0500",
+        "term": "that",
+        "got": "sdurata"
+      },
+      {
+        "id": "T-0503",
+        "term": "i",
+        "got": null
+      },
+      {
+        "id": "T-0503",
+        "term": "told",
+        "got": "te"
+      },
+      {
+        "id": "T-0503",
+        "term": "you",
+        "got": "l'ho"
+      },
+      {
+        "id": "T-0503",
+        "term": "so",
+        "got": "detto"
+      },
+      {
+        "id": "T-0506",
+        "term": "i",
+        "got": "non"
+      },
+      {
+        "id": "T-0506",
+        "term": "cannot",
+        "got": "posso"
+      },
+      {
+        "id": "T-0506",
+        "term": "wait",
+        "got": "aspettare"
+      },
+      {
+        "id": "T-0509",
+        "term": "i",
+        "got": null
+      },
+      {
+        "id": "T-0509",
+        "term": "am",
+        "got": "sono"
+      },
+      {
+        "id": "T-0509",
+        "term": "running",
+        "got": "in"
+      },
+      {
+        "id": "T-0509",
+        "term": "late",
+        "got": "ritardo"
+      },
+      {
+        "id": "T-0512",
+        "term": "i",
+        "got": "non"
+      },
+      {
+        "id": "T-0512",
+        "term": "did",
+        "got": "ho"
+      },
+      {
+        "id": "T-0512",
+        "term": "not",
+        "got": "visto"
+      },
+      {
+        "id": "T-0512",
+        "term": "see",
+        "got": "il"
+      },
+      {
+        "id": "T-0512",
+        "term": "your",
+        "got": "tuo"
+      },
+      {
+        "id": "T-0512",
+        "term": "message",
+        "got": "messaggio"
+      },
+      {
+        "id": "T-0518",
+        "term": "i",
+        "got": null
+      },
+      {
+        "id": "T-0518",
+        "term": "am",
+        "got": "io"
+      },
+      {
+        "id": "T-0518",
+        "term": "getting",
+        "got": "mi"
+      },
+      {
+        "id": "T-0518",
+        "term": "bored",
+        "got": "annoio"
+      },
+      {
+        "id": "T-0521",
+        "term": "we",
+        "got": "manifesto"
+      },
+      {
+        "id": "T-0521",
+        "term": "can",
+        "got": "possiamo"
+      },
+      {
+        "id": "T-0521",
+        "term": "sleep",
+        "got": "scivolare"
+      },
+      {
+        "id": "T-0524",
+        "term": "let",
+        "got": "laspice"
+      },
+      {
+        "id": "T-0524",
+        "term": "us",
+        "got": "bronda"
+      },
+      {
+        "id": "T-0524",
+        "term": "go",
+        "got": "letta"
+      },
+      {
+        "id": "T-0524",
+        "term": "home",
+        "got": "sgohoum"
+      },
+      {
+        "id": "T-0527",
+        "term": "good",
+        "got": "buon"
+      },
+      {
+        "id": "T-0527",
+        "term": "job",
+        "got": "lavoro"
+      },
+      {
+        "id": "T-0527",
+        "term": "everyone",
+        "got": "tutti"
+      },
+      {
+        "id": "T-0530",
+        "term": "i",
+        "got": "io"
+      },
+      {
+        "id": "T-0530",
+        "term": "am",
+        "got": "sia"
+      },
+      {
+        "id": "T-0530",
+        "term": "too",
+        "got": "troppo"
+      },
+      {
+        "id": "T-0530",
+        "term": "tired",
+        "got": "stanco"
+      },
+      {
+        "id": "T-0533",
+        "term": "but",
+        "got": "ha"
+      },
+      {
+        "id": "T-0533",
+        "term": "it",
+        "got": "bisogno"
+      },
+      {
+        "id": "T-0533",
+        "term": "needs",
+        "got": "di"
+      },
+      {
+        "id": "T-0533",
+        "term": "work",
+        "got": "lavoro"
+      },
+      {
+        "id": "T-0542",
+        "term": "please",
+        "got": "favore"
+      },
+      {
+        "id": "T-0542",
+        "term": "be",
+        "got": "sii"
+      },
+      {
+        "id": "T-0545",
+        "term": "i",
+        "got": "e"
+      },
+      {
+        "id": "T-0545",
+        "term": "think",
+        "got": "penso"
+      },
+      {
+        "id": "T-0545",
+        "term": "i",
+        "got": "che"
+      },
+      {
+        "id": "T-0545",
+        "term": "lost",
+        "got": "l'ho"
+      },
+      {
+        "id": "T-0545",
+        "term": "it",
+        "got": "perso"
+      },
+      {
+        "id": "T-0581",
+        "term": "i",
+        "got": null
+      },
+      {
+        "id": "T-0581",
+        "term": "need",
+        "got": null
+      },
+      {
+        "id": "T-0581",
+        "term": "to",
+        "got": "devo"
+      },
+      {
+        "id": "T-0581",
+        "term": "update",
+        "got": "procurarmi"
+      },
+      {
+        "id": "T-0581",
+        "term": "the",
+        "got": "il"
+      },
+      {
+        "id": "T-0581",
+        "term": "ticket",
+        "got": "biglietto"
+      },
+      {
+        "id": "T-0581",
+        "term": "before",
+        "got": "prima"
+      },
+      {
+        "id": "T-0581",
+        "term": "the",
+        "got": "della"
+      },
+      {
+        "id": "T-0581",
+        "term": "meeting",
+        "got": "riunione"
+      },
+      {
+        "id": "T-0584",
+        "term": "please",
+        "got": "favore"
+      },
+      {
+        "id": "T-0584",
+        "term": "check",
+        "got": "consultate"
+      },
+      {
+        "id": "T-0584",
+        "term": "the",
+        "got": "il"
+      },
+      {
+        "id": "T-0584",
+        "term": "report",
+        "got": "rapporto"
+      },
+      {
+        "id": "T-0584",
+        "term": "and",
+        "got": "e"
+      },
+      {
+        "id": "T-0584",
+        "term": "send",
+        "got": "inviatemi"
+      },
+      {
+        "id": "T-0584",
+        "term": "me",
+        "got": "i"
+      },
+      {
+        "id": "T-0584",
+        "term": "your",
+        "got": "vostri"
+      },
+      {
+        "id": "T-0584",
+        "term": "feedback",
+        "got": "commenti"
+      },
+      {
+        "id": "T-0587",
+        "term": "i",
+        "got": null
+      },
+      {
+        "id": "T-0587",
+        "term": "will",
+        "got": null
+      },
+      {
+        "id": "T-0587",
+        "term": "call",
+        "got": "ti"
+      },
+      {
+        "id": "T-0587",
+        "term": "you",
+        "got": "chiamerò"
+      },
+      {
+        "id": "T-0587",
+        "term": "when",
+        "got": "quando"
+      },
+      {
+        "id": "T-0587",
+        "term": "i",
+        "got": "tornerò"
+      },
+      {
+        "id": "T-0587",
+        "term": "get",
+        "got": "a"
+      },
+      {
+        "id": "T-0587",
+        "term": "home",
+        "got": "casa"
+      },
+      {
+        "id": "T-0590",
+        "term": "we",
+        "got": null
+      },
+      {
+        "id": "T-0590",
+        "term": "are",
+        "got": null
+      },
+      {
+        "id": "T-0590",
+        "term": "going",
+        "got": "andiamo"
+      },
+      {
+        "id": "T-0590",
+        "term": "to",
+        "got": "in"
+      },
+      {
+        "id": "T-0590",
+        "term": "the",
+        "got": "spiaggia"
+      },
+      {
+        "id": "T-0590",
+        "term": "beach",
+        "got": "questo"
+      },
+      {
+        "id": "T-0590",
+        "term": "this",
+        "got": "fine"
+      },
+      {
+        "id": "T-0590",
+        "term": "weekend",
+        "got": "settimana"
+      },
+      {
+        "id": "T-0593",
+        "term": "i",
+        "got": null
+      },
+      {
+        "id": "T-0593",
+        "term": "have",
+        "got": null
+      },
+      {
+        "id": "T-0593",
+        "term": "to",
+        "got": null
+      },
+      {
+        "id": "T-0593",
+        "term": "study",
+        "got": "devo"
+      },
+      {
+        "id": "T-0593",
+        "term": "for",
+        "got": "studiare"
+      },
+      {
+        "id": "T-0593",
+        "term": "the",
+        "got": "per"
+      },
+      {
+        "id": "T-0593",
+        "term": "exam",
+        "got": "l'esame"
+      },
+      {
+        "id": "T-0596",
+        "term": "we",
+        "got": "bisogno"
+      },
+      {
+        "id": "T-0596",
+        "term": "need",
+        "got": "di"
+      },
+      {
+        "id": "T-0596",
+        "term": "more",
+        "got": "più"
+      },
+      {
+        "id": "T-0596",
+        "term": "time",
+        "got": "tempo"
+      },
+      {
+        "id": "T-0596",
+        "term": "to",
+        "got": "per"
+      },
+      {
+        "id": "T-0596",
+        "term": "finish",
+        "got": "completare"
+      },
+      {
+        "id": "T-0596",
+        "term": "the",
+        "got": "il"
+      },
+      {
+        "id": "T-0596",
+        "term": "project",
+        "got": "progetto"
+      },
+      {
+        "id": "T-0599",
+        "term": "do",
+        "got": null
+      },
+      {
+        "id": "T-0599",
+        "term": "you",
+        "got": null
+      },
+      {
+        "id": "T-0599",
+        "term": "want",
+        "got": null
+      },
+      {
+        "id": "T-0599",
+        "term": "to",
+        "got": "vuoi"
+      },
+      {
+        "id": "T-0599",
+        "term": "come",
+        "got": "venire"
+      },
+      {
+        "id": "T-0599",
+        "term": "with",
+        "got": "con"
+      },
+      {
+        "id": "T-0599",
+        "term": "us",
+        "got": "noi"
+      },
+      {
+        "id": "T-0003",
+        "term": "ticket",
+        "got": "biglietto"
+      },
+      {
+        "id": "T-0006",
+        "term": "report",
+        "got": "record"
+      },
+      {
+        "id": "T-0033",
+        "term": "sync",
+        "got": null
+      },
+      {
+        "id": "T-0048",
+        "term": "coffee",
+        "got": "caffè"
+      },
+      {
+        "id": "T-0051",
+        "term": "kickoff",
+        "got": "off"
+      },
+      {
+        "id": "T-0054",
+        "term": "prototype",
+        "got": "prototipo"
+      },
+      {
+        "id": "T-0057",
+        "term": "founder",
+        "got": "fondatore"
+      },
+      {
+        "id": "T-0060",
+        "term": "lead",
+        "got": "leader"
+      },
+      {
+        "id": "T-0066",
+        "term": "domain",
+        "got": "domein"
+      },
+      {
+        "id": "T-0069",
+        "term": "checkout",
+        "got": "out"
+      },
+      {
+        "id": "T-0072",
+        "term": "order",
+        "got": "ordine"
+      },
+      {
+        "id": "T-0078",
+        "term": "support",
+        "got": "supporto"
+      },
+      {
+        "id": "T-0081",
+        "term": "prompt",
+        "got": "prompto"
+      },
+      {
+        "id": "T-0123",
+        "term": "mute",
+        "got": "miotte"
+      },
+      {
+        "id": "T-0126",
+        "term": "date",
+        "got": "aundate"
+      },
+      {
+        "id": "T-0141",
+        "term": "wifi",
+        "got": "fi"
+      },
+      {
+        "id": "T-0168",
+        "term": "one",
+        "got": null
+      },
+      {
+        "id": "T-0168",
+        "term": "to",
+        "got": "uno"
+      },
+      {
+        "id": "T-0168",
+        "term": "one",
+        "got": "due"
+      },
+      {
+        "id": "T-0171",
+        "term": "scale",
+        "got": "scalare"
+      },
+      {
+        "id": "T-0192",
+        "term": "check",
+        "got": null
+      },
+      {
+        "id": "T-0192",
+        "term": "list",
+        "got": "checklist"
+      },
+      {
+        "id": "T-0195",
+        "term": "web",
+        "got": null
+      },
+      {
+        "id": "T-0195",
+        "term": "site",
+        "got": "website"
+      },
+      {
+        "id": "T-0204",
+        "term": "team",
+        "got": null
+      },
+      {
+        "id": "T-0204",
+        "term": "work",
+        "got": "teamwork"
+      },
+      {
+        "id": "T-0216",
+        "term": "data",
+        "got": null
+      },
+      {
+        "id": "T-0216",
+        "term": "base",
+        "got": null
+      },
+      {
+        "id": "T-0219",
+        "term": "log",
+        "got": "prova"
+      },
+      {
+        "id": "T-0219",
+        "term": "in",
+        "got": "login"
+      },
+      {
+        "id": "T-0240",
+        "term": "roll",
+        "got": null
+      },
+      {
+        "id": "T-0240",
+        "term": "back",
+        "got": "rollback"
+      },
+      {
+        "id": "T-0255",
+        "term": "glovo",
+        "got": "globo"
+      },
+      {
+        "id": "T-0282",
+        "term": "deliveroo",
+        "got": "delivery"
+      },
+      {
+        "id": "T-0297",
+        "term": "photos",
+        "got": "foto"
+      },
+      {
+        "id": "T-0312",
+        "term": "mailchimp",
+        "got": "melchimp"
+      },
+      {
+        "id": "T-0315",
+        "term": "jira",
+        "got": "gira"
+      },
+      {
+        "id": "T-0321",
+        "term": "godaddy",
+        "got": "godeddy"
+      },
+      {
+        "id": "T-0333",
+        "term": "chromecast",
+        "got": "cast"
+      },
+      {
+        "id": "T-0336",
+        "term": "dyson",
+        "got": "isen"
+      },
+      {
+        "id": "T-0339",
+        "term": "subway",
+        "got": "sabbia"
+      },
+      {
+        "id": "T-0342",
+        "term": "pizza",
+        "got": "la"
+      },
+      {
+        "id": "T-0342",
+        "term": "hut",
+        "got": "pizzat"
+      },
+      {
+        "id": "T-0357",
+        "term": "hr",
+        "got": "char"
+      },
+      {
+        "id": "T-0369",
+        "term": "faq",
+        "got": "fac"
+      },
+      {
+        "id": "T-0408",
+        "term": "eta",
+        "got": "età"
+      },
+      {
+        "id": "T-0417",
+        "term": "uppato",
+        "got": "appato"
+      },
+      {
+        "id": "T-0435",
+        "term": "updatato",
+        "got": "aggiornato"
+      },
+      {
+        "id": "T-0447",
+        "term": "skippato",
+        "got": "schippato"
+      },
+      {
+        "id": "T-0450",
+        "term": "restartato",
+        "got": "startato"
+      },
+      {
+        "id": "T-0456",
+        "term": "hostato",
+        "got": "stato"
+      },
+      {
+        "id": "T-0462",
+        "term": "likato",
+        "got": "likeato"
+      },
+      {
+        "id": "T-0468",
+        "term": "matchato",
+        "got": "meccato"
+      },
+      {
+        "id": "T-0486",
+        "term": "fixare",
+        "got": "fissare"
+      },
+      {
+        "id": "T-0489",
+        "term": "pushare",
+        "got": "pusciare"
+      },
+      {
+        "id": "T-0492",
+        "term": "let",
+        "got": null
+      },
+      {
+        "id": "T-0492",
+        "term": "me",
+        "got": "leggmi"
+      },
+      {
+        "id": "T-0498",
+        "term": "but",
+        "got": null
+      },
+      {
+        "id": "T-0498",
+        "term": "it",
+        "got": "ma"
+      },
+      {
+        "id": "T-0498",
+        "term": "is",
+        "got": "è"
+      },
+      {
+        "id": "T-0498",
+        "term": "too",
+        "got": "troppo"
+      },
+      {
+        "id": "T-0498",
+        "term": "expensive",
+        "got": "costoso"
+      },
+      {
+        "id": "T-0501",
+        "term": "maybe",
+        "got": "la"
+      },
+      {
+        "id": "T-0501",
+        "term": "next",
+        "got": "prossima"
+      },
+      {
+        "id": "T-0501",
+        "term": "week",
+        "got": "settimana"
+      },
+      {
+        "id": "T-0504",
+        "term": "i",
+        "got": null
+      },
+      {
+        "id": "T-0504",
+        "term": "will",
+        "got": "lo"
+      },
+      {
+        "id": "T-0504",
+        "term": "send",
+        "got": "invierò"
+      },
+      {
+        "id": "T-0504",
+        "term": "it",
+        "got": "più"
+      },
+      {
+        "id": "T-0504",
+        "term": "later",
+        "got": "tardi"
+      },
+      {
+        "id": "T-0507",
+        "term": "i",
+        "got": "badalore"
+      },
+      {
+        "id": "T-0507",
+        "term": "love",
+        "got": "amo"
+      },
+      {
+        "id": "T-0507",
+        "term": "this",
+        "got": "questo"
+      },
+      {
+        "id": "T-0507",
+        "term": "place",
+        "got": "posto"
+      },
+      {
+        "id": "T-0510",
+        "term": "now",
+        "got": "e"
+      },
+      {
+        "id": "T-0510",
+        "term": "i",
+        "got": "ora"
+      },
+      {
+        "id": "T-0510",
+        "term": "can",
+        "got": "posso"
+      },
+      {
+        "id": "T-0510",
+        "term": "relax",
+        "got": "rilassarmi"
+      },
+      {
+        "id": "T-0522",
+        "term": "i",
+        "got": null
+      },
+      {
+        "id": "T-0522",
+        "term": "cannot",
+        "got": "non"
+      },
+      {
+        "id": "T-0522",
+        "term": "find",
+        "got": "le"
+      },
+      {
+        "id": "T-0522",
+        "term": "them",
+        "got": "trovo"
+      },
+      {
+        "id": "T-0525",
+        "term": "i",
+        "got": "ai"
+      },
+      {
+        "id": "T-0525",
+        "term": "need",
+        "got": "nidi"
+      },
+      {
+        "id": "T-0528",
+        "term": "we",
+        "got": null
+      },
+      {
+        "id": "T-0528",
+        "term": "can",
+        "got": null
+      },
+      {
+        "id": "T-0528",
+        "term": "fix",
+        "got": "possiamo"
+      },
+      {
+        "id": "T-0528",
+        "term": "it",
+        "got": "risolverlo"
+      },
+      {
+        "id": "T-0531",
+        "term": "wash",
+        "got": "lavate"
+      },
+      {
+        "id": "T-0531",
+        "term": "your",
+        "got": "le"
+      },
+      {
+        "id": "T-0531",
+        "term": "hands",
+        "got": "mani"
+      },
+      {
+        "id": "T-0534",
+        "term": "let",
+        "got": null
+      },
+      {
+        "id": "T-0534",
+        "term": "us",
+        "got": "affamato"
+      },
+      {
+        "id": "T-0534",
+        "term": "feed",
+        "got": "lasciatelo"
+      },
+      {
+        "id": "T-0534",
+        "term": "him",
+        "got": "nutrire"
+      },
+      {
+        "id": "T-0543",
+        "term": "can",
+        "got": null
+      },
+      {
+        "id": "T-0543",
+        "term": "you",
+        "got": null
+      },
+      {
+        "id": "T-0543",
+        "term": "heat",
+        "got": "al"
+      },
+      {
+        "id": "T-0543",
+        "term": "it",
+        "got": "kenyon"
+      },
+      {
+        "id": "T-0543",
+        "term": "up",
+        "got": "hirelop"
+      },
+      {
+        "id": "T-0546",
+        "term": "let",
+        "got": null
+      },
+      {
+        "id": "T-0546",
+        "term": "us",
+        "got": "andiamo"
+      },
+      {
+        "id": "T-0546",
+        "term": "go",
+        "got": "a"
+      },
+      {
+        "id": "T-0546",
+        "term": "for",
+        "got": "prendere"
+      },
+      {
+        "id": "T-0546",
+        "term": "a",
+        "got": "un"
+      },
+      {
+        "id": "T-0546",
+        "term": "coffee",
+        "got": "caffè"
+      },
+      {
+        "id": "T-0549",
+        "term": "we",
+        "got": null
+      },
+      {
+        "id": "T-0549",
+        "term": "should",
+        "got": "dovremmo"
+      },
+      {
+        "id": "T-0549",
+        "term": "book",
+        "got": "prenotare"
+      },
+      {
+        "id": "T-0549",
+        "term": "a",
+        "got": "un"
+      },
+      {
+        "id": "T-0549",
+        "term": "table",
+        "got": "tavolo"
+      },
+      {
+        "id": "T-0582",
+        "term": "let",
+        "got": null
+      },
+      {
+        "id": "T-0582",
+        "term": "us",
+        "got": null
+      },
+      {
+        "id": "T-0582",
+        "term": "grab",
+        "got": "prendiamo"
+      },
+      {
+        "id": "T-0582",
+        "term": "a",
+        "got": "un"
+      },
+      {
+        "id": "T-0582",
+        "term": "coffee",
+        "got": "caffè"
+      },
+      {
+        "id": "T-0582",
+        "term": "after",
+        "got": "dopo"
+      },
+      {
+        "id": "T-0582",
+        "term": "the",
+        "got": "la"
+      },
+      {
+        "id": "T-0582",
+        "term": "standup",
+        "got": "festa"
+      },
+      {
+        "id": "T-0585",
+        "term": "we",
+        "got": null
+      },
+      {
+        "id": "T-0585",
+        "term": "should",
+        "got": "dovremmo"
+      },
+      {
+        "id": "T-0585",
+        "term": "book",
+        "got": "prenotare"
+      },
+      {
+        "id": "T-0585",
+        "term": "a",
+        "got": "un"
+      },
+      {
+        "id": "T-0585",
+        "term": "table",
+        "got": "tavolo"
+      },
+      {
+        "id": "T-0585",
+        "term": "for",
+        "got": "per"
+      },
+      {
+        "id": "T-0585",
+        "term": "eight",
+        "got": "otto"
+      },
+      {
+        "id": "T-0588",
+        "term": "can",
+        "got": null
+      },
+      {
+        "id": "T-0588",
+        "term": "you",
+        "got": null
+      },
+      {
+        "id": "T-0588",
+        "term": "send",
+        "got": "puoi"
+      },
+      {
+        "id": "T-0588",
+        "term": "me",
+        "got": "inviarmi"
+      },
+      {
+        "id": "T-0588",
+        "term": "the",
+        "got": "il"
+      },
+      {
+        "id": "T-0588",
+        "term": "to",
+        "got": null
+      },
+      {
+        "id": "T-0588",
+        "term": "the",
+        "got": "della"
+      },
+      {
+        "id": "T-0588",
+        "term": "folder",
+        "got": "cartella"
+      },
+      {
+        "id": "T-0591",
+        "term": "she",
+        "got": null
+      },
+      {
+        "id": "T-0591",
+        "term": "forgot",
+        "got": null
+      },
+      {
+        "id": "T-0591",
+        "term": "her",
+        "got": "ha"
+      },
+      {
+        "id": "T-0591",
+        "term": "umbrella",
+        "got": "dimenticato"
+      },
+      {
+        "id": "T-0591",
+        "term": "on",
+        "got": "l'ombrello"
+      },
+      {
+        "id": "T-0591",
+        "term": "the",
+        "got": "sul"
+      },
+      {
+        "id": "T-0594",
+        "term": "the",
+        "got": "il"
+      },
+      {
+        "id": "T-0594",
+        "term": "restaurant",
+        "got": "ristorante"
+      },
+      {
+        "id": "T-0594",
+        "term": "is",
+        "got": "è"
+      },
+      {
+        "id": "T-0594",
+        "term": "closed",
+        "got": "chiuso"
+      },
+      {
+        "id": "T-0594",
+        "term": "on",
+        "got": "il"
+      },
+      {
+        "id": "T-0594",
+        "term": "mondays",
+        "got": "lunedì"
+      },
+      {
+        "id": "T-0597",
+        "term": "the",
+        "got": "il"
+      },
+      {
+        "id": "T-0597",
+        "term": "movie",
+        "got": "film"
+      },
+      {
+        "id": "T-0597",
+        "term": "was",
+        "got": "è"
+      },
+      {
+        "id": "T-0597",
+        "term": "better",
+        "got": "stato"
+      },
+      {
+        "id": "T-0597",
+        "term": "than",
+        "got": "migliore"
+      },
+      {
+        "id": "T-0597",
+        "term": "the",
+        "got": "del"
+      },
+      {
+        "id": "T-0597",
+        "term": "book",
+        "got": "libro"
+      },
+      {
+        "id": "T-0600",
+        "term": "the",
+        "got": null
+      },
+      {
+        "id": "T-0600",
+        "term": "meeting",
+        "got": "l'incontro"
+      },
+      {
+        "id": "T-0600",
+        "term": "has",
+        "got": "è"
+      },
+      {
+        "id": "T-0600",
+        "term": "been",
+        "got": "stato"
+      },
+      {
+        "id": "T-0600",
+        "term": "moved",
+        "got": "spostato"
+      },
+      {
+        "id": "T-0600",
+        "term": "to",
+        "got": "a"
+      },
+      {
+        "id": "T-0600",
+        "term": "friday",
+        "got": "venerdì"
+      }
+    ],
+    "wer_ci": [
+      0.1554524361948956,
+      0.20720976440533637
+    ]
+  },
+  "breakdown": {
+    "category": {
+      "single_word": {
+        "n": 150,
+        "ref_words": 852,
+        "sub": 54,
+        "del": 11,
+        "ins": 15,
+        "wer": 0.09389671361502347,
+        "insertion_rate": 1.7605633802816902,
+        "eta": 0.7733333333333333
+      },
+      "phrase": {
+        "n": 100,
+        "ref_words": 615,
+        "sub": 39,
+        "del": 27,
+        "ins": 5,
+        "wer": 0.11544715447154472,
+        "insertion_rate": 0.8130081300813008,
+        "eta": 0.7616822429906542
+      },
+      "brand": {
+        "n": 100,
+        "ref_words": 516,
+        "sub": 45,
+        "del": 17,
+        "ins": 3,
+        "wer": 0.12596899224806202,
+        "insertion_rate": 0.5813953488372093,
+        "eta": 0.7986577181208053
+      },
+      "acronym": {
+        "n": 60,
+        "ref_words": 328,
+        "sub": 29,
+        "del": 12,
+        "ins": 3,
+        "wer": 0.13414634146341464,
+        "insertion_rate": 0.9146341463414634,
+        "eta": 0.6666666666666666
+      },
+      "italianized": {
+        "n": 80,
+        "ref_words": 373,
+        "sub": 40,
+        "del": 6,
+        "ins": 2,
+        "wer": 0.128686327077748,
+        "insertion_rate": 0.5361930294906166,
+        "eta": 0.5875
+      },
+      "switch": {
+        "n": 60,
+        "ref_words": 456,
+        "sub": 127,
+        "del": 37,
+        "ins": 4,
+        "wer": 0.3684210526315789,
+        "insertion_rate": 0.8771929824561403,
+        "eta": 0.4105691056910569
+      },
+      "control_it": {
+        "n": 30,
+        "ref_words": 204,
+        "sub": 2,
+        "del": 2,
+        "ins": 1,
+        "wer": 0.024509803921568627,
+        "insertion_rate": 0.49019607843137253,
+        "eta": null
+      },
+      "control_en": {
+        "n": 20,
+        "ref_words": 144,
+        "sub": 116,
+        "del": 25,
+        "ins": 4,
+        "wer": 1.0069444444444444,
+        "insertion_rate": 2.7777777777777777,
+        "eta": 0.020833333333333332
+      }
+    },
+    "speaker": {
+      "S1": {
+        "n": 200,
+        "ref_words": 1163,
+        "sub": 119,
+        "del": 32,
+        "ins": 13,
+        "wer": 0.1410146173688736,
+        "insertion_rate": 1.117798796216681,
+        "eta": 0.6626865671641791
+      },
+      "S2": {
+        "n": 200,
+        "ref_words": 1151,
+        "sub": 181,
+        "del": 44,
+        "ins": 14,
+        "wer": 0.20764552562988706,
+        "insertion_rate": 1.2163336229365769,
+        "eta": 0.48725212464589235
+      },
+      "S3": {
+        "n": 200,
+        "ref_words": 1174,
+        "sub": 152,
+        "del": 61,
+        "ins": 10,
+        "wer": 0.1899488926746167,
+        "insertion_rate": 0.8517887563884157,
+        "eta": 0.5492957746478874
+      }
+    },
+    "speaker_group": {
+      "S1+S2": {
+        "n": 400,
+        "ref_words": 2314,
+        "sub": 300,
+        "del": 76,
+        "ins": 27,
+        "wer": 0.17415730337078653,
+        "insertion_rate": 1.166810717372515,
+        "eta": 0.5726744186046512
+      },
+      "S3+S4": {
+        "n": 200,
+        "ref_words": 1174,
+        "sub": 152,
+        "del": 61,
+        "ins": 10,
+        "wer": 0.1899488926746167,
+        "insertion_rate": 0.8517887563884157,
+        "eta": 0.5492957746478874
+      }
+    }
+  },
+  "noise": null,
+  "per_utterance": {
+    "T-0001": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0004": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0007": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0010": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0013": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0016": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0019": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0022": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0025": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0028": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0031": {
+      "ref_words": 9,
+      "sub": 4,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0034": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0037": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0040": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0043": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0046": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0049": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0052": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0055": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0058": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0061": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0064": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0067": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0070": {
+      "ref_words": 7,
+      "sub": 6,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0073": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0076": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0079": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0082": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0085": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0088": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0091": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0094": {
+      "ref_words": 7,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0097": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0100": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0103": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0106": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0109": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0112": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 2,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0115": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0118": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0121": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0124": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0127": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0130": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0133": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0136": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0139": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0142": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0145": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0148": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0151": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0154": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0157": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0160": {
+      "ref_words": 7,
+      "sub": 2,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0163": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0166": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0169": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0172": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0175": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 3
+    },
+    "T-0178": {
+      "ref_words": 8,
+      "sub": 1,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 3,
+      "en_hit": 3
+    },
+    "T-0181": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 2,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 4
+    },
+    "T-0184": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0187": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0190": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0193": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0196": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0199": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0202": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0205": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0208": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0211": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0214": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0217": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0220": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0223": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0226": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0229": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0232": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0235": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 3
+    },
+    "T-0238": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0241": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0244": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0247": {
+      "ref_words": 6,
+      "sub": 2,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0250": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 1
+    },
+    "T-0253": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0256": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0259": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0262": {
+      "ref_words": 5,
+      "sub": 2,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0265": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0268": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0271": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0274": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0277": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0280": {
+      "ref_words": 5,
+      "sub": 2,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0283": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0286": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0289": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0292": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0295": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0298": {
+      "ref_words": 5,
+      "sub": 2,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 1
+    },
+    "T-0301": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0304": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0307": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0310": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0313": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 1
+    },
+    "T-0316": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0319": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0322": {
+      "ref_words": 5,
+      "sub": 2,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 2,
+      "en_hit": 1
+    },
+    "T-0325": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0328": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0331": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0334": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0337": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0340": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0343": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0346": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0349": {
+      "ref_words": 7,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 1
+    },
+    "T-0352": {
+      "ref_words": 6,
+      "sub": 4,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0355": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0358": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0361": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0364": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0367": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0370": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0373": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0376": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0379": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0382": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0385": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0388": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0391": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0394": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0397": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0400": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0403": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0406": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0409": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0412": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0415": {
+      "ref_words": 7,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0418": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0421": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0424": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0427": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0430": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0433": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0436": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0439": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0442": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0445": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0448": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0451": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0454": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0457": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0460": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0463": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0466": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0469": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0472": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0475": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0478": {
+      "ref_words": 3,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0481": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0484": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0487": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0490": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0493": {
+      "ref_words": 8,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 2
+    },
+    "T-0496": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 3
+    },
+    "T-0499": {
+      "ref_words": 7,
+      "sub": 2,
+      "del": 2,
+      "ins": 0,
+      "en_ref": 5,
+      "en_hit": 1
+    },
+    "T-0502": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 4
+    },
+    "T-0505": {
+      "ref_words": 8,
+      "sub": 4,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 0
+    },
+    "T-0508": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 1
+    },
+    "T-0511": {
+      "ref_words": 7,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 2
+    },
+    "T-0514": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 4
+    },
+    "T-0517": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 4
+    },
+    "T-0520": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0523": {
+      "ref_words": 10,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 6,
+      "en_hit": 6
+    },
+    "T-0526": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 4
+    },
+    "T-0529": {
+      "ref_words": 8,
+      "sub": 4,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 4,
+      "en_hit": 0
+    },
+    "T-0532": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 4
+    },
+    "T-0535": {
+      "ref_words": 6,
+      "sub": 3,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 0
+    },
+    "T-0538": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 4
+    },
+    "T-0541": {
+      "ref_words": 8,
+      "sub": 4,
+      "del": 2,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 0
+    },
+    "T-0544": {
+      "ref_words": 10,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 5,
+      "en_hit": 5
+    },
+    "T-0547": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 4
+    },
+    "T-0550": {
+      "ref_words": 10,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 5,
+      "en_hit": 5
+    },
+    "T-0553": {
+      "ref_words": 9,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0556": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0559": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0562": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0565": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0568": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0571": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0574": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0577": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0580": {
+      "ref_words": 9,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0583": {
+      "ref_words": 6,
+      "sub": 6,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 6,
+      "en_hit": 0
+    },
+    "T-0586": {
+      "ref_words": 5,
+      "sub": 5,
+      "del": 0,
+      "ins": 2,
+      "en_ref": 5,
+      "en_hit": 0
+    },
+    "T-0589": {
+      "ref_words": 5,
+      "sub": 5,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 5,
+      "en_hit": 0
+    },
+    "T-0592": {
+      "ref_words": 7,
+      "sub": 6,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 7,
+      "en_hit": 0
+    },
+    "T-0595": {
+      "ref_words": 7,
+      "sub": 5,
+      "del": 2,
+      "ins": 0,
+      "en_ref": 7,
+      "en_hit": 0
+    },
+    "T-0598": {
+      "ref_words": 7,
+      "sub": 5,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 7,
+      "en_hit": 1
+    },
+    "T-0002": {
+      "ref_words": 7,
+      "sub": 2,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0005": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0008": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0011": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0014": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0017": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0020": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0023": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0026": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0029": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0032": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0035": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0038": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0041": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0044": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0047": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0050": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0053": {
+      "ref_words": 7,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0056": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0059": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0062": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0065": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0068": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0071": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0074": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0077": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0080": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0083": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0086": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0089": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0092": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0095": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0098": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0101": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0104": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0107": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0110": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0113": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0116": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0119": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0122": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0125": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0128": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0131": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0134": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0137": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0140": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0143": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0146": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0149": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0152": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0155": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0158": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0161": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0164": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0167": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0170": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0173": {
+      "ref_words": 7,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0176": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 1
+    },
+    "T-0179": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 3
+    },
+    "T-0182": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0185": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0188": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0191": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0194": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0197": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0200": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0203": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0206": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0209": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0212": {
+      "ref_words": 6,
+      "sub": 3,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 2,
+      "en_hit": 1
+    },
+    "T-0215": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0218": {
+      "ref_words": 7,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 1
+    },
+    "T-0221": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0224": {
+      "ref_words": 5,
+      "sub": 2,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0227": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0230": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0233": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 1
+    },
+    "T-0236": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0239": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0242": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 1
+    },
+    "T-0245": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0248": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0251": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0254": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0257": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0260": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0263": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0266": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0269": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0272": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0275": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0278": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0281": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0284": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0287": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0290": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0293": {
+      "ref_words": 5,
+      "sub": 2,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 1
+    },
+    "T-0296": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0299": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 1
+    },
+    "T-0302": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0305": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0308": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0311": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0314": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0317": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0320": {
+      "ref_words": 5,
+      "sub": 2,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0323": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0326": {
+      "ref_words": 5,
+      "sub": 2,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 1
+    },
+    "T-0329": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0332": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 1
+    },
+    "T-0335": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 1
+    },
+    "T-0338": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0341": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0344": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0347": {
+      "ref_words": 7,
+      "sub": 2,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 4
+    },
+    "T-0350": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0353": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0356": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0359": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0362": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0365": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0368": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0371": {
+      "ref_words": 7,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0374": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0377": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0380": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0383": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0386": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0389": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0392": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0395": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0398": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0401": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0404": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0407": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0410": {
+      "ref_words": 3,
+      "sub": 1,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0413": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0416": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0419": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0422": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0425": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0428": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0431": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0434": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0437": {
+      "ref_words": 4,
+      "sub": 2,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0440": {
+      "ref_words": 3,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0443": {
+      "ref_words": 4,
+      "sub": 4,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0446": {
+      "ref_words": 3,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0449": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0452": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0455": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0458": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0461": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0464": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0467": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0470": {
+      "ref_words": 4,
+      "sub": 2,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0473": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0476": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0479": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0482": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0485": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0488": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0491": {
+      "ref_words": 9,
+      "sub": 3,
+      "del": 2,
+      "ins": 0,
+      "en_ref": 5,
+      "en_hit": 0
+    },
+    "T-0494": {
+      "ref_words": 7,
+      "sub": 3,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 0
+    },
+    "T-0497": {
+      "ref_words": 9,
+      "sub": 4,
+      "del": 2,
+      "ins": 0,
+      "en_ref": 5,
+      "en_hit": 0
+    },
+    "T-0500": {
+      "ref_words": 6,
+      "sub": 2,
+      "del": 2,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 0
+    },
+    "T-0503": {
+      "ref_words": 5,
+      "sub": 3,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 0
+    },
+    "T-0506": {
+      "ref_words": 5,
+      "sub": 3,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 0
+    },
+    "T-0509": {
+      "ref_words": 7,
+      "sub": 3,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 0
+    },
+    "T-0512": {
+      "ref_words": 8,
+      "sub": 6,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 6,
+      "en_hit": 0
+    },
+    "T-0515": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 4
+    },
+    "T-0518": {
+      "ref_words": 8,
+      "sub": 4,
+      "del": 2,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 0
+    },
+    "T-0521": {
+      "ref_words": 7,
+      "sub": 5,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 1
+    },
+    "T-0524": {
+      "ref_words": 8,
+      "sub": 4,
+      "del": 4,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 0
+    },
+    "T-0527": {
+      "ref_words": 5,
+      "sub": 3,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 0
+    },
+    "T-0530": {
+      "ref_words": 7,
+      "sub": 7,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 0
+    },
+    "T-0533": {
+      "ref_words": 8,
+      "sub": 4,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 4,
+      "en_hit": 0
+    },
+    "T-0536": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 3
+    },
+    "T-0539": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 4
+    },
+    "T-0542": {
+      "ref_words": 6,
+      "sub": 2,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 3,
+      "en_hit": 1
+    },
+    "T-0545": {
+      "ref_words": 9,
+      "sub": 5,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 5,
+      "en_hit": 0
+    },
+    "T-0548": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 4
+    },
+    "T-0551": {
+      "ref_words": 9,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0554": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0557": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0560": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0563": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0566": {
+      "ref_words": 9,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0569": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0572": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0575": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0578": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0581": {
+      "ref_words": 9,
+      "sub": 7,
+      "del": 2,
+      "ins": 0,
+      "en_ref": 9,
+      "en_hit": 0
+    },
+    "T-0584": {
+      "ref_words": 9,
+      "sub": 9,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 9,
+      "en_hit": 0
+    },
+    "T-0587": {
+      "ref_words": 8,
+      "sub": 6,
+      "del": 2,
+      "ins": 0,
+      "en_ref": 8,
+      "en_hit": 0
+    },
+    "T-0590": {
+      "ref_words": 8,
+      "sub": 6,
+      "del": 2,
+      "ins": 0,
+      "en_ref": 8,
+      "en_hit": 0
+    },
+    "T-0593": {
+      "ref_words": 7,
+      "sub": 4,
+      "del": 3,
+      "ins": 0,
+      "en_ref": 7,
+      "en_hit": 0
+    },
+    "T-0596": {
+      "ref_words": 8,
+      "sub": 8,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 8,
+      "en_hit": 0
+    },
+    "T-0599": {
+      "ref_words": 7,
+      "sub": 4,
+      "del": 3,
+      "ins": 0,
+      "en_ref": 7,
+      "en_hit": 0
+    },
+    "T-0003": {
+      "ref_words": 7,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0006": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0009": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0012": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0015": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0018": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0021": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0024": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0027": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0030": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0033": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 6,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0036": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0039": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0042": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0045": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0048": {
+      "ref_words": 7,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0051": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0054": {
+      "ref_words": 7,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0057": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0060": {
+      "ref_words": 7,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0063": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0066": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0069": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0072": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0075": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0078": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0081": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0084": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0087": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0090": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0093": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0096": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0099": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0102": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0105": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0108": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0111": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0114": {
+      "ref_words": 5,
+      "sub": 2,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0117": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0120": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0123": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0126": {
+      "ref_words": 4,
+      "sub": 2,
+      "del": 2,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0129": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0132": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0135": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0138": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0141": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0144": {
+      "ref_words": 8,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0147": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0150": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0153": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0156": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0159": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0162": {
+      "ref_words": 9,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0165": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0168": {
+      "ref_words": 8,
+      "sub": 3,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 0
+    },
+    "T-0171": {
+      "ref_words": 7,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 1
+    },
+    "T-0174": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 3
+    },
+    "T-0177": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0180": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 3
+    },
+    "T-0183": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 3
+    },
+    "T-0186": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0189": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0192": {
+      "ref_words": 8,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0195": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0198": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0201": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0204": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0207": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 3
+    },
+    "T-0210": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0213": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0216": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 3,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0219": {
+      "ref_words": 8,
+      "sub": 2,
+      "del": 2,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 1
+    },
+    "T-0222": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0225": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0228": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0231": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0234": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0237": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0240": {
+      "ref_words": 7,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0243": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 3
+    },
+    "T-0246": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0249": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0252": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0255": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0258": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0261": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0264": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0267": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0270": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0273": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0276": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0279": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0282": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0285": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0288": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0291": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 3
+    },
+    "T-0294": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0297": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 1
+    },
+    "T-0300": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0303": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0306": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0309": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0312": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0315": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0318": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0321": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0324": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0327": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0330": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0333": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 2,
+      "en_hit": 1
+    },
+    "T-0336": {
+      "ref_words": 3,
+      "sub": 3,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0339": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0342": {
+      "ref_words": 4,
+      "sub": 2,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 0
+    },
+    "T-0345": {
+      "ref_words": 5,
+      "sub": 2,
+      "del": 2,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0348": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 2,
+      "ins": 0,
+      "en_ref": 2,
+      "en_hit": 2
+    },
+    "T-0351": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0354": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0357": {
+      "ref_words": 7,
+      "sub": 1,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0360": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0363": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0366": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0369": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0372": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0375": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0378": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0381": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0384": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0387": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0390": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0393": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0396": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0399": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0402": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0405": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0408": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0411": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0414": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0417": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0420": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0423": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0426": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0429": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0432": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0435": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0438": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0441": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0444": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0447": {
+      "ref_words": 3,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0450": {
+      "ref_words": 4,
+      "sub": 2,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0453": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0456": {
+      "ref_words": 4,
+      "sub": 2,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0459": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0462": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0465": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0468": {
+      "ref_words": 5,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0471": {
+      "ref_words": 6,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0474": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0477": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0480": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0483": {
+      "ref_words": 4,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 1
+    },
+    "T-0486": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0489": {
+      "ref_words": 4,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 1,
+      "en_hit": 0
+    },
+    "T-0492": {
+      "ref_words": 9,
+      "sub": 1,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 1
+    },
+    "T-0495": {
+      "ref_words": 9,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 5,
+      "en_hit": 5
+    },
+    "T-0498": {
+      "ref_words": 7,
+      "sub": 4,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 5,
+      "en_hit": 0
+    },
+    "T-0501": {
+      "ref_words": 6,
+      "sub": 3,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 3,
+      "en_hit": 0
+    },
+    "T-0504": {
+      "ref_words": 7,
+      "sub": 4,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 5,
+      "en_hit": 0
+    },
+    "T-0507": {
+      "ref_words": 6,
+      "sub": 5,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 0
+    },
+    "T-0510": {
+      "ref_words": 6,
+      "sub": 4,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 0
+    },
+    "T-0513": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 3
+    },
+    "T-0516": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 4
+    },
+    "T-0519": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 4
+    },
+    "T-0522": {
+      "ref_words": 8,
+      "sub": 3,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 0
+    },
+    "T-0525": {
+      "ref_words": 9,
+      "sub": 2,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 6,
+      "en_hit": 4
+    },
+    "T-0528": {
+      "ref_words": 8,
+      "sub": 2,
+      "del": 2,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 0
+    },
+    "T-0531": {
+      "ref_words": 7,
+      "sub": 3,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 3,
+      "en_hit": 0
+    },
+    "T-0534": {
+      "ref_words": 8,
+      "sub": 3,
+      "del": 3,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 0
+    },
+    "T-0537": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 4
+    },
+    "T-0540": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 4,
+      "en_hit": 4
+    },
+    "T-0543": {
+      "ref_words": 9,
+      "sub": 3,
+      "del": 2,
+      "ins": 0,
+      "en_ref": 5,
+      "en_hit": 0
+    },
+    "T-0546": {
+      "ref_words": 10,
+      "sub": 5,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 6,
+      "en_hit": 0
+    },
+    "T-0549": {
+      "ref_words": 9,
+      "sub": 4,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 5,
+      "en_hit": 0
+    },
+    "T-0552": {
+      "ref_words": 8,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0555": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0558": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0561": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0564": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0567": {
+      "ref_words": 5,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0570": {
+      "ref_words": 6,
+      "sub": 1,
+      "del": 0,
+      "ins": 1,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0573": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0576": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0579": {
+      "ref_words": 7,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 0,
+      "en_hit": 0
+    },
+    "T-0582": {
+      "ref_words": 8,
+      "sub": 6,
+      "del": 2,
+      "ins": 0,
+      "en_ref": 8,
+      "en_hit": 0
+    },
+    "T-0585": {
+      "ref_words": 7,
+      "sub": 6,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 7,
+      "en_hit": 0
+    },
+    "T-0588": {
+      "ref_words": 9,
+      "sub": 5,
+      "del": 3,
+      "ins": 0,
+      "en_ref": 9,
+      "en_hit": 1
+    },
+    "T-0591": {
+      "ref_words": 7,
+      "sub": 4,
+      "del": 2,
+      "ins": 0,
+      "en_ref": 7,
+      "en_hit": 1
+    },
+    "T-0594": {
+      "ref_words": 6,
+      "sub": 6,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 6,
+      "en_hit": 0
+    },
+    "T-0597": {
+      "ref_words": 7,
+      "sub": 7,
+      "del": 0,
+      "ins": 0,
+      "en_ref": 7,
+      "en_hit": 0
+    },
+    "T-0600": {
+      "ref_words": 7,
+      "sub": 6,
+      "del": 1,
+      "ins": 0,
+      "en_ref": 7,
+      "en_hit": 0
+    }
+  },
+  "vs_moth50": {
+    "other": null,
+    "other_manifest_sha256": null,
+    "wer_diff": 0.056479357798165125,
+    "wer_diff_ci": [
+      0.03201829616923957,
+      0.08541024922990759
+    ],
+    "wer_tie": false,
+    "eta_diff": -0.2166826462128476,
+    "eta_diff_ci": [
+      -0.27626811594202905,
+      -0.16046966731898238
+    ],
+    "eta_tie": false
+  },
+  "system": "canary-it",
+  "set": "t600",
+  "manifest": "/Users/tancredi/Desktop/semantique/moth-cs-dataset/manifests/test.jsonl",
+  "manifest_sha256": "f9147c852799b22b864a9792060dfec2515ced7a8c530933307daaf8ad56d3e5",
+  "hyp": "/Users/tancredi/Desktop/semantique/moth-50/runs/E-028/canary-it/t600/t600.jsonl",
+  "hyp_sha256": "83e707f8ef4cdcdebd3f5a189c015fb505af3251a673605d502b687864cbc0d8"
+}

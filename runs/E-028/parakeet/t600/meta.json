@@ -1,0 +1,18 @@
+{
+  "tool": "tools/e028_baselines.py",
+  "family": "parakeet",
+  "model_dir": "/private/var/folders/x0/5y3qlknn6ylgcjkh_65vp0tr0000gn/T/opencode/moth50-baselines/models/parakeet-tdt-0.6b-v3-int8",
+  "manifest": "../moth-cs-dataset/manifests/test.jsonl",
+  "audio_root": "../moth-cs-dataset",
+  "set": "t600",
+  "language": "it",
+  "device": "mps",
+  "clips": 600,
+  "errors": [],
+  "audio_seconds": 1390.22,
+  "wall_seconds": 64.71,
+  "rtfx": 21.485,
+  "latency_s_mean": 0.1021,
+  "latency_s_p50": 0.0981,
+  "output": "/Users/tancredi/Desktop/semantique/moth-50/runs/E-028/parakeet/t600/t600.jsonl"
+}

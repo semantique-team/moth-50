@@ -1,0 +1,18 @@
+{
+  "tool": "tools/e028_baselines.py",
+  "family": "canary",
+  "model_dir": "/private/var/folders/x0/5y3qlknn6ylgcjkh_65vp0tr0000gn/T/opencode/moth50-baselines/models/canary-1b-v2",
+  "manifest": "../moth-stt/data/manifests/fleurs_it_test.jsonl",
+  "audio_root": "/private/var/folders/x0/5y3qlknn6ylgcjkh_65vp0tr0000gn/T/opencode/moth50-baselines/audio",
+  "set": "fleurs-it",
+  "language": "it",
+  "device": "mps",
+  "clips": 697,
+  "errors": [],
+  "audio_seconds": 9869.64,
+  "wall_seconds": 362.91,
+  "rtfx": 27.196,
+  "latency_s_mean": 0.5176,
+  "latency_s_p50": 0.4942,
+  "output": "/Users/tancredi/Desktop/semantique/moth-50/runs/E-028/canary-it/fleurs-it/fleurs-it.jsonl"
+}

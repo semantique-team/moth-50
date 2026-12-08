@@ -1,0 +1,960 @@
+{"id": "R-S1-DEV-0001", "hyp": "La free trial scade domani.", "latency_s": 0.1379}
+{"id": "R-S1-DEV-0002", "hyp": "Il download si è bloccato.", "latency_s": 0.0782}
+{"id": "R-S1-DEV-0003", "hyp": "Da allora è più prudente.", "latency_s": 0.1042}
+{"id": "R-S1-DEV-0004", "hyp": "Sono uscito a fare due passi.", "latency_s": 0.1077}
+{"id": "R-S1-DEV-0005", "hyp": "Il codice C va richiesto prima.", "latency_s": 0.151}
+{"id": "R-S1-DEV-0006", "hyp": "Il valore MCV è nella norma.", "latency_s": 0.135}
+{"id": "R-S1-DEV-0007", "hyp": "Il cavo arriva da Aliexpress.", "latency_s": 0.1016}
+{"id": "R-S1-DEV-0008", "hyp": "Faccio running tutte le mattine.", "latency_s": 0.094}
+{"id": "R-S1-DEV-0009", "hyp": "The river path is my favorite.", "latency_s": 0.132}
+{"id": "R-S1-DEV-0010", "hyp": "Poi passo a trovare mia madre.", "latency_s": 0.095}
+{"id": "R-S1-DEV-0011", "hyp": "Il nostro office chiude per le feste.", "latency_s": 0.1224}
+{"id": "R-S1-DEV-0012", "hyp": "A piece of cake quil test.", "latency_s": 0.0953}
+{"id": "R-S1-DEV-0013", "hyp": "Il cliente ha detto It is Urgent.", "latency_s": 0.1111}
+{"id": "R-S1-DEV-0014", "hyp": "Let Me Think due minuti.", "latency_s": 0.0937}
+{"id": "R-S1-DEV-0015", "hyp": "Il secondo era un po salato.", "latency_s": 0.0868}
+{"id": "R-S1-DEV-0016", "hyp": "La reception chiude le sette.", "latency_s": 0.092}
+{"id": "R-S1-DEV-0017", "hyp": "Ho wish listato tra libri.", "latency_s": 0.0958}
+{"id": "R-S1-DEV-0018", "hyp": "Lo stress test ha detto bene.", "latency_s": 0.0958}
+{"id": "R-S1-DEV-0019", "hyp": "It sounds silly, but it works.", "latency_s": 0.0958}
+{"id": "R-S1-DEV-0020", "hyp": "Limu va pagata a giugno.", "latency_s": 0.098}
+{"id": "R-S1-DEV-0021", "hyp": "Il reso va fatto entro trenta giorni.", "latency_s": 0.1287}
+{"id": "R-S1-DEV-0022", "hyp": "I watched her cook for years.", "latency_s": 0.1139}
+{"id": "R-S1-DEV-0023", "hyp": "Il tavolo è di Le Bom Merlin.", "latency_s": 0.1072}
+{"id": "R-S1-DEV-0024", "hyp": "I have no idea, francamente.", "latency_s": 0.1169}
+{"id": "R-S1-DEV-0025", "hyp": "La delivery è prevista per giovedì", "latency_s": 0.0963}
+{"id": "R-S1-DEV-0026", "hyp": "Ho uploadato le scuse al cliente.", "latency_s": 0.1243}
+{"id": "R-S1-DEV-0027", "hyp": "Il negozio gira su Shopify.", "latency_s": 0.1108}
+{"id": "R-S1-DEV-0028", "hyp": "Il tempo passa senza che io me ne accorga.", "latency_s": 0.1105}
+{"id": "R-S1-DEV-0029", "hyp": "Hanno downgradeato la versione per stabilità.", "latency_s": 0.1553}
+{"id": "R-S1-DEV-0030", "hyp": "La scoda è spaziosa.", "latency_s": 0.0843}
+{"id": "R-S1-DEV-0031", "hyp": "Hanno briffato il team sul lancio.", "latency_s": 0.107}
+{"id": "R-S1-DEV-0032", "hyp": "Poi ho capito che riposare è un lavoro.", "latency_s": 0.1275}
+{"id": "R-S1-DEV-0033", "hyp": "Il resto si sistema.", "latency_s": 0.089}
+{"id": "R-S1-DEV-0034", "hyp": "E arrivo molto più sveglio.", "latency_s": 0.094}
+{"id": "R-S1-DEV-0035", "hyp": "Ho comprato un wireless charger.", "latency_s": 0.1141}
+{"id": "R-S1-DEV-0036", "hyp": "Il landing page converte poco.", "latency_s": 0.1025}
+{"id": "R-S1-DEV-0037", "hyp": "Navigo con Chrom.", "latency_s": 0.0828}
+{"id": "R-S1-DEV-0038", "hyp": "Il mental health va preso sul serio", "latency_s": 0.1485}
+{"id": "R-S1-DEV-0039", "hyp": "Il season finale è stato deludente.", "latency_s": 0.1143}
+{"id": "R-S1-DEV-0040", "hyp": "I lose because I rush.", "latency_s": 0.0945}
+{"id": "R-S1-DEV-0041", "hyp": "Il Tcv copre tre anni.", "latency_s": 0.1136}
+{"id": "R-S1-DEV-0042", "hyp": "La consegna è stata rinviata.", "latency_s": 0.0886}
+{"id": "R-S1-DEV-0043", "hyp": "Ascolto musica su Deezer in ufficio.", "latency_s": 0.1112}
+{"id": "R-S1-DEV-0044", "hyp": "Il disegno è su Sketch.", "latency_s": 0.0803}
+{"id": "R-S1-DEV-0045", "hyp": "La giacca è mammu.", "latency_s": 0.0812}
+{"id": "R-S1-DEV-0046", "hyp": "La birra è Peroni", "latency_s": 0.0698}
+{"id": "R-S1-DEV-0047", "hyp": "L'ambiente è gestito con anaconda.", "latency_s": 0.1045}
+{"id": "R-S1-DEV-0048", "hyp": "The meeting lasted longer than planned.", "latency_s": 0.1284}
+{"id": "R-S1-DEV-0049", "hyp": "La Rush Hour è impossibile.", "latency_s": 0.0947}
+{"id": "R-S1-DEV-0050", "hyp": "Il backup era out of date.", "latency_s": 0.0962}
+{"id": "R-S1-DEV-0051", "hyp": "Il deep learning consuma energia.", "latency_s": 0.098}
+{"id": "R-S1-DEV-0052", "hyp": "Ho mailato la richiesta di ferie.", "latency_s": 0.0967}
+{"id": "R-S1-DEV-0053", "hyp": "Il folder condiviso è pieno.", "latency_s": 0.0924}
+{"id": "R-S1-DEV-0054", "hyp": "Everything feels slow and easy.", "latency_s": 0.0962}
+{"id": "R-S1-DEV-0055", "hyp": "Il nuovo LLM è più piccolo.", "latency_s": 0.1079}
+{"id": "R-S1-DEV-0056", "hyp": "Il commercialista ha scritto sign here, please.", "latency_s": 0.1254}
+{"id": "R-S1-DEV-0057", "hyp": "La Ves è poco specifica.", "latency_s": 0.1013}
+{"id": "R-S1-DEV-0058", "hyp": "Please leave it at the door.", "latency_s": 0.0884}
+{"id": "R-S1-DEV-0059", "hyp": "Abbiamo deployato il venerdì sera.", "latency_s": 0.1413}
+{"id": "R-S1-DEV-0060", "hyp": "Hanno picciato l'idea agli investitori.", "latency_s": 0.1141}
+{"id": "R-S1-DEV-0061", "hyp": "We drink tea and talk.", "latency_s": 0.0899}
+{"id": "R-S1-DEV-0062", "hyp": "Il modulo NLP gestisce i test.", "latency_s": 0.1247}
+{"id": "R-S1-DEV-0063", "hyp": "Il CRM è pieno di dati vecchi.", "latency_s": 0.1025}
+{"id": "R-S1-DEV-0064", "hyp": "La RFId velocizza le casse.", "latency_s": 0.1181}
+{"id": "R-S1-DEV-0065", "hyp": "Il trapano è Bosh.", "latency_s": 0.0818}
+{"id": "R-S1-DEV-0066", "hyp": "The coffee was still warm.", "latency_s": 0.0972}
+{"id": "R-S1-DEV-0067", "hyp": "Il volo è di volotea.", "latency_s": 0.0817}
+{"id": "R-S1-DEV-0068", "hyp": "Il phone case è arrivato.", "latency_s": 0.0856}
+{"id": "R-S1-DEV-0069", "hyp": "Not my problem, sinceramente.", "latency_s": 0.0977}
+{"id": "R-S1-DEV-0070", "hyp": "The sound moves across the floor.", "latency_s": 0.1003}
+{"id": "R-S1-DEV-0071", "hyp": "The C T makes it harder.", "latency_s": 0.0826}
+{"id": "R-S1-DEV-0072", "hyp": "We trade things instead of money.", "latency_s": 0.1147}
+{"id": "R-S1-DEV-0073", "hyp": "She prefers novels.", "latency_s": 0.0806}
+{"id": "R-S1-DEV-0074", "hyp": "La Grow è rallentata nel secondo trimestre.", "latency_s": 0.1448}
+{"id": "R-S1-DEV-0075", "hyp": "Io ho detto take the day off.", "latency_s": 0.1006}
+{"id": "R-S1-DEV-0076", "hyp": "Parliamo di tutto tranne del lavoro.", "latency_s": 0.1269}
+{"id": "R-S1-DEV-0077", "hyp": "La Mountain Hatte era piena.", "latency_s": 0.1007}
+{"id": "R-S1-DEV-0078", "hyp": "Ho switchato la lingua del telefono.", "latency_s": 0.0868}
+{"id": "R-S1-DEV-0079", "hyp": "I like the empty streets on Sunday.", "latency_s": 0.1078}
+{"id": "R-S1-DEV-0080", "hyp": "Vendo il divano su subito.", "latency_s": 0.0913}
+{"id": "R-S1-DEV-0081", "hyp": "Il film è su Disney.", "latency_s": 0.0791}
+{"id": "R-S1-DEV-0082", "hyp": "Il sistema ios funziona bene.", "latency_s": 0.096}
+{"id": "R-S1-DEV-0083", "hyp": "Il mute button non si trova.", "latency_s": 0.088}
+{"id": "R-S1-DEV-0084", "hyp": "I pini in collina si sono seccati.", "latency_s": 0.1112}
+{"id": "R-S1-DEV-0085", "hyp": "My mother taught me there is hype.", "latency_s": 0.0855}
+{"id": "R-S1-DEV-0086", "hyp": "Il FAP è stato pulito.", "latency_s": 0.0922}
+{"id": "R-S1-DEV-0087", "hyp": "La ricarica è scaduta.", "latency_s": 0.0772}
+{"id": "R-S1-DEV-0088", "hyp": "La pipeline Pug usa documenti interni.", "latency_s": 0.1377}
+{"id": "R-S1-DEV-0089", "hyp": "It is funny after a while.", "latency_s": 0.0937}
+{"id": "R-S1-DEV-0090", "hyp": "La SWAT va rifatta con il team.", "latency_s": 0.1077}
+{"id": "R-S1-DEV-0091", "hyp": "Il data plan è finito.", "latency_s": 0.0766}
+{"id": "R-S1-DEV-0092", "hyp": "On the safe side partiamo prima.", "latency_s": 0.1016}
+{"id": "R-S1-DEV-0093", "hyp": "Abbiamo streammato la partita a casa.", "latency_s": 0.097}
+{"id": "R-S1-DEV-0094", "hyp": "Ho steso il bucato sul balcone.", "latency_s": 0.0999}
+{"id": "R-S1-DEV-0095", "hyp": "Ho scrollato fino alla fine del contratto.", "latency_s": 0.1257}
+{"id": "R-S1-DEV-0096", "hyp": "La scala è wood.", "latency_s": 0.0723}
+{"id": "R-S1-DEV-0097", "hyp": "Il Sem costa molto.", "latency_s": 0.075}
+{"id": "R-S1-DEV-0098", "hyp": "Il gate è cambiato all'ultimo minuto.", "latency_s": 0.087}
+{"id": "R-S1-DEV-0099", "hyp": "La noise cancelling cuffie sono utili.", "latency_s": 0.1408}
+{"id": "R-S1-DEV-0100", "hyp": "Il file drill è durato dieci minuti.", "latency_s": 0.1059}
+{"id": "R-S1-DEV-0101", "hyp": "Il giornale scriveva Markets Are Falling.", "latency_s": 0.1082}
+{"id": "R-S1-DEV-0102", "hyp": "Domani provo a berne meno.", "latency_s": 0.0687}
+{"id": "R-S1-DEV-0103", "hyp": "La SEO strategy va rifatta.", "latency_s": 0.1297}
+{"id": "R-S1-DEV-0104", "hyp": "Mi sono svegliato tre volte.", "latency_s": 0.0665}
+{"id": "R-S1-DEV-0105", "hyp": "Abbiamo stremmato la presentazione.", "latency_s": 0.0895}
+{"id": "R-S1-DEV-0106", "hyp": "Il text to speech suona robotico.", "latency_s": 0.0972}
+{"id": "R-S1-DEV-0107", "hyp": "Ho un interview alle tre del pomeriggio", "latency_s": 0.1004}
+{"id": "R-S1-DEV-0108", "hyp": "La One collega le due sedi.", "latency_s": 0.1394}
+{"id": "R-S1-DEV-0109", "hyp": "Hanno bannato gli spammer dal canale", "latency_s": 0.1162}
+{"id": "R-S1-DEV-0110", "hyp": "Il presentatore ha detto Welcome, everybody.", "latency_s": 0.1141}
+{"id": "R-S1-DEV-0111", "hyp": "Le ricette di famiglia si perdono così.", "latency_s": 0.1207}
+{"id": "R-S1-DEV-0112", "hyp": "Ho postato una foto bruttissima.", "latency_s": 0.0903}
+{"id": "R-S1-DEV-0113", "hyp": "L'orologio è Casio.", "latency_s": 0.0785}
+{"id": "R-S1-DEV-0114", "hyp": "Abbiamo buccato il bed and breakfast.", "latency_s": 0.1316}
+{"id": "R-S1-DEV-0115", "hyp": "A salad on the side.", "latency_s": 0.0949}
+{"id": "R-S1-DEV-0116", "hyp": "For the record, non mi ero acconto.", "latency_s": 0.0973}
+{"id": "R-S1-DEV-0117", "hyp": "Le AirPods non si connettano.", "latency_s": 0.1013}
+{"id": "R-S1-DEV-0118", "hyp": "Not Yet, purtroppo.", "latency_s": 0.0712}
+{"id": "R-S1-DEV-0119", "hyp": "Ho chiamato il commercialista per chiarire.", "latency_s": 0.1171}
+{"id": "R-S1-DEV-0120", "hyp": "Basta portarla a sistemare.", "latency_s": 0.0904}
+{"id": "R-S1-DEV-0121", "hyp": "Hanno verpato la vecchia libreria.", "latency_s": 0.0857}
+{"id": "R-S1-DEV-0122", "hyp": "La spesa è arrivata a casa.", "latency_s": 0.0718}
+{"id": "R-S1-DEV-0123", "hyp": "It is a fair arrangement.", "latency_s": 0.0785}
+{"id": "R-S1-DEV-0124", "hyp": "Il rimborso arriva entro dieci giorni.", "latency_s": 0.1118}
+{"id": "R-S1-DEV-0125", "hyp": "I make soup for lunch.", "latency_s": 0.1132}
+{"id": "R-S1-DEV-0126", "hyp": "Io lo faccio ogni mattina.", "latency_s": 0.0797}
+{"id": "R-S1-DEV-0127", "hyp": "Abbiamo grindato per arrivare primi.", "latency_s": 0.1147}
+{"id": "R-S1-DEV-0128", "hyp": "La PlayStation è dei miei nipot.", "latency_s": 0.1051}
+{"id": "R-S1-DEV-0129", "hyp": "By All Means procedi.", "latency_s": 0.093}
+{"id": "R-S1-DEV-0130", "hyp": "Il Poc demo convince poco.", "latency_s": 0.1069}
+{"id": "R-S1-DEV-0131", "hyp": "Il cavo è troppo corto.", "latency_s": 0.0964}
+{"id": "R-S1-DEV-0132", "hyp": "Il sito è crasciato con il lancio.", "latency_s": 0.0996}
+{"id": "R-S1-DEV-0133", "hyp": "I woke up early this morning.", "latency_s": 0.0971}
+{"id": "R-S1-DEV-0134", "hyp": "L'utente ha commentato Very Easy Use.", "latency_s": 0.1225}
+{"id": "R-S1-DEV-0135", "hyp": "La nonna ha detto Eat something, please.", "latency_s": 0.1268}
+{"id": "R-S1-DEV-0136", "hyp": "Ho scerato la notizia nel gruppo.", "latency_s": 0.101}
+{"id": "R-S1-DEV-0137", "hyp": "Guardo i tutorial su YouTube.", "latency_s": 0.0904}
+{"id": "R-S1-DEV-0138", "hyp": "Le note le tengo su Obsidian.", "latency_s": 0.0875}
+{"id": "R-S1-DEV-0139", "hyp": "La recensione dice absolutely worth it.", "latency_s": 0.1209}
+{"id": "R-S1-DEV-0140", "hyp": "Il funding è arrivato a settembre.", "latency_s": 0.1371}
+{"id": "R-S1-DEV-0141", "hyp": "Abbiamo reschillato metà del reparto.", "latency_s": 0.1302}
+{"id": "R-S1-DEV-0142", "hyp": "Il Tfr è stato accantonato.", "latency_s": 0.1553}
+{"id": "R-S1-DEV-0143", "hyp": "Il guest arriva nel pomeriggio.", "latency_s": 0.0853}
+{"id": "R-S1-DEV-0144", "hyp": "È un comore bellissimo.", "latency_s": 0.0967}
+{"id": "R-S1-DEV-0145", "hyp": "Ho switchato il monitor principale.", "latency_s": 0.1398}
+{"id": "R-S1-DEV-0146", "hyp": "To be honest, non lo so ancora.", "latency_s": 0.1475}
+{"id": "R-S1-DEV-0147", "hyp": "L'ho risposto less than expected.", "latency_s": 0.1451}
+{"id": "R-S1-DEV-0148", "hyp": "Hanno onboardato il nuovo fornitore", "latency_s": 0.1266}
+{"id": "R-S1-DEV-0149", "hyp": "I tavoli sono sulla banchina.", "latency_s": 0.0877}
+{"id": "R-S1-DEV-0150", "hyp": "Lebidà è in crescita.", "latency_s": 0.0811}
+{"id": "R-S1-DEV-0151", "hyp": "Mi ha gostato dopo la prima cena.", "latency_s": 0.0894}
+{"id": "R-S1-DEV-0152", "hyp": "Il media coverage è stato enorme.", "latency_s": 0.1167}
+{"id": "R-S1-DEV-0153", "hyp": "Il brand awaren è cresciuto.", "latency_s": 0.185}
+{"id": "R-S1-DEV-0154", "hyp": "Il air conditioning è troppo forte.", "latency_s": 0.1228}
+{"id": "R-S1-DEV-0155", "hyp": "Abbiamo camperato in attesa degli avversari.", "latency_s": 0.1726}
+{"id": "R-S1-DEV-0156", "hyp": "L'MDM gestisce i telefoni aziendali.", "latency_s": 0.1405}
+{"id": "R-S1-DEV-0157", "hyp": "Il case A Tx è grande.", "latency_s": 0.1251}
+{"id": "R-S1-DEV-0158", "hyp": "Il passaporto è pronto.", "latency_s": 0.1078}
+{"id": "R-S1-DEV-0159", "hyp": "Sto downloadando i dati del cliente.", "latency_s": 0.1246}
+{"id": "R-S1-DEV-0160", "hyp": "La quantitization step riduce le dimensioni.", "latency_s": 0.1643}
+{"id": "R-S1-DEV-0161", "hyp": "Il product owner ha cambiato idea.", "latency_s": 0.1112}
+{"id": "R-S1-DEV-0162", "hyp": "I take the stairs instead of the lift.", "latency_s": 0.1042}
+{"id": "R-S1-DEV-0163", "hyp": "No laptops during the break.", "latency_s": 0.0885}
+{"id": "R-S1-DEV-0164", "hyp": "Lo storage bucket è quasi pieno.", "latency_s": 0.0914}
+{"id": "R-S1-DEV-0165", "hyp": "Abbiamo ottimizzato le immagini del sito.", "latency_s": 0.1055}
+{"id": "R-S1-DEV-0166", "hyp": "Il cielo era clear as glass", "latency_s": 0.1271}
+{"id": "R-S1-DEV-0167", "hyp": "Someone is always going hiking.", "latency_s": 0.1446}
+{"id": "R-S1-DEV-0168", "hyp": "Long story short, abbiamo perso il cliente.", "latency_s": 0.1414}
+{"id": "R-S1-DEV-0169", "hyp": "La nave è di Grimaldi.", "latency_s": 0.078}
+{"id": "R-S1-DEV-0170", "hyp": "Ho benchmarkato le tre alternative.", "latency_s": 0.1225}
+{"id": "R-S1-DEV-0171", "hyp": "How are you, Odgie?", "latency_s": 0.1286}
+{"id": "R-S1-DEV-0172", "hyp": "Lo stand up dura un quanto d'ora.", "latency_s": 0.1129}
+{"id": "R-S1-DEV-0173", "hyp": "Il mutuo è stato rinegoziato.", "latency_s": 0.1066}
+{"id": "R-S1-DEV-0174", "hyp": "I will look at it on Saturday.", "latency_s": 0.0916}
+{"id": "R-S1-DEV-0175", "hyp": "Il chm va pulito.", "latency_s": 0.0798}
+{"id": "R-S1-DEV-0176", "hyp": "Se non è sulla lista, non la compro.", "latency_s": 0.0974}
+{"id": "R-S1-DEV-0177", "hyp": "Il file è su AutoCAD.", "latency_s": 0.0781}
+{"id": "R-S1-DEV-0178", "hyp": "Abbiamo neffato il bonus troppo forte.", "latency_s": 0.1329}
+{"id": "R-S1-DEV-0179", "hyp": "I am not sure ancora.", "latency_s": 0.0971}
+{"id": "R-S1-DEV-0180", "hyp": "Ho bustato il segnale del wifi.", "latency_s": 0.1127}
+{"id": "R-S1-DEV-0181", "hyp": "Le ho risposto You pick up the place.", "latency_s": 0.1352}
+{"id": "R-S1-DEV-0182", "hyp": "Il notebook è sui Jupyter.", "latency_s": 0.1272}
+{"id": "R-S1-DEV-0183", "hyp": "Gli sportelli aprono alle otto e mezza.", "latency_s": 0.1155}
+{"id": "R-S1-DEV-0184", "hyp": "Il landlord ha promesso la riparazione.", "latency_s": 0.1457}
+{"id": "R-S1-DEV-0185", "hyp": "Ho ributtato il router e ho ripreso.", "latency_s": 0.1691}
+{"id": "R-S1-DEV-0186", "hyp": "Ho lintato il codice prima del commit.", "latency_s": 0.1813}
+{"id": "R-S1-DEV-0187", "hyp": "La borsa è Gucci.", "latency_s": 0.0956}
+{"id": "R-S1-DEV-0188", "hyp": "Io ho detto it was a long week.", "latency_s": 0.1146}
+{"id": "R-S1-DEV-0189", "hyp": "Speriamo faccia un effetto.", "latency_s": 0.0812}
+{"id": "R-S1-DEV-0190", "hyp": "Il time off è stato rifiutato.", "latency_s": 0.0896}
+{"id": "R-S1-DEV-0191", "hyp": "Abbiamo matchato i due database.", "latency_s": 0.0963}
+{"id": "R-S1-DEV-0192", "hyp": "Il sistema si è buggato di nuovo.", "latency_s": 0.1148}
+{"id": "R-S1-DEV-0193", "hyp": "Mia moglie porta sempre la sua.", "latency_s": 0.1165}
+{"id": "R-S1-DEV-0194", "hyp": "Il last minute costa meno.", "latency_s": 0.0996}
+{"id": "R-S1-DEV-0195", "hyp": "La gara annuale è stabile.", "latency_s": 0.099}
+{"id": "R-S1-DEV-0196", "hyp": "Il magazzino è chiuso per inventario.", "latency_s": 0.1137}
+{"id": "R-S1-DEV-0197", "hyp": "I finished the report before lunch.", "latency_s": 0.1068}
+{"id": "R-S1-DEV-0198", "hyp": "The alarm rings at half past six.", "latency_s": 0.1156}
+{"id": "R-S1-DEV-0199", "hyp": "La password va cambiata ogni trimestre.", "latency_s": 0.1009}
+{"id": "R-S1-DEV-0200", "hyp": "Il bed size è troppo grande.", "latency_s": 0.0885}
+{"id": "R-S1-DEV-0201", "hyp": "Back to walk adesso.", "latency_s": 0.08}
+{"id": "R-S1-DEV-0202", "hyp": "La gas station è a dieci minuti.", "latency_s": 0.1004}
+{"id": "R-S1-DEV-0203", "hyp": "La bolletta è di Enel.", "latency_s": 0.0689}
+{"id": "R-S1-DEV-0204", "hyp": "Il trial gratuito dura un mese.", "latency_s": 0.0977}
+{"id": "R-S1-DEV-0205", "hyp": "Abbiamo upgradeato il piano tariffario.", "latency_s": 0.1041}
+{"id": "R-S1-DEV-0206", "hyp": "Il post diceva We're Iring.", "latency_s": 0.0871}
+{"id": "R-S1-DEV-0207", "hyp": "Il Rea è il numero di repertorio.", "latency_s": 0.1336}
+{"id": "R-S1-DEV-0208", "hyp": "I drink Standing in the Kitchen.", "latency_s": 0.1129}
+{"id": "R-S1-DEV-0209", "hyp": "Stanno debuggando la stampante di rete.", "latency_s": 0.1129}
+{"id": "R-S1-DEV-0210", "hyp": "L'NR è stabile.", "latency_s": 0.0926}
+{"id": "R-S1-DEV-0211", "hyp": "Il gruppo è su signal.", "latency_s": 0.0919}
+{"id": "R-S1-DEV-0212", "hyp": "Il turno on call è pesante.", "latency_s": 0.1112}
+{"id": "R-S1-DEV-0213", "hyp": "L'HDR rende meglio i colori.", "latency_s": 0.1214}
+{"id": "R-S1-DEV-0214", "hyp": "Il Shift Work stanca molto.", "latency_s": 0.1143}
+{"id": "R-S1-DEV-0215", "hyp": "Le Hr ha pubblicato la posizione.", "latency_s": 0.1192}
+{"id": "R-S1-DEV-0216", "hyp": "Il consulente ha aggiunto Keep it Simple.", "latency_s": 0.1158}
+{"id": "R-S1-DEV-0217", "hyp": "It is Now or Never, muoviamoci.", "latency_s": 0.1157}
+{"id": "R-S1-DEV-0218", "hyp": "Le fa piacere.", "latency_s": 0.0679}
+{"id": "R-S1-DEV-0219", "hyp": "If you ask me, è troppo caro.", "latency_s": 0.0823}
+{"id": "R-S1-DEV-0220", "hyp": "La marmellata di mia madre è buonissima.", "latency_s": 0.1033}
+{"id": "R-S1-DEV-0221", "hyp": "Il telefono è un galaxy.", "latency_s": 0.0782}
+{"id": "R-S1-DEV-0222", "hyp": "I can see the river from there.", "latency_s": 0.0932}
+{"id": "R-S1-DEV-0223", "hyp": "La keyword è troppo generica.", "latency_s": 0.0917}
+{"id": "R-S1-DEV-0224", "hyp": "The evening is for quiet things.", "latency_s": 0.1115}
+{"id": "R-S1-DEV-0225", "hyp": "Il tavolino è di Maid.", "latency_s": 0.0973}
+{"id": "R-S1-DEV-0226", "hyp": "I data sono giornati a ieri.", "latency_s": 0.1342}
+{"id": "R-S1-DEV-0227", "hyp": "We Will see nei prossimi giorni.", "latency_s": 0.083}
+{"id": "R-S1-DEV-0228", "hyp": "La scena mi ha triggerato ricordi brutti.", "latency_s": 0.1304}
+{"id": "R-S1-DEV-0229", "hyp": "A volte mi fermo ad ascoltare.", "latency_s": 0.0977}
+{"id": "R-S1-DEV-0230", "hyp": "Everyone is busy and tired.", "latency_s": 0.0908}
+{"id": "R-S1-DEV-0231", "hyp": "Il tripod è rimasto a casa.", "latency_s": 0.081}
+{"id": "R-S1-DEV-0232", "hyp": "Il volo è su EasyJet.", "latency_s": 0.0835}
+{"id": "R-S1-DEV-0233", "hyp": "Lo spettacolo era Sold Out.", "latency_s": 0.1062}
+{"id": "R-S1-DEV-0234", "hyp": "Il disegno è su Procate.", "latency_s": 0.0876}
+{"id": "R-S1-DEV-0235", "hyp": "Make Sense, adesso capisco.", "latency_s": 0.081}
+{"id": "R-S1-DEV-0236", "hyp": "La borraccia è Clen Cantin.", "latency_s": 0.1016}
+{"id": "R-S1-DEV-0237", "hyp": "I jeans sono mango.", "latency_s": 0.0637}
+{"id": "R-S1-DEV-0238", "hyp": "I am all ears, de me.", "latency_s": 0.0704}
+{"id": "R-S1-DEV-0239", "hyp": "The sauce in winter tastes like summer.", "latency_s": 0.1418}
+{"id": "R-S1-DEV-0240", "hyp": "Molti sono in ferie.", "latency_s": 0.0751}
+{"id": "R-S1-DEV-0241", "hyp": "Sometimes it starts a conversation.", "latency_s": 0.1044}
+{"id": "R-S1-DEV-0242", "hyp": "Step by step vai pegar tudo bem, né?", "latency_s": 0.0993}
+{"id": "R-S1-DEV-0243", "hyp": "Il bonus arriva con la busta di gennaio.", "latency_s": 0.0903}
+{"id": "R-S1-DEV-0244", "hyp": "La privacy setting va controllata.", "latency_s": 0.1038}
+{"id": "R-S1-DEV-0245", "hyp": "L'Cg da sforzo è programmato.", "latency_s": 0.1316}
+{"id": "R-S1-DEV-0246", "hyp": "Il BIOS va aggiornato.", "latency_s": 0.0853}
+{"id": "R-S1-DEV-0247", "hyp": "I podcast sono su Spreaker.", "latency_s": 0.109}
+{"id": "R-S1-DEV-0248", "hyp": "Abbiamo chiuso il release train.", "latency_s": 0.1031}
+{"id": "R-S1-DEV-0249", "hyp": "I told you che era difficile.", "latency_s": 0.1042}
+{"id": "R-S1-DEV-0250", "hyp": "Spero di risolvere in mattinata.", "latency_s": 0.0853}
+{"id": "R-S1-DEV-0251", "hyp": "Mio figlio gioca a Roblox.", "latency_s": 0.0668}
+{"id": "R-S1-DEV-0252", "hyp": "Log is posto I am almost there.", "latency_s": 0.0978}
+{"id": "R-S1-DEV-0253", "hyp": "Il team ha vinto la finale.", "latency_s": 0.0704}
+{"id": "R-S1-DEV-0254", "hyp": "Il editor in chief ha deciso", "latency_s": 0.0968}
+{"id": "R-S1-DEV-0255", "hyp": "Maybe they still do in small towns.", "latency_s": 0.1302}
+{"id": "R-S1-DEV-0256", "hyp": "Il monitor è spento.", "latency_s": 0.0641}
+{"id": "R-S1-DEV-0257", "hyp": "La message que si è bloccata.", "latency_s": 0.1191}
+{"id": "R-S1-DEV-0258", "hyp": "Il cleaning service arriva il venerdì.", "latency_s": 0.1084}
+{"id": "R-S1-DEV-0259", "hyp": "Io ho detto It Might Rain Later.", "latency_s": 0.0927}
+{"id": "R-S1-DEV-0260", "hyp": "Hanno mappato i competitor del settore.", "latency_s": 0.1104}
+{"id": "R-S1-DEV-0261", "hyp": "La lavatrice è in garanzia.", "latency_s": 0.0882}
+{"id": "R-S1-DEV-0262", "hyp": "The room is dark and cool.", "latency_s": 0.0877}
+{"id": "R-S1-DEV-0263", "hyp": "Il vicino ha fatto rumore tutta la notte.", "latency_s": 0.1083}
+{"id": "R-S1-DEV-0264", "hyp": "Con il ghiaccio non me la sento.", "latency_s": 0.0957}
+{"id": "R-S1-DEV-0265", "hyp": "La banca ha cambiato le condizioni", "latency_s": 0.0952}
+{"id": "R-S1-DEV-0266", "hyp": "Il drone DJ E vola benissimo.", "latency_s": 0.0906}
+{"id": "R-S1-DEV-0267", "hyp": "Il libro è arrivato da E. B. S.", "latency_s": 0.0852}
+{"id": "R-S1-DEV-0268", "hyp": "Il dv è alimentato ogni notte.", "latency_s": 0.0714}
+{"id": "R-S1-DEV-0269", "hyp": "La safety briefing è obbligatoria.", "latency_s": 0.1149}
+{"id": "R-S1-DEV-0270", "hyp": "Abbiamo stato il sito per il lancio.", "latency_s": 0.0938}
+{"id": "R-S1-DEV-0271", "hyp": "Il log non mostra errori.", "latency_s": 0.1015}
+{"id": "R-S1-DEV-0272", "hyp": "Lo scale up richiede più memoria.", "latency_s": 0.1053}
+{"id": "R-S1-DEV-0273", "hyp": "Il Office Manager ha ordinato le sedie.", "latency_s": 0.1334}
+{"id": "R-S1-DEV-0274", "hyp": "Facciamo un backlog review prima di partire.", "latency_s": 0.105}
+{"id": "R-S1-DEV-0275", "hyp": "Ho likeato il messaggio per sbaglio.", "latency_s": 0.1076}
+{"id": "R-S1-DEV-0276", "hyp": "La Cime Warfare.", "latency_s": 0.0692}
+{"id": "R-S1-DEV-0277", "hyp": "La call to action non si vede.", "latency_s": 0.0954}
+{"id": "R-S1-DEV-0278", "hyp": "We walked back along the river.", "latency_s": 0.1083}
+{"id": "R-S1-DEV-0279", "hyp": "The customer satisfaction è alta.", "latency_s": 0.1276}
+{"id": "R-S1-DEV-0280", "hyp": "I dati Eidi arrivano ogni notte.", "latency_s": 0.1094}
+{"id": "R-S1-DEV-0281", "hyp": "The morning feels endless in a good way.", "latency_s": 0.1294}
+{"id": "R-S1-DEV-0282", "hyp": "Il biod complica la sicurezza.", "latency_s": 0.1033}
+{"id": "R-S1-DEV-0283", "hyp": "Ho committato senza scrivere il messaggio.", "latency_s": 0.0946}
+{"id": "R-S1-DEV-0284", "hyp": "Gli ho raccontato del nuovo lavoro.", "latency_s": 0.0969}
+{"id": "R-S1-DEV-0285", "hyp": "La Press Tour inizia a marzo.", "latency_s": 0.0998}
+{"id": "R-S1-DEV-0286", "hyp": "Hanno bastato il film su tutti i giornali.", "latency_s": 0.1183}
+{"id": "R-S1-DEV-0287", "hyp": "L's Dk Mobile va aggiornato.", "latency_s": 0.1016}
+{"id": "R-S1-DEV-0288", "hyp": "Arrivo presto la domenica mattina.", "latency_s": 0.0911}
+{"id": "R-S1-DEV-0289", "hyp": "Pago con Apple Pay al bar.", "latency_s": 0.0887}
+{"id": "R-S1-DEV-0290", "hyp": "La partita è su NauTV.", "latency_s": 0.0808}
+{"id": "R-S1-DEV-0291", "hyp": "Il Sarto ha chiesto How Many Buttons.", "latency_s": 0.1056}
+{"id": "R-S1-DEV-0292", "hyp": "Il Open Meek è il Mattid.", "latency_s": 0.1295}
+{"id": "R-S1-DEV-0293", "hyp": "Le scarpe sono New Balance.", "latency_s": 0.1015}
+{"id": "R-S1-DEV-0294", "hyp": "Il notebook è su colab.", "latency_s": 0.0758}
+{"id": "R-S1-DEV-0295", "hyp": "Gli ho detto text me when you arrive.", "latency_s": 0.1081}
+{"id": "R-S1-DEV-0296", "hyp": "Mi ha gostato dopo due appuntamenti.", "latency_s": 0.1051}
+{"id": "R-S1-DEV-0297", "hyp": "Sometimes just a sandwich.", "latency_s": 0.0975}
+{"id": "R-S1-DEV-0298", "hyp": "Hanno ombordato dieci persone in un mese.", "latency_s": 0.1061}
+{"id": "R-S1-DEV-0299", "hyp": "Lo SDI ha accettato il file.", "latency_s": 0.1508}
+{"id": "R-S1-DEV-0300", "hyp": "Abbiamo testato la funzione a lungo.", "latency_s": 0.0963}
+{"id": "R-S1-DEV-0301", "hyp": "Back to square one put troppo", "latency_s": 0.1218}
+{"id": "R-S1-DEV-0302", "hyp": "Il backup automatico è attivo.", "latency_s": 0.0927}
+{"id": "R-S1-DEV-0303", "hyp": "La treadpull è satura.", "latency_s": 0.08}
+{"id": "R-S1-DEV-0304", "hyp": "La privacy law è cambiata.", "latency_s": 0.0894}
+{"id": "R-S1-DEV-0305", "hyp": "Il test del sangue è andato bene.", "latency_s": 0.0879}
+{"id": "R-S1-DEV-0306", "hyp": "Il dominio è registrato su Goeddy.", "latency_s": 0.1077}
+{"id": "R-S1-DEV-0307", "hyp": "Il pezzo dal trainer costa troppo.", "latency_s": 0.0938}
+{"id": "R-S1-DEV-0308", "hyp": "La sera mangiamo pesce.", "latency_s": 0.0716}
+{"id": "R-S1-DEV-0309", "hyp": "Il vestito è di Shane.", "latency_s": 0.0894}
+{"id": "R-S1-DEV-0310", "hyp": "Il mutuo è con Unicredit.", "latency_s": 0.1061}
+{"id": "R-S1-DEV-0311", "hyp": "Phones stay in our pockets.", "latency_s": 0.0938}
+{"id": "R-S1-DEV-0312", "hyp": "Adesso suona per sé.", "latency_s": 0.0954}
+{"id": "R-S1-DEV-0313", "hyp": "I fixed the door last weekend.", "latency_s": 0.0923}
+{"id": "R-S1-DEV-0314", "hyp": "Forse ho bevuto troppo caffè.", "latency_s": 0.0856}
+{"id": "R-S1-DEV-0315", "hyp": "Ho faxato la richiesta al comune.", "latency_s": 0.0882}
+{"id": "R-S1-DEV-0316", "hyp": "It was worth it alla fine.", "latency_s": 0.0975}
+{"id": "R-S1-DEV-0317", "hyp": "Il terminale POS è offline.", "latency_s": 0.1138}
+{"id": "R-S1-DEV-0318", "hyp": "La PEC è arrivata in ritardo.", "latency_s": 0.0947}
+{"id": "R-S1-DEV-0319", "hyp": "Usiamo un design pattern diverso.", "latency_s": 0.1149}
+{"id": "R-S1-DEV-0320", "hyp": "Il pacchetto Open Bar era incluso nel prezzo", "latency_s": 0.1941}
+{"id": "R-S1-DEV-0321", "hyp": "Il profumo è dior.", "latency_s": 0.1076}
+{"id": "R-S1-DEV-0322", "hyp": "Il design system ha troppi componenti.", "latency_s": 0.1393}
+{"id": "R-S1-DEV-0323", "hyp": "La call è su Teams alle nove.", "latency_s": 0.1032}
+{"id": "R-S1-DEV-0324", "hyp": "Let's talk about it domani mattina.", "latency_s": 0.1201}
+{"id": "R-S1-DEV-0325", "hyp": "Rav via router eri prova.", "latency_s": 0.0953}
+{"id": "R-S1-DEV-0326", "hyp": "Abbiamo renderizzato il video in notte.", "latency_s": 0.1284}
+{"id": "R-S1-DEV-0327", "hyp": "L'hotel era better than the photos.", "latency_s": 0.1349}
+{"id": "R-S1-DEV-0328", "hyp": "L'ASL ha cambiato sede.", "latency_s": 0.096}
+{"id": "R-S1-DEV-0329", "hyp": "Il growth hacking non funziona qui.", "latency_s": 0.1385}
+{"id": "R-S1-DEV-0330", "hyp": "Hanno upgradeato i portatili del reparto.", "latency_s": 0.1389}
+{"id": "R-S1-DEV-0331", "hyp": "Ma non è tutto.", "latency_s": 0.105}
+{"id": "R-S1-DEV-0332", "hyp": "La campaign parte lunedì.", "latency_s": 0.0962}
+{"id": "R-S1-DEV-0333", "hyp": "La shell si è chiusa da sola.", "latency_s": 0.0884}
+{"id": "R-S1-DEV-0334", "hyp": "Il budget della festa è finito.", "latency_s": 0.0765}
+{"id": "R-S1-DEV-0335", "hyp": "Two people left in spring.", "latency_s": 0.091}
+{"id": "R-S1-DEV-0336", "hyp": "Hanno wipe out tutti i dati per errore.", "latency_s": 0.113}
+{"id": "R-S1-DEV-0337", "hyp": "Keys, wallet, and headphones.", "latency_s": 0.1081}
+{"id": "R-S1-DEV-0338", "hyp": "Abbiamo pulato le novità dal Repo.", "latency_s": 0.1453}
+{"id": "R-S1-DEV-0339", "hyp": "Hanno testato tutto prima del rilascio.", "latency_s": 0.0987}
+{"id": "R-S1-DEV-0340", "hyp": "Confronto gli hotel su Trivago", "latency_s": 0.0908}
+{"id": "R-S1-DEV-0341", "hyp": "Mi piace come profuma la carta nuova.", "latency_s": 0.0884}
+{"id": "R-S1-DEV-0342", "hyp": "The alarm is already set.", "latency_s": 0.0863}
+{"id": "R-S1-DEV-0343", "hyp": "Il letto è troppo duro.", "latency_s": 0.0702}
+{"id": "R-S1-DEV-0344", "hyp": "The credits played to an empty room.", "latency_s": 0.0871}
+{"id": "R-S1-DEV-0345", "hyp": "Chiama un Uber per tornare a casa.", "latency_s": 0.0993}
+{"id": "R-S1-DEV-0346", "hyp": "Il team ha deciso Let's Ship It.", "latency_s": 0.1077}
+{"id": "R-S1-DEV-0347", "hyp": "La memory card si è riempita.", "latency_s": 0.099}
+{"id": "R-S1-DEV-0348", "hyp": "Ho creato un channel per il progetto.", "latency_s": 0.0996}
+{"id": "R-S1-DEV-0349", "hyp": "We talk about anything to but work.", "latency_s": 0.0892}
+{"id": "R-S1-DEV-0350", "hyp": "The search works much better now.", "latency_s": 0.1303}
+{"id": "R-S1-DEV-0351", "hyp": "Abbiamo bootstrappato il progetto con poco.", "latency_s": 0.1525}
+{"id": "R-S1-DEV-0352", "hyp": "Abbiamo splittato il monolite in sembizi.", "latency_s": 0.1147}
+{"id": "R-S1-DEV-0353", "hyp": "La famiglia lo ha convinto a studiare altro.", "latency_s": 0.1205}
+{"id": "R-S1-DEV-0354", "hyp": "Il protocollo BGP è complesso.", "latency_s": 0.1113}
+{"id": "R-S1-DEV-0355", "hyp": "Il sito usa https.", "latency_s": 0.1058}
+{"id": "R-S1-DEV-0356", "hyp": "Il palazzo ha un ascensore lento.", "latency_s": 0.0775}
+{"id": "R-S1-DEV-0357", "hyp": "La nuova cli è più semplice.", "latency_s": 0.0814}
+{"id": "R-S1-DEV-0358", "hyp": "Ti mando il file per email.", "latency_s": 0.0867}
+{"id": "R-S1-DEV-0359", "hyp": "Ho perso l'oresit dell'acquisto.", "latency_s": 0.1429}
+{"id": "R-S1-DEV-0360", "hyp": "Ho scannato i documenti per la banca.", "latency_s": 0.0924}
+{"id": "R-S1-DEV-0361", "hyp": "Il motore fa un comore strano.", "latency_s": 0.0925}
+{"id": "R-S1-DEV-0362", "hyp": "La front page era tutta dedicata.", "latency_s": 0.1036}
+{"id": "R-S1-DEV-0363", "hyp": "La bitch era affollatissima.", "latency_s": 0.0967}
+{"id": "R-S1-DEV-0364", "hyp": "He says it is all about patience.", "latency_s": 0.0982}
+{"id": "R-S1-DEV-0365", "hyp": "Mi ha consigliato più verdure e meno caffè.", "latency_s": 0.1054}
+{"id": "R-S1-DEV-0366", "hyp": "Alcuni vogliono entrare prima.", "latency_s": 0.0769}
+{"id": "R-S1-DEV-0367", "hyp": "Il data breach è stato contenuto.", "latency_s": 0.0929}
+{"id": "R-S1-DEV-0368", "hyp": "After lunch we play cards.", "latency_s": 0.0978}
+{"id": "R-S1-DEV-0369", "hyp": "Il trasloco è fissato per sabato.", "latency_s": 0.0951}
+{"id": "R-S1-DEV-0370", "hyp": "Io faccio finta di sentirli per la prima volta.", "latency_s": 0.1027}
+{"id": "R-S1-DEV-0371", "hyp": "La stanza era too warm.", "latency_s": 0.0841}
+{"id": "R-S1-DEV-0372", "hyp": "Il concerto era Open Air.", "latency_s": 0.0817}
+{"id": "R-S1-DEV-0373", "hyp": "La D ha parlato agli analisti.", "latency_s": 0.0923}
+{"id": "R-S1-DEV-0374", "hyp": "Ho comprato due etti di prosciutto.", "latency_s": 0.0844}
+{"id": "R-S1-DEV-0375", "hyp": "Hanno buffato le difese della squadra.", "latency_s": 0.1221}
+{"id": "R-S1-DEV-0376", "hyp": "Il certificato TLS va rinnovato.", "latency_s": 0.1123}
+{"id": "R-S1-DEV-0377", "hyp": "Il decoder diceva Not subscribed.", "latency_s": 0.1122}
+{"id": "R-S1-DEV-0378", "hyp": "Il modello è Stable Diffusion.", "latency_s": 0.0918}
+{"id": "R-S1-DEV-0379", "hyp": "Ho pullato i dati dal server.", "latency_s": 0.0948}
+{"id": "R-S1-DEV-0380", "hyp": "On the other hand, costa troppo.", "latency_s": 0.0954}
+{"id": "R-S1-DEV-0381", "hyp": "Il medico ha detto You need some rest.", "latency_s": 0.1003}
+{"id": "R-S1-DEV-0382", "hyp": "Ho pingato il collega in chat.", "latency_s": 0.131}
+{"id": "R-S1-DEV-0383", "hyp": "Lei rideva con la bocca piena.", "latency_s": 0.144}
+{"id": "R-S1-DEV-0384", "hyp": "L'IPO è stata rimandata.", "latency_s": 0.1012}
+{"id": "R-S1-DEV-0385", "hyp": "Il CIG è stato richiesto in ritardo.", "latency_s": 0.1517}
+{"id": "R-S1-DEV-0386", "hyp": "Compro musica su Band Camp.", "latency_s": 0.0919}
+{"id": "R-S1-DEV-0387", "hyp": "Il parco era packed with people.", "latency_s": 0.0988}
+{"id": "R-S1-DEV-0388", "hyp": "Il modello è su SketchUp.", "latency_s": 0.0717}
+{"id": "R-S1-DEV-0389", "hyp": "Il rollback era not possible.", "latency_s": 0.1326}
+{"id": "R-S1-DEV-0390", "hyp": "Hanno resettato il contatore della luce.", "latency_s": 0.256}
+{"id": "R-S1-DEV-0391", "hyp": "Quest'anno vorrai imparare a suonare uno strumento.", "latency_s": 0.1481}
+{"id": "R-S1-DEV-0392", "hyp": "Ho becappato le foto del telefono.", "latency_s": 0.0985}
+{"id": "R-S1-DEV-0393", "hyp": "La vista del terrazzo è bellissima.", "latency_s": 0.1281}
+{"id": "R-S1-DEV-0394", "hyp": "La newsletter a molti iscritti.", "latency_s": 0.1203}
+{"id": "R-S1-DEV-0395", "hyp": "Il breakfast è incluso.", "latency_s": 0.3622}
+{"id": "R-S1-DEV-0396", "hyp": "La chiavetta era full of photos.", "latency_s": 0.3947}
+{"id": "R-S1-DEV-0397", "hyp": "Il conto è su Fineco.", "latency_s": 0.3282}
+{"id": "R-S1-DEV-0398", "hyp": "Ilth del monitor è alto.", "latency_s": 0.6588}
+{"id": "R-S1-DEV-0399", "hyp": "Il website è lento da caricare.", "latency_s": 0.1386}
+{"id": "R-S1-DEV-0400", "hyp": "Abbiamo cercato i totali due volte.", "latency_s": 0.1409}
+{"id": "R-S1-DEV-0401", "hyp": "La metric principale è il tempo di risposta.", "latency_s": 0.1593}
+{"id": "R-S1-DEV-0402", "hyp": "Now there are more cars.", "latency_s": 0.1217}
+{"id": "R-S1-DEV-0403", "hyp": "Oggi ho una giornata piena di impegni", "latency_s": 0.1187}
+{"id": "R-S1-DEV-0404", "hyp": "Let me handle it, eo.", "latency_s": 0.0989}
+{"id": "R-S1-DEV-0405", "hyp": "Il framework cambia ogni anno.", "latency_s": 0.1035}
+{"id": "R-S1-DEV-0406", "hyp": "Il cliente ha insistito, We need it today.", "latency_s": 0.0969}
+{"id": "R-S1-DEV-0407", "hyp": "The books sono morbide.", "latency_s": 0.1054}
+{"id": "R-S1-DEV-0408", "hyp": "Ho fatto la lista della spesa.", "latency_s": 0.1023}
+{"id": "R-S1-DEV-0409", "hyp": "Il user journey è troppo lungo.", "latency_s": 0.1029}
+{"id": "R-S1-DEV-0410", "hyp": "Il certificato SSL è scaduto.", "latency_s": 0.1156}
+{"id": "R-S1-DEV-0411", "hyp": "Hanno stressato la rete con un test.", "latency_s": 0.1169}
+{"id": "R-S1-DEV-0412", "hyp": "Il pacco arriva da Amazon.", "latency_s": 0.1071}
+{"id": "R-S1-DEV-0413", "hyp": "Let me check e ti dico subito.", "latency_s": 0.278}
+{"id": "R-S1-DEV-0414", "hyp": "Lo statuto va depositato.", "latency_s": 0.1409}
+{"id": "R-S1-DEV-0415", "hyp": "Ho penso il transfer per l'aeroporto.", "latency_s": 0.1334}
+{"id": "R-S1-DEV-0416", "hyp": "Preferisco Firefox per la privacy.", "latency_s": 0.1228}
+{"id": "R-S1-DEV-0417", "hyp": "I checked them twice.", "latency_s": 0.1106}
+{"id": "R-S1-DEV-0418", "hyp": "La batteria dell'auto è scarica.", "latency_s": 0.1518}
+{"id": "R-S1-DEV-0419", "hyp": "La staging environment è giù.", "latency_s": 0.1304}
+{"id": "R-S1-DEV-0420", "hyp": "Un signore dava da mangiare ai piccioni.", "latency_s": 0.1151}
+{"id": "R-S1-DEV-0421", "hyp": "Hanno customizzato le divise della squadra.", "latency_s": 0.2121}
+{"id": "R-S1-DEV-0422", "hyp": "Forse, hai ragione.", "latency_s": 0.1041}
+{"id": "R-S1-DEV-0423", "hyp": "Il Museum è gratuito la domenica.", "latency_s": 0.1216}
+{"id": "R-S1-DEV-0424", "hyp": "La train station è vicina.", "latency_s": 0.099}
+{"id": "R-S1-DEV-0425", "hyp": "Il barista ha chiesto Anything Else?", "latency_s": 0.118}
+{"id": "R-S1-DEV-0426", "hyp": "L'MC è calcolato con peso e altezza.", "latency_s": 0.1502}
+{"id": "R-S1-DEV-0427", "hyp": "La macchinetta era rotta da Mei.", "latency_s": 0.1115}
+{"id": "R-S1-DEV-0428", "hyp": "The connection is always bad.", "latency_s": 0.1463}
+{"id": "R-S1-DEV-0429", "hyp": "La job description va riscritta.", "latency_s": 0.144}
+{"id": "R-S1-DEV-0430", "hyp": "La presentazione era Clear and Simple.", "latency_s": 0.1227}
+{"id": "R-S1-DEV-0431", "hyp": "Il CSAT va misurato ogni mese.", "latency_s": 0.1707}
+{"id": "R-S1-DEV-0432", "hyp": "Distreet smells of rain.", "latency_s": 0.1409}
+{"id": "R-S1-DEV-0433", "hyp": "I try to say hello anyway.", "latency_s": 0.0879}
+{"id": "R-S1-DEV-0434", "hyp": "Il rate limit è troppo stretto.", "latency_s": 0.1313}
+{"id": "R-S1-DEV-0435", "hyp": "A cat crosses in front of me.", "latency_s": 0.1246}
+{"id": "R-S1-DEV-0436", "hyp": "Ha piovuto per mezz'ora.", "latency_s": 0.1105}
+{"id": "R-S1-DEV-0437", "hyp": "La carta è American Express.", "latency_s": 0.1153}
+{"id": "R-S1-DEV-0438", "hyp": "Controlliamo lo stock prima di ordinare.", "latency_s": 0.1156}
+{"id": "R-S1-DEV-0439", "hyp": "Il badge reader non funziona.", "latency_s": 0.1731}
+{"id": "R-S1-DEV-0440", "hyp": "La memory footprint va misurata.", "latency_s": 0.2243}
+{"id": "R-S1-DEV-0441", "hyp": "Il documento è in Word.", "latency_s": 0.0999}
+{"id": "R-S1-DEV-0442", "hyp": "La pressione PA è un po' alta stasera.", "latency_s": 0.1265}
+{"id": "R-S1-DEV-0443", "hyp": "Gli ho portato un dolce per ringraziare.", "latency_s": 0.1038}
+{"id": "R-S1-DEV-0444", "hyp": "Manca la fiamma sulla invoice di mazzo.", "latency_s": 0.1016}
+{"id": "R-S1-DEV-0445", "hyp": "The bakery light is on.", "latency_s": 0.3181}
+{"id": "R-S1-DEV-0446", "hyp": "Mangio sempre qualcosa prima di uscire.", "latency_s": 0.1831}
+{"id": "R-S1-DEV-0447", "hyp": "Ho formattato il vecchio portatile.", "latency_s": 0.1113}
+{"id": "R-S1-DEV-0448", "hyp": "Il garbage collector rallenta tutto", "latency_s": 0.1911}
+{"id": "R-S1-DEV-0449", "hyp": "Devo puntare gli esami del sangue.", "latency_s": 0.0743}
+{"id": "R-S1-DEV-0450", "hyp": "Hanno blastato la decisione sui social.", "latency_s": 0.0926}
+{"id": "R-S1-DEV-0451", "hyp": "The lights reflected on the water.", "latency_s": 0.1095}
+{"id": "R-S1-DEV-0452", "hyp": "I cook something simple.", "latency_s": 0.0867}
+{"id": "R-S1-DEV-0453", "hyp": "Le note sono su Nocean.", "latency_s": 0.1546}
+{"id": "R-S1-DEV-0454", "hyp": "My father wins most games.", "latency_s": 0.214}
+{"id": "R-S1-DEV-0455", "hyp": "E il rumore dell'acqua.", "latency_s": 0.1367}
+{"id": "R-S1-DEV-0456", "hyp": "Abbiamo scippato la correzione in giornata.", "latency_s": 0.1034}
+{"id": "R-S1-DEV-0457", "hyp": "Ho letto il article stamattina.", "latency_s": 0.0917}
+{"id": "R-S1-DEV-0458", "hyp": "Gli ho detto it was a crazy month.", "latency_s": 0.111}
+{"id": "R-S1-DEV-0459", "hyp": "The Baker Knows my name.", "latency_s": 0.1133}
+{"id": "R-S1-DEV-0460", "hyp": "Without measuring anything.", "latency_s": 0.0967}
+{"id": "R-S1-DEV-0461", "hyp": "Spostiamo tutto sul cloud.", "latency_s": 0.0919}
+{"id": "R-S1-DEV-0462", "hyp": "La scope creep è un problema.", "latency_s": 0.1137}
+{"id": "R-S1-DEV-0463", "hyp": "Apro un ticket per il problema del login.", "latency_s": 0.1276}
+{"id": "R-S1-DEV-0464", "hyp": "Hanno splittato il team in due gruppi.", "latency_s": 0.1471}
+{"id": "R-S1-DEV-0465", "hyp": "Il codice Ean è stato stampato male.", "latency_s": 0.1689}
+{"id": "R-S1-DEV-0466", "hyp": "Hanno downgradato l'abbonamento.", "latency_s": 0.1053}
+{"id": "R-S1-DEV-0467", "hyp": "L'opex validotto.", "latency_s": 0.1118}
+{"id": "R-S1-DEV-0468", "hyp": "Mi tiene sempre la parte una fetta.", "latency_s": 0.0995}
+{"id": "R-S1-DEV-0469", "hyp": "Forse quando andremo in pensione.", "latency_s": 0.0938}
+{"id": "R-S1-DEV-0470", "hyp": "La spiaggia era almost empty.", "latency_s": 0.0808}
+{"id": "R-S1-DEV-0471", "hyp": "I buy Chukrasan for the office.", "latency_s": 0.0973}
+{"id": "R-S1-DEV-0472", "hyp": "Il home screen è pieno di icone.", "latency_s": 0.0937}
+{"id": "R-S1-DEV-0473", "hyp": "Lau è un'azienda di trasporti.", "latency_s": 0.1161}
+{"id": "R-S1-DEV-0474", "hyp": "Mi ha detto We Should Go Home.", "latency_s": 0.0828}
+{"id": "R-S1-DEV-0475", "hyp": "Prepariamo il pitch per gli investitori.", "latency_s": 0.0975}
+{"id": "R-S1-DEV-0476", "hyp": "I bambini che escono.", "latency_s": 0.062}
+{"id": "R-S1-DEV-0477", "hyp": "Il cliente ha chiesto lo sconto.", "latency_s": 0.0806}
+{"id": "R-S1-DEV-0478", "hyp": "Il Vps costa poco.", "latency_s": 0.0923}
+{"id": "R-S1-DEV-0479", "hyp": "Good luck per domani.", "latency_s": 0.0748}
+{"id": "R-S1-DEV-0480", "hyp": "She waters our plants when we travel.", "latency_s": 0.1225}
+{"id": "R-S1-DEV-0481", "hyp": "It depends dal cliente.", "latency_s": 0.0773}
+{"id": "R-S1-DEV-0482", "hyp": "Abbiamo modato la console.", "latency_s": 0.0794}
+{"id": "R-S1-DEV-0483", "hyp": "Il menu è su JustIT.", "latency_s": 0.0674}
+{"id": "R-S1-DEV-0484", "hyp": "Il portale diceva Session expired.", "latency_s": 0.0854}
+{"id": "R-S1-DEV-0485", "hyp": "We are late di nuovo.", "latency_s": 0.0784}
+{"id": "R-S1-DEV-0486", "hyp": "Il pricing plan cambia a gennaio.", "latency_s": 0.0984}
+{"id": "R-S1-DEV-0487", "hyp": "Take your time, non c'è fretta.", "latency_s": 0.0737}
+{"id": "R-S1-DEV-0488", "hyp": "Hair stop came too soon.", "latency_s": 0.1228}
+{"id": "R-S1-DEV-0489", "hyp": "The sink still drips a little.", "latency_s": 0.0909}
+{"id": "R-S1-DEV-0490", "hyp": "La canzone diceva Let it be.", "latency_s": 0.0894}
+{"id": "R-S1-DEV-0491", "hyp": "Gli ho detto You Should Apply.", "latency_s": 0.0956}
+{"id": "R-S1-DEV-0492", "hyp": "Il DVR va firmato dal datore.", "latency_s": 0.0985}
+{"id": "R-S1-DEV-0493", "hyp": "Il dolce era way too sweet.", "latency_s": 0.0824}
+{"id": "R-S1-DEV-0494", "hyp": "La UI è più pulita.", "latency_s": 0.0967}
+{"id": "R-S1-DEV-0495", "hyp": "La CA va rinnovata.", "latency_s": 0.1324}
+{"id": "R-S1-DEV-0496", "hyp": "La feature freeze parte domani.", "latency_s": 0.1134}
+{"id": "R-S1-DEV-0497", "hyp": "Il PLE è obbligatorio in cantiere.", "latency_s": 0.1216}
+{"id": "R-S1-DEV-0498", "hyp": "Quello sotto casa è il migliore.", "latency_s": 0.089}
+{"id": "R-S1-DEV-0499", "hyp": "La lista della spesa è su Evernote.", "latency_s": 0.101}
+{"id": "R-S1-DEV-0500", "hyp": "Su Safari la pagina non si apre.", "latency_s": 0.0933}
+{"id": "R-S1-DEV-0501", "hyp": "La boarding pass è sul telefono.", "latency_s": 0.1111}
+{"id": "R-S1-DEV-0502", "hyp": "La Cv è aggiornata.", "latency_s": 0.0846}
+{"id": "R-S1-DEV-0503", "hyp": "Ho water markato le immagini del cliente.", "latency_s": 0.1213}
+{"id": "R-S1-DEV-0504", "hyp": "Mi ha detto Drive Safe.", "latency_s": 0.0886}
+{"id": "R-S1-DEV-0505", "hyp": "La lezione di oggi è stata interessante.", "latency_s": 0.1058}
+{"id": "R-S1-DEV-0506", "hyp": "Il campionato di e Sports è iniziato.", "latency_s": 0.1328}
+{"id": "R-S1-DEV-0507", "hyp": "I come home with cold hands.", "latency_s": 0.0888}
+{"id": "R-S1-DEV-0508", "hyp": "La guida ha detto Follow me, please.", "latency_s": 0.0873}
+{"id": "R-S1-DEV-0509", "hyp": "Il libro è impaginato con In Design.", "latency_s": 0.1132}
+{"id": "R-S1-DEV-0510", "hyp": "I documenti sono sul tavolo.", "latency_s": 0.078}
+{"id": "R-S1-DEV-0511", "hyp": "Ho pushato il fix sul repository.", "latency_s": 0.0898}
+{"id": "R-S1-DEV-0512", "hyp": "Il tecnico ha detto It needs a new cable.", "latency_s": 0.1078}
+{"id": "R-S1-DEV-0513", "hyp": "I forgot my umbrella at home.", "latency_s": 0.0886}
+{"id": "R-S1-DEV-0514", "hyp": "The streets are empty at that hour.", "latency_s": 0.1089}
+{"id": "R-S1-DEV-0515", "hyp": "La camera è più piccola del previsto.", "latency_s": 0.0696}
+{"id": "R-S1-DEV-0516", "hyp": "La sicurezza viene prima.", "latency_s": 0.0816}
+{"id": "R-S1-DEV-0517", "hyp": "Il C marchio è obbligatorio.", "latency_s": 0.0929}
+{"id": "R-S1-DEV-0518", "hyp": "La board è suterello.", "latency_s": 0.0737}
+{"id": "R-S1-DEV-0519", "hyp": "L'anno scorso ho avuto un problema di salute.", "latency_s": 0.1104}
+{"id": "R-S1-DEV-0520", "hyp": "We take a short walk after lunch.", "latency_s": 0.1004}
+{"id": "R-S1-DEV-0521", "hyp": "La passeggiata sia calmi mi rilassa.", "latency_s": 0.0856}
+{"id": "R-S1-DEV-0522", "hyp": "Save the date per ilti.", "latency_s": 0.0899}
+{"id": "R-S1-DEV-0523", "hyp": "That was a rule from the start.", "latency_s": 0.0945}
+{"id": "R-S1-DEV-0524", "hyp": "That makes sense per me.", "latency_s": 0.0819}
+{"id": "R-S1-DEV-0525", "hyp": "Hanno containerizzato il database.", "latency_s": 0.0879}
+{"id": "R-S1-DEV-0526", "hyp": "Le note sono su one note.", "latency_s": 0.0807}
+{"id": "R-S1-DEV-0527", "hyp": "That is how it used to work.", "latency_s": 0.1204}
+{"id": "R-S1-DEV-0528", "hyp": "La release note, vanno scritte in italiano.", "latency_s": 0.1398}
+{"id": "R-S1-DEV-0529", "hyp": "There is a fountain and some pigeons.", "latency_s": 0.1493}
+{"id": "R-S1-DEV-0530", "hyp": "La neve ha bloccato i treni.", "latency_s": 0.1098}
+{"id": "R-S1-DEV-0531", "hyp": "Il divano è troppo grande.", "latency_s": 0.0786}
+{"id": "R-S1-DEV-0532", "hyp": "Il gestionale è cresciato di lunedì.", "latency_s": 0.1175}
+{"id": "R-S1-DEV-0533", "hyp": "L'abito ha detto Play On.", "latency_s": 0.0902}
+{"id": "R-S1-DEV-0534", "hyp": "La Cash è su Redis.", "latency_s": 0.0942}
+{"id": "R-S1-DEV-0535", "hyp": "La macchina del caffè è Nespresso.", "latency_s": 0.0886}
+{"id": "R-S1-DEV-0536", "hyp": "Il menu gluten free è limitato.", "latency_s": 0.0999}
+{"id": "R-S1-DEV-0537", "hyp": "Il caffè è la pazza.", "latency_s": 0.0672}
+{"id": "R-S1-DEV-0538", "hyp": "La UPS ha tenuto durante il blackout.", "latency_s": 0.1194}
+{"id": "R-S1-DEV-0539", "hyp": "Il freelance work è instabile.", "latency_s": 0.0983}
+{"id": "R-S1-DEV-0540", "hyp": "Ho dumpato i log di stanotte.", "latency_s": 0.0991}
+{"id": "R-S1-DEV-0541", "hyp": "Ho testato la traduzione con un madrelingua.", "latency_s": 0.103}
+{"id": "R-S1-DEV-0542", "hyp": "Le ho risposto I love it.", "latency_s": 0.0821}
+{"id": "R-S1-DEV-0543", "hyp": "D neck is for talking.", "latency_s": 0.0849}
+{"id": "R-S1-DEV-0544", "hyp": "Il website è ottimizzato male.", "latency_s": 0.0951}
+{"id": "R-S1-DEV-0545", "hyp": "La sessione R Dp è scaduta.", "latency_s": 0.0956}
+{"id": "R-S1-DEV-0546", "hyp": "Ho innaffiato le piante del terrazzo.", "latency_s": 0.0874}
+{"id": "R-S1-DEV-0547", "hyp": "La grafica è sua Adobe.", "latency_s": 0.071}
+{"id": "R-S1-DEV-0548", "hyp": "Avrebbe voluto fare il pianista.", "latency_s": 0.1042}
+{"id": "R-S1-DEV-0549", "hyp": "We talk about weakened plans.", "latency_s": 0.0814}
+{"id": "R-S1-DEV-0550", "hyp": "Il wild live si vede all'alba.", "latency_s": 0.0947}
+{"id": "R-S1-DEV-0551", "hyp": "La landing page ha troppi banner.", "latency_s": 0.1086}
+{"id": "R-S1-DEV-0552", "hyp": "Ha formattato il disco senza avvisare.", "latency_s": 0.106}
+{"id": "R-S1-DEV-0553", "hyp": "Abbiamo mappato le postazioni dell'ufficio.", "latency_s": 0.0964}
+{"id": "R-S1-DEV-0554", "hyp": "Domani devo andare in comune.", "latency_s": 0.0818}
+{"id": "R-S1-DEV-0555", "hyp": "He's a bit so slow but kind.", "latency_s": 0.0871}
+{"id": "R-S1-DEV-0556", "hyp": "Le Convent sono consumate.", "latency_s": 0.0739}
+{"id": "R-S1-DEV-0557", "hyp": "Il coltellino è Victorinox.", "latency_s": 0.0905}
+{"id": "R-S1-DEV-0558", "hyp": "Le regole AML sono severe.", "latency_s": 0.0976}
+{"id": "R-S1-DEV-0559", "hyp": "Il style guide va seguito.", "latency_s": 0.0907}
+{"id": "R-S1-DEV-0560", "hyp": "Someone sits on the bench.", "latency_s": 0.0953}
+{"id": "R-S1-DEV-0561", "hyp": "Ho scerato la notizia con i colleghi.", "latency_s": 0.0912}
+{"id": "R-S1-DEV-0562", "hyp": "Le giostre erano tutte occupate.", "latency_s": 0.0802}
+{"id": "R-S1-DEV-0563", "hyp": "Per ora funziona.", "latency_s": 0.0687}
+{"id": "R-S1-DEV-0564", "hyp": "We call my parents in on video.", "latency_s": 0.0859}
+{"id": "R-S1-DEV-0565", "hyp": "Il heatmap mostra i punti caldi.", "latency_s": 0.1108}
+{"id": "R-S1-DEV-0566", "hyp": "Mi sono fermato a guardare le vetrine.", "latency_s": 0.0715}
+{"id": "R-S1-DEV-0567", "hyp": "L'SC va confrontato bene.", "latency_s": 0.0958}
+{"id": "R-S1-DEV-0568", "hyp": "Ho uploadato i documenti sul portale.", "latency_s": 0.0892}
+{"id": "R-S1-DEV-0569", "hyp": "La breaking news è arrivata ora.", "latency_s": 0.1039}
+{"id": "R-S1-DEV-0570", "hyp": "Mi ha detto You Did not Have To.", "latency_s": 0.0982}
+{"id": "R-S1-DEV-0571", "hyp": "E ticket e su gira.", "latency_s": 0.0869}
+{"id": "R-S1-DEV-0572", "hyp": "La stazione di servizio è aperta.", "latency_s": 0.0743}
+{"id": "R-S1-DEV-0573", "hyp": "Il capo ha scritto Great job, everyone.", "latency_s": 0.1113}
+{"id": "R-S1-DEV-0574", "hyp": "Il CAF fa la dichiarazione gratis.", "latency_s": 0.0899}
+{"id": "R-S1-DEV-0575", "hyp": "Il chart mostra un calo evidente.", "latency_s": 0.1024}
+{"id": "R-S1-DEV-0576", "hyp": "", "latency_s": 0.0981}
+{"id": "R-S1-DEV-0577", "hyp": "La documentation page è obsoleta.", "latency_s": 0.0852}
+{"id": "R-S1-DEV-0578", "hyp": "Ho prenotato in un posto tranquillo.", "latency_s": 0.101}
+{"id": "R-S1-DEV-0579", "hyp": "The old files R M S.", "latency_s": 0.0739}
+{"id": "R-S1-DEV-0580", "hyp": "Prepara le slide con PowerPoint.", "latency_s": 0.104}
+{"id": "R-S1-DEV-0581", "hyp": "Itis About Time che arrivasse.", "latency_s": 0.1398}
+{"id": "R-S1-DEV-0582", "hyp": "We eat together on Sundays.", "latency_s": 0.106}
+{"id": "R-S1-DEV-0583", "hyp": "I will send the address later.", "latency_s": 0.1138}
+{"id": "R-S1-DEV-0584", "hyp": "Gli ho detto Maybe you're right.", "latency_s": 0.1141}
+{"id": "R-S1-DEV-0585", "hyp": "Abbiamo anzippato l'archivio sul server.", "latency_s": 0.1042}
+{"id": "R-S1-DEV-0586", "hyp": "Anche lui pedala tutti i giorni.", "latency_s": 0.1036}
+{"id": "R-S1-DEV-0587", "hyp": "Marca da bollo compresa.", "latency_s": 0.0893}
+{"id": "R-S1-DEV-0588", "hyp": "La break even è lontana.", "latency_s": 0.0955}
+{"id": "R-S1-DEV-0589", "hyp": "La Apple Tv a poke app.", "latency_s": 0.0852}
+{"id": "R-S1-DEV-0590", "hyp": "Il Rfp è stato inviato ai fornitori.", "latency_s": 0.1026}
+{"id": "R-S1-DEV-0591", "hyp": "Ho scaricato la nuova app della banca.", "latency_s": 0.093}
+{"id": "R-S1-DEV-0592", "hyp": "We are on the same page, allora.", "latency_s": 0.1113}
+{"id": "R-S1-DEV-0593", "hyp": "Lo screenshot è su Imgur.", "latency_s": 0.1143}
+{"id": "R-S1-DEV-0594", "hyp": "Devo chiedere la ricetta.", "latency_s": 0.0961}
+{"id": "R-S1-DEV-0595", "hyp": "La Ral è stata comunicata.", "latency_s": 0.094}
+{"id": "R-S1-DEV-0596", "hyp": "Il tappeto è da lavare.", "latency_s": 0.0646}
+{"id": "R-S1-DEV-0597", "hyp": "Maybe later? Adesso sono di corsa.", "latency_s": 0.0894}
+{"id": "R-S1-DEV-0598", "hyp": "L'a dia è nella media.", "latency_s": 0.094}
+{"id": "R-S1-DEV-0599", "hyp": "Nobody complains about the space.", "latency_s": 0.0961}
+{"id": "R-S1-DEV-0600", "hyp": "Ho printato il contratto in duplice copia.", "latency_s": 0.1061}
+{"id": "R-S1-DEV-0601", "hyp": "We sit in the same room in silence.", "latency_s": 0.0844}
+{"id": "R-S1-DEV-0602", "hyp": "The dog sleeps under the table.", "latency_s": 0.0962}
+{"id": "R-S1-DEV-0603", "hyp": "Ho deployato per sbaglio sul server sbagliato.", "latency_s": 0.1373}
+{"id": "R-S1-DEV-0604", "hyp": "Va a memoria da sempre.", "latency_s": 0.0989}
+{"id": "R-S1-DEV-0605", "hyp": "La Social Media Strategy va descritta.", "latency_s": 0.1}
+{"id": "R-S1-DEV-0606", "hyp": "Il test era green at last.", "latency_s": 0.0887}
+{"id": "R-S1-DEV-0607", "hyp": "Si è complimentato.", "latency_s": 0.1103}
+{"id": "R-S1-DEV-0608", "hyp": "Il proprietario è simpaticissimo.", "latency_s": 0.1037}
+{"id": "R-S1-DEV-0609", "hyp": "Mi hanno taggato in una foto vecchia.", "latency_s": 0.1073}
+{"id": "R-S1-DEV-0610", "hyp": "Così parto con calma.", "latency_s": 0.0803}
+{"id": "R-S1-DEV-0611", "hyp": "Ho chiuso le finestre.", "latency_s": 0.0841}
+{"id": "R-S1-DEV-0612", "hyp": "Il teacher ha spiegato la lezione.", "latency_s": 0.1029}
+{"id": "R-S1-DEV-0613", "hyp": "La risk assessment è stata fatta.", "latency_s": 0.0831}
+{"id": "R-S1-DEV-0614", "hyp": "Il portatile a Meco S nuovo.", "latency_s": 0.1028}
+{"id": "R-S1-DEV-0615", "hyp": "La sprint retrospective è stata utile.", "latency_s": 0.1069}
+{"id": "R-S1-DEV-0616", "hyp": "L'UCI ha aggiornato il regolamento.", "latency_s": 0.1157}
+{"id": "R-S1-DEV-0617", "hyp": "La consegna di deliverum è in ritardo.", "latency_s": 0.1067}
+{"id": "R-S1-DEV-0618", "hyp": "La shareholder meeting è rinviata.", "latency_s": 0.1244}
+{"id": "R-S1-DEV-0619", "hyp": "Quello è il patto.", "latency_s": 0.0739}
+{"id": "R-S1-DEV-0620", "hyp": "Il club chiude alle quattro.", "latency_s": 0.0684}
+{"id": "R-S1-DEV-0621", "hyp": "Il Rfid velocizza l'inventario.", "latency_s": 0.1163}
+{"id": "R-S1-DEV-0622", "hyp": "La casa ha un eco.", "latency_s": 0.1068}
+{"id": "R-S1-DEV-0623", "hyp": "La ricevuta va conservata.", "latency_s": 0.0928}
+{"id": "R-S1-DEV-0624", "hyp": "Mi sono messo a leggere sul divano.", "latency_s": 0.0955}
+{"id": "R-S1-DEV-0625", "hyp": "La Ground Truth è costosa.", "latency_s": 0.0802}
+{"id": "R-S1-DEV-0626", "hyp": "Ho linkato il modulo nella mail.", "latency_s": 0.1064}
+{"id": "R-S1-DEV-0627", "hyp": "Porterò tutti i documenti.", "latency_s": 0.0995}
+{"id": "R-S1-DEV-0628", "hyp": "Il pubblico era very engaged.", "latency_s": 0.111}
+{"id": "R-S1-DEV-0629", "hyp": "Poi è arrivato un cliente e l'ho lasciato lavorare", "latency_s": 0.1285}
+{"id": "R-S1-DEV-0630", "hyp": "Il reparto otto frutta è vuoto.", "latency_s": 0.1102}
+{"id": "R-S1-DEV-0631", "hyp": "La CPA non è sostenibile.", "latency_s": 0.1113}
+{"id": "R-S1-DEV-0632", "hyp": "My desk is near the window.", "latency_s": 0.092}
+{"id": "R-S1-DEV-0633", "hyp": "", "latency_s": 0.1093}
+{"id": "R-S1-DEV-0634", "hyp": "Abbiamo matchato i candidati con le posizioni.", "latency_s": 0.1199}
+{"id": "R-S1-DEV-0635", "hyp": "È venuta buonissima.", "latency_s": 0.0611}
+{"id": "R-S1-DEV-0636", "hyp": "Il rating del ristorante è alto", "latency_s": 0.0866}
+{"id": "R-S1-DEV-0637", "hyp": "Il eroi della campagna non convince", "latency_s": 0.1053}
+{"id": "R-S1-DEV-0638", "hyp": "La subscription model funziona.", "latency_s": 0.0959}
+{"id": "R-S1-DEV-0639", "hyp": "Poi sono passato in farmacia.", "latency_s": 0.0696}
+{"id": "R-S1-DEV-0640", "hyp": "Il biglietto l'ho preso su Ticketmaster.", "latency_s": 0.0887}
+{"id": "R-S1-DEV-0641", "hyp": "Mi hanno taggato in un posto imbarazzante.", "latency_s": 0.1012}
+{"id": "R-S1-DEV-0642", "hyp": "La Si non esiste più.", "latency_s": 0.115}
+{"id": "R-S1-DEV-0643", "hyp": "Il decespuiatore è Steel.", "latency_s": 0.1166}
+{"id": "R-S1-DEV-0644", "hyp": "Lo Show Me costa poco.", "latency_s": 0.068}
+{"id": "R-S1-DEV-0645", "hyp": "We do the same for her.", "latency_s": 0.089}
+{"id": "R-S1-DEV-0646", "hyp": "Il sistema TTS, leggere notizie.", "latency_s": 0.116}
+{"id": "R-S1-DEV-0647", "hyp": "Il forecast per il prossimo anno è prudente.", "latency_s": 0.1188}
+{"id": "R-S1-DEV-0648", "hyp": "Cerco piatti plant based al supermercato.", "latency_s": 0.1007}
+{"id": "R-S1-DEV-0649", "hyp": "Domenica abbiamo giocato a carte fino a mezzanotte.", "latency_s": 0.0974}
+{"id": "R-S1-DEV-0650", "hyp": "That is a good sign.", "latency_s": 0.0806}
+{"id": "R-S1-DEV-0651", "hyp": "It usually turns out fine.", "latency_s": 0.0873}
+{"id": "R-S1-DEV-0652", "hyp": "Sul fungone, c'era scritto no stopping.", "latency_s": 0.098}
+{"id": "R-S1-DEV-0653", "hyp": "Il balcone ha bisogno di una mano di vernice", "latency_s": 0.1134}
+{"id": "R-S1-DEV-0654", "hyp": "Il feature è ancora in sviluppo.", "latency_s": 0.1166}
+{"id": "R-S1-DEV-0655", "hyp": "Too late, or Mai", "latency_s": 0.0841}
+{"id": "R-S1-DEV-0656", "hyp": "Il nas non si vede in rete.", "latency_s": 0.0996}
+{"id": "R-S1-DEV-0657", "hyp": "Il backstage è vietato.", "latency_s": 0.0867}
+{"id": "R-S1-DEV-0658", "hyp": "The noise is part of the fun.", "latency_s": 0.0968}
+{"id": "R-S1-DEV-0659", "hyp": "Il poster è su Illustrator.", "latency_s": 0.0741}
+{"id": "R-S1-DEV-0660", "hyp": "La cucina va rifatta.", "latency_s": 0.0717}
+{"id": "R-S1-DEV-0661", "hyp": "The garden gives more than we can eat.", "latency_s": 0.1051}
+{"id": "R-S1-DEV-0662", "hyp": "Stiamo renderizzando la scena finale.", "latency_s": 0.0895}
+{"id": "R-S1-DEV-0663", "hyp": "La terapia IV dura tre giorni.", "latency_s": 0.1215}
+{"id": "R-S1-DEV-0664", "hyp": "Lappu è cresciuto.", "latency_s": 0.0994}
+{"id": "R-S1-DEV-0665", "hyp": "Ho mailato la richiesta al fornitore.", "latency_s": 0.1037}
+{"id": "R-S1-DEV-0666", "hyp": "We can order it online tonight.", "latency_s": 0.0957}
+{"id": "R-S1-DEV-0667", "hyp": "Facciamo un meal prep la domenica sera.", "latency_s": 0.1037}
+{"id": "R-S1-DEV-0668", "hyp": "La polizia ha chiesto your documents, please.", "latency_s": 0.1148}
+{"id": "R-S1-DEV-0669", "hyp": "L'R del trimestre è ambizioso.", "latency_s": 0.1141}
+{"id": "R-S1-DEV-0670", "hyp": "Il Hiking Trail è segnalato bene.", "latency_s": 0.1166}
+{"id": "R-S1-DEV-0671", "hyp": "L'NFC è disattivato.", "latency_s": 0.1022}
+{"id": "R-S1-DEV-0672", "hyp": "La cassetta delle lettere è piena.", "latency_s": 0.0866}
+{"id": "R-S1-DEV-0673", "hyp": "La user research è iniziata.", "latency_s": 0.0947}
+{"id": "R-S1-DEV-0674", "hyp": "Il DHCP non assegna più indirizzi.", "latency_s": 0.1299}
+{"id": "R-S1-DEV-0675", "hyp": "Lo smartwatch segna male i passi.", "latency_s": 0.0936}
+{"id": "R-S1-DEV-0676", "hyp": "Due anziani giocavano a carte.", "latency_s": 0.1136}
+{"id": "R-S1-DEV-0677", "hyp": "La fila allo spartello era infinita.", "latency_s": 0.0972}
+{"id": "R-S1-DEV-0678", "hyp": "Il vecchio sistema usa mai SQL", "latency_s": 0.1197}
+{"id": "R-S1-DEV-0679", "hyp": "La library è obsoleta.", "latency_s": 0.0867}
+{"id": "R-S1-DEV-0680", "hyp": "Guarda che it is not a big deal.", "latency_s": 0.1102}
+{"id": "R-S1-DEV-0681", "hyp": "La guida dice turn left at the corner.", "latency_s": 0.1216}
+{"id": "R-S1-DEV-0682", "hyp": "La frutta è troppo cara.", "latency_s": 0.0735}
+{"id": "R-S1-DEV-0683", "hyp": "Il low cost a prezzi assurdi.", "latency_s": 0.081}
+{"id": "R-S1-DEV-0684", "hyp": "Quel brand costa troppo.", "latency_s": 0.0774}
+{"id": "R-S1-DEV-0685", "hyp": "La tassa va pagata entro giugno.", "latency_s": 0.099}
+{"id": "R-S1-DEV-0686", "hyp": "Manca un design review prima del rilascio.", "latency_s": 0.1199}
+{"id": "R-S1-DEV-0687", "hyp": "Hanno splittato il contratto in due parti.", "latency_s": 0.0949}
+{"id": "R-S1-DEV-0688", "hyp": "I have practiced it twice.", "latency_s": 0.0991}
+{"id": "R-S1-DEV-0689", "hyp": "La hybrid mode funziona bene.", "latency_s": 0.0973}
+{"id": "R-S1-DEV-0690", "hyp": "Il T Ms gestisce le spedizioni.", "latency_s": 0.1098}
+{"id": "R-S1-DEV-0691", "hyp": "Il casco è Matt.", "latency_s": 0.086}
+{"id": "R-S1-DEV-0692", "hyp": "Log is post to better than expected.", "latency_s": 0.0902}
+{"id": "R-S1-DEV-0693", "hyp": "La vernice è boeo.", "latency_s": 0.0767}
+{"id": "R-S1-DEV-0694", "hyp": "Ho ruotato il traffico sul back up.", "latency_s": 0.1089}
+{"id": "R-S1-DEV-0695", "hyp": "We talked for ten minutes.", "latency_s": 0.0942}
+{"id": "R-S1-DEV-0696", "hyp": "Quei ricordi li racconta sempre.", "latency_s": 0.0861}
+{"id": "R-S1-DEV-0697", "hyp": "Il warm up dura venti minuti.", "latency_s": 0.0821}
+{"id": "R-S1-DEV-0698", "hyp": "L'ABS si è attivato sul bagnato.", "latency_s": 0.1024}
+{"id": "R-S1-DEV-0699", "hyp": "Il rumore mi ha stancato.", "latency_s": 0.0663}
+{"id": "R-S1-DEV-0700", "hyp": "Ho refattorato tutto il modulo.", "latency_s": 0.096}
+{"id": "R-S1-DEV-0701", "hyp": "Il score era di 2 a 1.", "latency_s": 0.1124}
+{"id": "R-S1-DEV-0702", "hyp": "La Help Desk è chiusa la domenica.", "latency_s": 0.0872}
+{"id": "R-S1-DEV-0703", "hyp": "Il torneo ATP è iniziato.", "latency_s": 0.0935}
+{"id": "R-S1-DEV-0704", "hyp": "The trees change every week.", "latency_s": 0.0751}
+{"id": "R-S1-DEV-0705", "hyp": "I make coffee while the house is quiet.", "latency_s": 0.1058}
+{"id": "R-S1-DEV-0706", "hyp": "La macchina è una BMW.", "latency_s": 0.0791}
+{"id": "R-S1-DEV-0707", "hyp": "Il milestone è stato raggiunto ieri.", "latency_s": 0.1004}
+{"id": "R-S1-DEV-0708", "hyp": "Il Tan è nella norma.", "latency_s": 0.0636}
+{"id": "R-S1-DEV-0709", "hyp": "Mi hanno stalkerato sui social.", "latency_s": 0.0915}
+{"id": "R-S1-DEV-0710", "hyp": "Il Cpm è salito.", "latency_s": 0.081}
+{"id": "R-S1-DEV-0711", "hyp": "Ho docherizzato il servizio di posta.", "latency_s": 0.0942}
+{"id": "R-S1-DEV-0712", "hyp": "Pioveva quasi ogni giorno.", "latency_s": 0.0838}
+{"id": "R-S1-DEV-0713", "hyp": "C'era traffico in tangenziale.", "latency_s": 0.0902}
+{"id": "R-S1-DEV-0714", "hyp": "Mi ha chiesto Do You Have an umbrella?", "latency_s": 0.0863}
+{"id": "R-S1-DEV-0715", "hyp": "Il consulente ha detto It Depends.", "latency_s": 0.0903}
+{"id": "R-S1-DEV-0716", "hyp": "Ho cashato i risultati per un'ora.", "latency_s": 0.0878}
+{"id": "R-S1-DEV-0717", "hyp": "Il monitor lcd è vecchio.", "latency_s": 0.0924}
+{"id": "R-S1-DEV-0718", "hyp": "It sleep my mind, scusa.", "latency_s": 0.0949}
+{"id": "R-S1-DEV-0719", "hyp": "It takes about two hours.", "latency_s": 0.0815}
+{"id": "R-S1-DEV-0720", "hyp": "La tangenziale è chiusa per lavori.", "latency_s": 0.0944}
+{"id": "R-S1-DEV-0721", "hyp": "Il target di vendita è ambizioso.", "latency_s": 0.102}
+{"id": "R-S1-DEV-0722", "hyp": "Hanno deployato senza avvisare nessuno.", "latency_s": 0.1044}
+{"id": "R-S1-DEV-0723", "hyp": "Il format del file non è supportato.", "latency_s": 0.0983}
+{"id": "R-S1-DEV-0724", "hyp": "L'insulina è somministrata per via im.", "latency_s": 0.1008}
+{"id": "R-S1-DEV-0725", "hyp": "Il client vuole una demo.", "latency_s": 0.0805}
+{"id": "R-S1-DEV-0726", "hyp": "Il progetto è su Click Up.", "latency_s": 0.1122}
+{"id": "R-S1-DEV-0727", "hyp": "Il JSO non è valido.", "latency_s": 0.0731}
+{"id": "R-S1-DEV-0728", "hyp": "Oggi sono passato a salutarlo.", "latency_s": 0.0806}
+{"id": "R-S1-DEV-0729", "hyp": "Prepara le slides per la riunione.", "latency_s": 0.0984}
+{"id": "R-S1-DEV-0730", "hyp": "Il check out è troppo lungo.", "latency_s": 0.0788}
+{"id": "R-S1-DEV-0731", "hyp": "Il pilot project è andato bene.", "latency_s": 0.0948}
+{"id": "R-S1-DEV-0732", "hyp": "Il progetto è su Blender.", "latency_s": 0.0675}
+{"id": "R-S1-DEV-0733", "hyp": "La porta USB è occupata.", "latency_s": 0.0783}
+{"id": "R-S1-DEV-0734", "hyp": "Ho cappato il prezzo per il cliente.", "latency_s": 0.0834}
+{"id": "R-S1-DEV-0735", "hyp": "Ho cappato le spese di trasferta.", "latency_s": 0.0957}
+{"id": "R-S1-DEV-0736", "hyp": "Mi hanno spammato con offerte assurde.", "latency_s": 0.1077}
+{"id": "R-S1-DEV-0737", "hyp": "Sbirebbe più attenzione.", "latency_s": 0.0872}
+{"id": "R-S1-DEV-0738", "hyp": "Ho water markato le bozze per il cliente.", "latency_s": 0.1132}
+{"id": "R-S1-DEV-0739", "hyp": "Confronto i prezzi su idealo.", "latency_s": 0.0902}
+{"id": "R-S1-DEV-0740", "hyp": "One fold them per week.", "latency_s": 0.0774}
+{"id": "R-S1-DEV-0741", "hyp": "One second e arrivo.", "latency_s": 0.0711}
+{"id": "R-S1-DEV-0742", "hyp": "Il commercialista ha chiesto i documenti.", "latency_s": 0.0993}
+{"id": "R-S1-DEV-0743", "hyp": "Mi ha chiesto What Time Is It?", "latency_s": 0.0917}
+{"id": "R-S1-DEV-0744", "hyp": "La chiave SsH va rigenerata.", "latency_s": 0.0822}
+{"id": "R-S1-DEV-0745", "hyp": "Le cose importanti sono poche.", "latency_s": 0.0853}
+{"id": "R-S1-DEV-0746", "hyp": "La security review è obbligatoria.", "latency_s": 0.0841}
+{"id": "R-S1-DEV-0747", "hyp": "Il venditore ha detto best price for you.", "latency_s": 0.1082}
+{"id": "R-S1-DEV-0748", "hyp": "Il modello è suaging face.", "latency_s": 0.0809}
+{"id": "R-S1-DEV-0749", "hyp": "Ho cambiato ritmi e priorità.", "latency_s": 0.0852}
+{"id": "R-S1-DEV-0750", "hyp": "Pasta with olive oil and garlic.", "latency_s": 0.0874}
+{"id": "R-S1-DEV-0751", "hyp": "Il Pnl è migliorato.", "latency_s": 0.0613}
+{"id": "R-S1-DEV-0752", "hyp": "Le giornate Roll vanno richieste prima.", "latency_s": 0.0948}
+{"id": "R-S1-DEV-0753", "hyp": "Rispetto alla macchina perdo solo cinque minuti.", "latency_s": 0.1056}
+{"id": "R-S1-DEV-0754", "hyp": "Su Mastodon è tutto più tranquillo.", "latency_s": 0.1151}
+{"id": "R-S1-DEV-0755", "hyp": "La Product Market Fit non è chiara.", "latency_s": 0.1116}
+{"id": "R-S1-DEV-0756", "hyp": "Nel weekend giochiamo a Call of Duty.", "latency_s": 0.0951}
+{"id": "R-S1-DEV-0757", "hyp": "La ditta ha fatto un buon lavoro.", "latency_s": 0.0851}
+{"id": "R-S1-DEV-0758", "hyp": "La puma costa meno.", "latency_s": 0.0622}
+{"id": "R-S1-DEV-0759", "hyp": "Il sinistro è stato denunciato.", "latency_s": 0.0795}
+{"id": "R-S1-DEV-0760", "hyp": "Facciamo il P Award con i colleghi.", "latency_s": 0.0838}
+{"id": "R-S1-DEV-0761", "hyp": "La cantina è umida", "latency_s": 0.077}
+{"id": "R-S1-DEV-0762", "hyp": "Monday starts it all again.", "latency_s": 0.0956}
+{"id": "R-S1-DEV-0763", "hyp": "La Citroën ha una linea strana.", "latency_s": 0.0932}
+{"id": "R-S1-DEV-0764", "hyp": "In ufficio abbiamo tolto le bottiglie di plastica.", "latency_s": 0.1125}
+{"id": "R-S1-DEV-0765", "hyp": "Le ho scritto I am on my way.", "latency_s": 0.0966}
+{"id": "R-S1-DEV-0766", "hyp": "Il citofono non funziona.", "latency_s": 0.0795}
+{"id": "R-S1-DEV-0767", "hyp": "The market opens at seven.", "latency_s": 0.1012}
+{"id": "R-S1-DEV-0768", "hyp": "Non potevo lavorare.", "latency_s": 0.056}
+{"id": "R-S1-DEV-0769", "hyp": "Ho switchato su un altro server.", "latency_s": 0.0789}
+{"id": "R-S1-DEV-0770", "hyp": "Il volo è sua rayoneir.", "latency_s": 0.0738}
+{"id": "R-S1-DEV-0771", "hyp": "Il Vnc è lento sulla rete.", "latency_s": 0.0794}
+{"id": "R-S1-DEV-0772", "hyp": "Il team lead ha rassegnato le dimissioni.", "latency_s": 0.1142}
+{"id": "R-S1-DEV-0773", "hyp": "Il Coffee Machine è otto.", "latency_s": 0.0895}
+{"id": "R-S1-DEV-0774", "hyp": "Usiamo le caraffe.", "latency_s": 0.069}
+{"id": "R-S1-DEV-0775", "hyp": "No Worries, ci vediamo lunedì.", "latency_s": 0.0942}
+{"id": "R-S1-DEV-0776", "hyp": "That is fine with me.", "latency_s": 0.0863}
+{"id": "R-S1-DEV-0777", "hyp": "Log is supposed to give me five minutes.", "latency_s": 0.0924}
+{"id": "R-S1-DEV-0778", "hyp": "Il comando Ip è cambiato.", "latency_s": 0.0961}
+{"id": "R-S1-DEV-0779", "hyp": "Il clima cambia ogni anno.", "latency_s": 0.0789}
+{"id": "R-S1-DEV-0780", "hyp": "La finestra non chiude bene.", "latency_s": 0.074}
+{"id": "R-S1-DEV-0781", "hyp": "Lavorare serve e mi piace.", "latency_s": 0.0809}
+{"id": "R-S1-DEV-0782", "hyp": "Le ponto, la spesa e le medicine.", "latency_s": 0.0794}
+{"id": "R-S1-DEV-0783", "hyp": "I colleghi mi hanno riempito di messaggi.", "latency_s": 0.0902}
+{"id": "R-S1-DEV-0784", "hyp": "Il party di compleanno è sabato.", "latency_s": 0.085}
+{"id": "R-S1-DEV-0785", "hyp": "Misuriamo il lead time delle richieste.", "latency_s": 0.0972}
+{"id": "R-S1-DEV-0786", "hyp": "Ho bustato il post per una settimana.", "latency_s": 0.0905}
+{"id": "R-S1-DEV-0787", "hyp": "La montagna era coperta di neve.", "latency_s": 0.0849}
+{"id": "R-S1-DEV-0788", "hyp": "La giornata è lunga.", "latency_s": 0.0718}
+{"id": "R-S1-DEV-0789", "hyp": "La Search Engine cambia algoritmo.", "latency_s": 0.0942}
+{"id": "R-S1-DEV-0790", "hyp": "Mi ha detto let's walk there.", "latency_s": 0.0832}
+{"id": "R-S1-DEV-0791", "hyp": "La Cv è alto per il settore.", "latency_s": 0.0969}
+{"id": "R-S1-DEV-0792", "hyp": "L'ASL ha sospeso l'attività.", "latency_s": 0.082}
+{"id": "R-S1-DEV-0793", "hyp": "La pubblicità è troppo invasiva.", "latency_s": 0.0789}
+{"id": "R-S1-DEV-0794", "hyp": "Torno a casa più leggero.", "latency_s": 0.0684}
+{"id": "R-S1-DEV-0795", "hyp": "Il vasetto è quasi finito.", "latency_s": 0.0776}
+{"id": "R-S1-DEV-0796", "hyp": "The rest of the day is flexible.", "latency_s": 0.1014}
+{"id": "R-S1-DEV-0797", "hyp": "Sooner or later arriverà la risposta.", "latency_s": 0.1119}
+{"id": "R-S1-DEV-0798", "hyp": "Sempre un certificato per la pratica.", "latency_s": 0.0783}
+{"id": "R-S1-DEV-0799", "hyp": "L'OPE è cresciuto con il cloud", "latency_s": 0.0946}
+{"id": "R-S1-DEV-0800", "hyp": "Il bus è in ritardo.", "latency_s": 0.0793}
+{"id": "R-S1-DEV-0801", "hyp": "Le luci sono Philips U.", "latency_s": 0.0869}
+{"id": "R-S1-DEV-0802", "hyp": "Il call center risponde in fretta.", "latency_s": 0.095}
+{"id": "R-S1-DEV-0803", "hyp": "Il centro assistenza è lontano.", "latency_s": 0.0792}
+{"id": "R-S1-DEV-0804", "hyp": "Chiedo a Siri di mettere la sveglia.", "latency_s": 0.0805}
+{"id": "R-S1-DEV-0805", "hyp": "Il sistema TPMS segnala una gomma sgonfia.", "latency_s": 0.1365}
+{"id": "R-S1-DEV-0806", "hyp": "La raccomandata è di poste italiane.", "latency_s": 0.0822}
+{"id": "R-S1-DEV-0807", "hyp": "Il firewall blocca la connessione.", "latency_s": 0.1}
+{"id": "R-S1-DEV-0808", "hyp": "La pipeline etl gira di notte.", "latency_s": 0.0869}
+{"id": "R-S1-DEV-0809", "hyp": "Il Key Deliverable è quasi pronto.", "latency_s": 0.1215}
+{"id": "R-S1-DEV-0810", "hyp": "Il mio iPad è comodo per leggere.", "latency_s": 0.0938}
+{"id": "R-S1-DEV-0811", "hyp": "Non solo parole.", "latency_s": 0.0718}
+{"id": "R-S1-DEV-0812", "hyp": "La gente del quartiere si saluta.", "latency_s": 0.0953}
+{"id": "R-S1-DEV-0813", "hyp": "Il nuovo E Rp entra in produzione.", "latency_s": 0.0978}
+{"id": "R-S1-DEV-0814", "hyp": "Lip e a scaglioni.", "latency_s": 0.0864}
+{"id": "R-S1-DEV-0815", "hyp": "Accrossato dalla sinistra", "latency_s": 0.0825}
+{"id": "R-S1-DEV-0816", "hyp": "Ho linkato la pagina del documento.", "latency_s": 0.0975}
+{"id": "R-S1-DEV-0817", "hyp": "L'S DK è alla versione nuova.", "latency_s": 0.0853}
+{"id": "R-S1-DEV-0818", "hyp": "Il gate number è cambiato.", "latency_s": 0.0914}
+{"id": "R-S1-DEV-0819", "hyp": "La License Agreement va firmata.", "latency_s": 0.0946}
+{"id": "R-S1-DEV-0820", "hyp": "The old one stopped working.", "latency_s": 0.0836}
+{"id": "R-S1-DEV-0821", "hyp": "Il giudice ha chiesto any objections.", "latency_s": 0.0876}
+{"id": "R-S1-DEV-0822", "hyp": "I need to buy a new cable.", "latency_s": 0.0765}
+{"id": "R-S1-DEV-0823", "hyp": "Mi ha detto I Know a Good Spot.", "latency_s": 0.0975}
+{"id": "R-S1-DEV-0824", "hyp": "Il caffè lo facciamo con la moca.", "latency_s": 0.0755}
+{"id": "R-S1-DEV-0825", "hyp": "La certificazione ISO sempre per il bando.", "latency_s": 0.1231}
+{"id": "R-S1-DEV-0826", "hyp": "Ha postato le foto della gita.", "latency_s": 0.0765}
+{"id": "R-S1-DEV-0827", "hyp": "Lo script gira ogni notte.", "latency_s": 0.1081}
+{"id": "R-S1-DEV-0828", "hyp": "Cammino per ore senza stancarmi.", "latency_s": 0.1041}
+{"id": "R-S1-DEV-0829", "hyp": "L'HCM è integrato con le paghe.", "latency_s": 0.1014}
+{"id": "R-S1-DEV-0830", "hyp": "Lo out è più sicuro della password.", "latency_s": 0.1186}
+{"id": "R-S1-DEV-0831", "hyp": "Good neighbors are hard to find.", "latency_s": 0.1063}
+{"id": "R-S1-DEV-0832", "hyp": "Lo screen reader legge bene i testi.", "latency_s": 0.0955}
+{"id": "R-S1-DEV-0833", "hyp": "Il tablet è un surface.", "latency_s": 0.0777}
+{"id": "R-S1-DEV-0834", "hyp": "La domenica sento il pianoforte attraverso il muro.", "latency_s": 0.0987}
+{"id": "R-S1-DEV-0835", "hyp": "Ho pushato la modifica sul ramo.", "latency_s": 0.0941}
+{"id": "R-S1-DEV-0836", "hyp": "Il TCO è più basso del previsto.", "latency_s": 0.1057}
+{"id": "R-S1-DEV-0837", "hyp": "La regression test suite è lenta.", "latency_s": 0.0968}
+{"id": "R-S1-DEV-0838", "hyp": "La Search Bar non trova nulla.", "latency_s": 0.0838}
+{"id": "R-S1-DEV-0839", "hyp": "Hanno caccato la password in pochi minuti.", "latency_s": 0.0884}
+{"id": "R-S1-DEV-0840", "hyp": "La lavatrice gira mentre cucino.", "latency_s": 0.0913}
+{"id": "R-S1-DEV-0841", "hyp": "La farmacia di turno è in centro.", "latency_s": 0.0964}
+{"id": "R-S1-DEV-0842", "hyp": "La memory deck è stata trovata.", "latency_s": 0.0993}
+{"id": "R-S1-DEV-0843", "hyp": "After Dinner We read.", "latency_s": 0.0951}
+{"id": "R-S1-DEV-0844", "hyp": "Ho zoomato la foto per leggere il testo.", "latency_s": 0.1051}
+{"id": "R-S1-DEV-0845", "hyp": "Il disco NVme è velocissimo.", "latency_s": 0.1001}
+{"id": "R-S1-DEV-0846", "hyp": "La spedizione è con BHT.", "latency_s": 0.074}
+{"id": "R-S1-DEV-0847", "hyp": "Hanno emergiato le due squadre.", "latency_s": 0.0967}
+{"id": "R-S1-DEV-0848", "hyp": "We often leave the car at home.", "latency_s": 0.0942}
+{"id": "R-S1-DEV-0849", "hyp": "Il contract scade a dicembre.", "latency_s": 0.0956}
+{"id": "R-S1-DEV-0850", "hyp": "Ho l'abbonamento Spotify Premium.", "latency_s": 0.086}
+{"id": "R-S1-DEV-0851", "hyp": "Il team ha risposto We Are on It.", "latency_s": 0.1055}
+{"id": "R-S1-DEV-0852", "hyp": "Mi sono loggato con le credenziali vecchie.", "latency_s": 0.0886}
+{"id": "R-S1-DEV-0853", "hyp": "Hanno printato le slide a colori.", "latency_s": 0.0777}
+{"id": "R-S1-DEV-0854", "hyp": "I piccoli gesti contano.", "latency_s": 0.0616}
+{"id": "R-S1-DEV-0855", "hyp": "Il lead generation funziona bene.", "latency_s": 0.0882}
+{"id": "R-S1-DEV-0856", "hyp": "L'allenatore ha gridato Kee the pressure.", "latency_s": 0.1182}
+{"id": "R-S1-DEV-0857", "hyp": "Il portatile si frizza con troppe tab.", "latency_s": 0.1407}
+{"id": "R-S1-DEV-0858", "hyp": "La parete va ridipinta.", "latency_s": 0.083}
+{"id": "R-S1-DEV-0859", "hyp": "Le vendite hanno risposto Deal Is Closed.", "latency_s": 0.0942}
+{"id": "R-S1-DEV-0860", "hyp": "Ho linkato il foglio condiviso", "latency_s": 0.0976}
+{"id": "R-S1-DEV-0861", "hyp": "I giochi sono su Epic.", "latency_s": 0.0651}
+{"id": "R-S1-DEV-0862", "hyp": "We need a plan there.", "latency_s": 0.073}
+{"id": "R-S1-DEV-0863", "hyp": "La Tesla fa poco come muore.", "latency_s": 0.0813}
+{"id": "R-S1-DEV-0864", "hyp": "The City Hams far away.", "latency_s": 0.0896}
+{"id": "R-S1-DEV-0865", "hyp": "I could not agree more con that.", "latency_s": 0.09}
+{"id": "R-S1-DEV-0866", "hyp": "Fingers crossed per il colloquio", "latency_s": 0.1035}
+{"id": "R-S1-DEV-0867", "hyp": "A bench alpha is perfect.", "latency_s": 0.1021}
+{"id": "R-S1-DEV-0868", "hyp": "Abbiamo targetizzato i clienti del Nord.", "latency_s": 0.1378}
+{"id": "R-S1-DEV-0869", "hyp": "Hanno upskillato gli operatori del call center.", "latency_s": 0.1117}
+{"id": "R-S1-DEV-0870", "hyp": "Il file è su OneDrive.", "latency_s": 0.0783}
+{"id": "R-S1-DEV-0871", "hyp": "That is my only rule.", "latency_s": 0.1054}
+{"id": "R-S1-DEV-0872", "hyp": "The same is true at home.", "latency_s": 0.0948}
+{"id": "R-S1-DEV-0873", "hyp": "Questa volta ho controllato tutto due volte.", "latency_s": 0.1186}
+{"id": "R-S1-DEV-0874", "hyp": "One day I will learn.", "latency_s": 0.0691}
+{"id": "R-S1-DEV-0875", "hyp": "The canteen food is not great.", "latency_s": 0.0884}
+{"id": "R-S1-DEV-0876", "hyp": "The office opens at nine.", "latency_s": 0.0904}
+{"id": "R-S1-DEV-0877", "hyp": "Linail chiede la documentazione.", "latency_s": 0.0863}
+{"id": "R-S1-DEV-0878", "hyp": "Il rossetto è Mak.", "latency_s": 0.0919}
+{"id": "R-S1-DEV-0879", "hyp": "Il Bic manca nel bonifico.", "latency_s": 0.0832}
+{"id": "R-S1-DEV-0880", "hyp": "La cuffia destra non si sente.", "latency_s": 0.0857}
+{"id": "R-S1-DEV-0881", "hyp": "Phil Garmin segna bene il percorso.", "latency_s": 0.1004}
+{"id": "R-S1-DEV-0882", "hyp": "La conversion rate è salita.", "latency_s": 0.1102}
+{"id": "R-S1-DEV-0883", "hyp": "We had breakfast on the balcony.", "latency_s": 0.0927}
+{"id": "R-S1-DEV-0884", "hyp": "Pago con Paypal, così è più veloce.", "latency_s": 0.1022}
+{"id": "R-S1-DEV-0885", "hyp": "Give me a call quando puoi.", "latency_s": 0.0912}
+{"id": "R-S1-DEV-0886", "hyp": "Le piccole cose", "latency_s": 0.0524}
+{"id": "R-S1-DEV-0887", "hyp": "Ho zppato i documenti e li ho mandati.", "latency_s": 0.1143}
+{"id": "R-S1-DEV-0888", "hyp": "Il sistema ECTS conta i crediti.", "latency_s": 0.1252}
+{"id": "R-S1-DEV-0889", "hyp": "L'KV test è anonimo.", "latency_s": 0.1133}
+{"id": "R-S1-DEV-0890", "hyp": "Ne ho contato un vasetto a casa.", "latency_s": 0.0755}
+{"id": "R-S1-DEV-0891", "hyp": "L'API risponde con un errore.", "latency_s": 0.0816}
+{"id": "R-S1-DEV-0892", "hyp": "Le Salmon tengono bene sul fango.", "latency_s": 0.0883}
+{"id": "R-S1-DEV-0893", "hyp": "Guardo le partite su Twitch.", "latency_s": 0.1274}
+{"id": "R-S1-DEV-0894", "hyp": "L'ids ha segnalato traffico strano.", "latency_s": 0.2242}
+{"id": "R-S1-DEV-0895", "hyp": "It started raining at noon.", "latency_s": 0.0902}
+{"id": "R-S1-DEV-0896", "hyp": "Il Knowledge Sharing aiuta tutto il gruppo.", "latency_s": 0.1274}
+{"id": "R-S1-DEV-0897", "hyp": "Una partita a carte.", "latency_s": 0.0785}
+{"id": "R-S1-DEV-0898", "hyp": "Il time out è troppo basso.", "latency_s": 0.0733}
+{"id": "R-S1-DEV-0899", "hyp": "Il server è Apache.", "latency_s": 0.0726}
+{"id": "R-S1-DEV-0900", "hyp": "La serie è su Paramount.", "latency_s": 0.073}
+{"id": "R-S1-DEV-0901", "hyp": "Ieri ho provato a spostare la riunione, ma il shared calendar non mi ha lasciato cambiare l'orario, e ho dovuto avvisare tutto il team che alla fine sia presentato lo stesso.", "latency_s": 0.7814}
+{"id": "R-S1-DEV-0902", "hyp": "La settimana prossima devo finire la presentazione entro mercoledì, perché il review meeting con il cliente è già fissato da un mese e non possiamo più spostarlo.", "latency_s": 0.4281}
+{"id": "R-S1-DEV-0903", "hyp": "Ho caricato i file sulla cartella condivisa, ma il file transfer si è interrotto tre volte e ho dovuto ricominciare da capo, con il portatile attaccato al caricabatterie.", "latency_s": 0.33}
+{"id": "R-S1-DEV-0904", "hyp": "Prima di uscire controlla che il automatic back sia attivo, altrimenti rischiamo di perdere tutte le foto del viaggio e i video che abbiamo registrato in Sicilia.", "latency_s": 0.262}
+{"id": "R-S1-DEV-0905", "hyp": "Il tecnico ha detto la stampante ha bisogno di un firmware update e che tornerà a sistemarla venerdì pomeriggio, se nel frattempo non le facciamo stampare niente.", "latency_s": 0.2821}
+{"id": "R-S1-DEV-0906", "hyp": "Abbiamo deciso di rimandare la call, perché metà del team è ancora in viaggio e senza una stable connection non si sente niente e si perde metà delle cose dette.", "latency_s": 0.2887}
+{"id": "R-S1-DEV-0907", "hyp": "Metti in carica le cuffie stanotte perché domani mattina abbiamo la video call con i colleghi di Berlino che arrivano sempre con cinque minuti di ritardo.", "latency_s": 0.2476}
+{"id": "R-S1-DEV-0908", "hyp": "Il capo ha chiesto un short summary di quello che abbiamo discusso nella riunione di ieri con il fornitore e vorrebbe averlo entro domani mattina.", "latency_s": 0.2546}
+{"id": "R-S1-DEV-0909", "hyp": "Non riesco ad aprire il documento perché mi dice che serve un access code che non ho mai ricevuto e l'assistenza continua a rispondere che me lo mandano per e-mail.", "latency_s": 0.2604}
+{"id": "R-S1-DEV-0910", "hyp": "Dopo cena, ho sistemato il pharchive e ho cancellato tutte le copie duplicate che occupavano spazio sul disco e adesso il computer è molto più veloce.", "latency_s": 0.2935}
+{"id": "R-S1-DEV-0911", "hyp": "La banca mi ha scritto che il bonifico è in pending status, e che ci vorranno almeno due giorni lavorativi, e la cosa mi preoccupa un po'.", "latency_s": 0.3293}
+{"id": "R-S1-DEV-0912", "hyp": "Se il screen sharing non funziona, proviamo a chiudere e riaprire la stanza virtuale e poi riproviamo a condividere lo schermo con calma senza fretta.", "latency_s": 0.3992}
+{"id": "R-S1-DEV-0913", "hyp": "Ho perso mezz'ora perché la keyboard shortcut che usavo di solito è cambiata dopo l'aggiornamento, e adesso non riesco più a fare copia e incolla come prima.", "latency_s": 0.3168}
+{"id": "R-S1-DEV-0914", "hyp": "Prima di partire per le vacanze, devo impostare la risposta out of office e avvisare i clienti delle date di chiusura prima che chiudano gli uffici per le feste.", "latency_s": 0.2893}
+{"id": "R-S1-DEV-0915", "hyp": "Il progetto è in ritardo, perché il design team ha cambiato idea tre volte sulle schermali, e adesso dobbiamo rifare tutto entro venerdì senza possibilità di spostare la consegna.", "latency_s": 0.3057}
+{"id": "R-S1-DEV-0916", "hyp": "Quando arrivi in ufficio, ricordati di firmare il delivery Recept per i pacchi, che il corriera lasciato alla reception e che nessuno ha ancora ritirato.", "latency_s": 0.2489}
+{"id": "R-S1-DEV-0917", "hyp": "Ho provato a prenotare il treno ma il booking system continuava a darmi errore durante il pagamento, e alla fine ho dovuto chiamare l'assistenza che mi ha risposto dopo venti minuti.", "latency_s": 0.2558}
+{"id": "R-S1-DEV-0918", "hyp": "Il consulente ci ha consigliato di fare un security audit prima di lanciare la nuova versione dell'app e di sistemare le password che usiamo tutti i giorni prima di dare accesso ai nuovi colleghi.", "latency_s": 0.2845}
+{"id": "R-S1-DEV-0919", "hyp": "Mi hanno chiesto di preparare uno shot training per i nuovi assunti che iniziano lunedì e non conoscono ancora nessuno nelle procedure di sicurezza.", "latency_s": 0.3406}
+{"id": "R-S1-DEV-0920", "hyp": "La riunione è durata due ore, perché il project scope è cambiato tre volte, e nessuno sapeva più cosa dovevamo consegnare, e alla fine abbiamo rimandato tutto la settimana dopo.", "latency_s": 0.3476}
+{"id": "R-S1-DEV-0921", "hyp": "Domani porto il portatile in assistenza perché la battery live è scesa a meno di due ore e la batteria nuova costa quasi quanto il computer, quindi sto valutando se conviene.", "latency_s": 0.2759}
+{"id": "R-S1-DEV-0922", "hyp": "Abbiamo perso tutte le modifiche, perché il sync process si è interrotto mentre salvavamo, e non avevamo nessun salvataggio automatico attivo, quindi abbiamo perso il lavoro di due giorni.", "latency_s": 0.2798}
+{"id": "R-S1-DEV-0923", "hyp": "Il cliente vuole vedere una live demo della piattaforma prima di firmare il contratto e vuole che ci sia anche il responsabile tecnico per rispondere alle domande dei suoi colleghi.", "latency_s": 0.2671}
+{"id": "R-S1-DEV-0924", "hyp": "Ho messo tutti i documenti nella shell folder così ognuno può consultarli quando vuole e non dobbiamo più mandarci i file per email come facevamo prima che aprissimo la cartella.", "latency_s": 0.3238}
+{"id": "R-S1-DEV-0925", "hyp": "Il nuovo collega ha bisogno di una temporary password per accedere al sistema gestionale e deve cambiarla entro il primo giorno di lavoro, altrimenti il sistema non lo lascia entrare.", "latency_s": 0.2931}
+{"id": "R-S1-DEV-0926", "hyp": "Dopo l'aggiornamento il telefono si scalda molto e la battery drain è diventata insoppontabile. E ho già provato a chiudere tutte le app in background ma non è cambiato niente.", "latency_s": 0.2953}
+{"id": "R-S1-DEV-0927", "hyp": "Il responsabile ha chiesto di ridurre le e-mail quotidiane e di usare la team chat solo per le urgenze e di scrivere solo quando si è davvero una risposta.", "latency_s": 0.2962}
+{"id": "R-S1-DEV-0928", "hyp": "Mi raccomando controlla la spam folder perché alcune conferme finiscamente lì e non te ne accorgi finché non è troppo tardi per recuperarle.", "latency_s": 0.3277}
+{"id": "R-S1-DEV-0929", "hyp": "Abbiamo prenotato la sala grande perché il video progetto della piccola non funziona da settimane e il tecnico dice che non ci sono i pezzi di ricambio prima della fine del mese.", "latency_s": 0.6066}
+{"id": "R-S1-DEV-0930", "hyp": "Il preventivo era troppo alto, quindi ho chiesto al fornitore un detailed quot con tutte le voti separate ed indicare anche i tempi di consegna, così possiamo confrontarlo con l'altro preventivo.", "latency_s": 0.4063}
+{"id": "R-S1-DEV-0931", "hyp": "Il cliente ha detto the timeline is too tight e ha chiesto di spostare la consegna a fine mese e di avvisare anche il fornitore che lavora con noi.", "latency_s": 0.3208}
+{"id": "R-S1-DEV-0932", "hyp": "Secondo me, we should wait prima di prendere una decisione, perché i dati non sono ancora completi e rischiamo di prendere la decisione sbagliata, come è già successo l'anno scorso.", "latency_s": 0.3016}
+{"id": "R-S1-DEV-0933", "hyp": "Ieri sera hai tried to log in tre volte, ma il sistema continuava a bloccarmi fuori e alla fine ho dovuto cambiare la password perché mi bloccava anche il telefono.", "latency_s": 0.3046}
+{"id": "R-S1-DEV-0934", "hyp": "Il manager ha scritto che Nobody Is Available venerdì, quindi rimandiamo la presentazione lunedì e prepariamo la nuova versione per la settimana dopo senza fissare altre riunioni.", "latency_s": 0.3383}
+{"id": "R-S1-DEV-0935", "hyp": "Let me check the numbers e poi ti dico se il budget basta per assumere un'altra persona. E se non basta, chiediamo di rimandare l'assunzione al prossimo trimestre.", "latency_s": 0.2777}
+{"id": "R-S1-DEV-0936", "hyp": "Durante la call we lost the connection 2 volte e alla fine abbiamo deciso sentirci domani e il cliente si è accappiato perché non sentiva le nostre risposte.", "latency_s": 0.2794}
+{"id": "R-S1-DEV-0937", "hyp": "Mia sorella ha detto I Will Bring the Cake, quindi noi dobbiamo solo pensare alle bevande. E lei arriva verso le quattro del pomeriggio, così abbiamo tempo di preparare tutto.", "latency_s": 0.3147}
+{"id": "R-S1-DEV-0938", "hyp": "Il team di sviluppo ha risposto It works on my machine e ovviamente non ci ha aiutato per niente e ci ha detto di provare a riavviare il computer come se fosse la prima volta.", "latency_s": 0.2846}
+{"id": "R-S1-DEV-0939", "hyp": "To be honest, non ho capito bene cosa ho chiesto il cliente durante l'ultima riunione, e vorrei rileggere gli appun di rispondere perché non voglio fare figuracce.", "latency_s": 0.2631}
+{"id": "R-S1-DEV-0940", "hyp": "Il capo continua a ripetere We need to move faster, ma non ha ancora approvato nessuna assunzione, e il team è già stanco di sentire sempre la stessa frase.", "latency_s": 0.2457}
+{"id": "R-S1-DEV-0941", "hyp": "I forgot to attach the file, quindi ho dovuto mandare una seconda mail con tutte le scuse, e il cliente ha risposto che non aveva ricevuto niente nemmeno la prima volta.", "latency_s": 0.2639}
+{"id": "R-S1-DEV-0942", "hyp": "Abbiamo aspettato mezz'ora e poi il tecnico ci ha detto The server is down, senza darci altre spiegazioni, e ci ha chiesto di aspettare almeno un'ora, senza però indicarci un tempo preciso.", "latency_s": 0.3101}
+{"id": "R-S1-DEV-0943", "hyp": "Can you send it again? Perché la mia casella ha cancellato il messaggio senza motivo e controlla anche la cartella degli inviati, perché magari mi è partita, ma non è arrivata.", "latency_s": 0.2861}
+{"id": "R-S1-DEV-0944", "hyp": "Il professore ha detto This is not the final version. Quindi dobbiamo rifare tutta la parte sperimentale, e ci ha chiesto di ripetere gli esperimenti da capo, con lo stesso metodo.", "latency_s": 0.3014}
+{"id": "R-S1-DEV-0945", "hyp": "i Book the Flight per lunedì mattina, così arrivo in tempo per la riunione con il fornitore, e ho preso il treno per tornare la sera stessa.", "latency_s": 0.2616}
+{"id": "R-S1-DEV-0946", "hyp": "Il collega ha commentato That Makes No Sense e ha chiesto di rivedere il piano prima di procedere e di organizzare una call per chiarire prima di andare avanti.", "latency_s": 0.252}
+{"id": "R-S1-DEV-0947", "hyp": "Ieri sono passato dal mercato a prendere la frutta e ho incontrato mio cugino, che non vedevo da almeno tre anni, e ci siamo fermati a bere qualcosa insieme.", "latency_s": 0.2384}
+{"id": "R-S1-DEV-0948", "hyp": "La macchina fa uno strano rumore quando freno, quindi domani la porto dal meccanico prima di partire per il mare, perché non voglio rischiare di rimanere bloccato in autostrada.", "latency_s": 0.2532}
+{"id": "R-S1-DEV-0949", "hyp": "Abbiamo passato tutta la domenica a sistemare il giardino, e alla fine eravamo così stanchi che abbiamo attenato la pizza e abbiamo mangiato in terrazza guardando il tramonto.", "latency_s": 0.2345}
+{"id": "R-S1-DEV-0950", "hyp": "Il medico mi ha consigliato di camminare mezz'ora al giorno e di evitare il caffè dopo le cinque del pomeriggio e di dormire almeno sette or notte.", "latency_s": 0.2255}
+{"id": "R-S1-DEV-0951", "hyp": "La nonna ha preparato il ragù la mattina presto, e per pranzo c'era già un profumo incredibile in tutta la casa, e mio padre diceva che era il segreto di famiglia.", "latency_s": 0.2523}
+{"id": "R-S1-DEV-0952", "hyp": "Mi sono acconto soldazione di aver lasciato le chiavi di casa sul tavolo della cucina, e ho dovuto chiamare mio fratello per farmene contare.", "latency_s": 0.2201}
+{"id": "R-S1-DEV-0953", "hyp": "Il vicino di sopra ha iniziato a fare i lavori alle sette e mezza. E non sono più riuscito a dormire. E alla fine mi sono alzato e sono andato a fare una passeggiata.", "latency_s": 0.2531}
+{"id": "R-S1-DEV-0954", "hyp": "Quest'anno vorrei iscrivermi a un corso di fotografia serale perché non ho mai imparato a usare la macchina come si deve, e magari trovare qualcuno con cui uscire a scattare il sabato.", "latency_s": 0.272}
+{"id": "R-S1-DEV-0955", "hyp": "On Saturday morning I usually go to the market with my brother, and we buy enough vegetables for the whole week, and we always stop for coffee at the same small bar near the bridge.", "latency_s": 0.3476}
+{"id": "R-S1-DEV-0956", "hyp": "The train was late again, so I missed the beginning of the meeting and had to ask a colleague to take notes, so I had to watch the recording later and I still missed half of the slides.", "latency_s": 0.3762}
+{"id": "R-S1-DEV-0957", "hyp": "I've been trying to fix the printer for two hours and I still cannot understand why it refuses to connect, because the cable is fine and the drivers are already up to date.", "latency_s": 0.3075}
+{"id": "R-S1-DEV-0958", "hyp": "She told me that the restaurant near the station is much better than the one we tried last month. So we're going back there on Friday with the whole family.", "latency_s": 0.3306}
+{"id": "R-S1-DEV-0959", "hyp": "We spent the afternoon cleaning the garage, and found a box of old photographs that I had completely forgotten, and we spent the rest of the evening looking at them and laughing.", "latency_s": 0.389}
+{"id": "R-S1-DEV-0960", "hyp": "The weather was so bad that we decided to stay home and watch a film instead of going out for dinner, and we fell asleep on the sofa before the film was even halfway through.", "latency_s": 0.361}
