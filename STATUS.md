@@ -35,10 +35,17 @@ scorer re-scores MOTH-50 from its own hypotheses and reproduces the published
 numbers exactly. Forced-Italian Whisper/Canary translate English-only clips.
 Canary needed an ephemeral `--with librosa` overlay (no lockfile change).
 
-**Remaining:** commit, history purge of `data/manifests/cs-fleurs-read.jsonl`
-(owner approved the force-push 2026-12-08; validated in a scratch clone: 0 blobs
-remain, tag repoints), force-push `main` + tag, verify the blob is gone, then the
-arXiv submission (author/venue confirmation in `paper/README.md`).
+**History purge done (2026-12-08).** `data/manifests/cs-fleurs-read.jsonl` was
+removed from every branch and tag; `main` and `v0.9.8-e023-r1` were
+force-pushed (leases pinned to the old SHAs) and verified from a fresh clone
+(0 references, identical tree, repo public, Release intact). Pre-rewrite backup
+bundle: session scratch `moth50-backup/moth-50-pre-purge.bundle` (it still
+contains the old history; delete it when no longer needed).
+
+**Open, owner action:** GitHub still serves the old blob
+`20f88341fba86350fd03c355a25903c7503a1d75` and the pre-rewrite commits by SHA
+until it garbage-collects them; ask GitHub Support for a server-side gc (D38).
+Then the arXiv submission (author/venue confirmation in `paper/README.md`).
 
 - **Remote:** `semantique-team/moth-50`, branch `main`
 - **Current product (D27, 2026-11-23; D37 repackaging done 2026-11-26):

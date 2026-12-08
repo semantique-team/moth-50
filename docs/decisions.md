@@ -893,6 +893,20 @@ model card, README and paper say so.
 - The rewrite was backed up as a git bundle before the force-push; the
   annotated release tag is re-pointed to the rewritten release commit and the
   GitHub Release is kept.
+- **Done 2026-12-08.** `main` (`b3922ae` → `cfbb03e`) and the tag
+  `v0.9.8-e023-r1` (`d22e011` → `cf743fe`) were force-pushed with a lease pinned
+  to the old SHAs. Only `main` and the tag changed; the review/docs branches did
+  not contain the file. Verified from a fresh clone of the public repo: 0
+  references to the manifest in any ref, tree identical to the pre-rewrite
+  tip, tag still annotated, repo still public, Release intact. The Hugging Face
+  model and dataset repos never held the file.
+- **Residual (owner action).** GitHub keeps unreachable objects fetchable by
+  SHA until it garbage-collects them. The old blob
+  `20f88341fba86350fd03c355a25903c7503a1d75` and the pre-rewrite commits (for
+  example `2836a1e`, `b3922ae`) were still served by the API after the push. A
+  full purge needs a GitHub Support request for a server-side gc of this
+  repository; it cannot be done from the CLI. Any pre-2026-12-08 clone or
+  fork also still holds the file.
 
 ## D39 — Paper and citation (2026-12-08)
 
