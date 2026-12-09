@@ -42,10 +42,12 @@ force-pushed (leases pinned to the old SHAs) and verified from a fresh clone
 bundle: session scratch `moth50-backup/moth-50-pre-purge.bundle` (it still
 contains the old history; delete it when no longer needed).
 
-**Open, owner action:** GitHub still serves the old blob
+**Residual (optional):** GitHub still serves the old blob
 `20f88341fba86350fd03c355a25903c7503a1d75` and the pre-rewrite commits by SHA
-until it garbage-collects them; ask GitHub Support for a server-side gc (D38).
-Then the arXiv submission (author/venue confirmation in `paper/README.md`).
+until it garbage-collects them. GitHub Support only assists with sensitive
+data and may decline; the exposure is low (D38). **Next external step:** the
+arXiv submission; `paper/ARXIV.md` has the bundle command, form fields and the
+owner decisions (authors, categories, licence, endorsement).
 
 - **Remote:** `semantique-team/moth-50`, branch `main`
 - **Current product (D27, 2026-11-23; D37 repackaging done 2026-11-26):

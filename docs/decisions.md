@@ -900,13 +900,16 @@ model card, README and paper say so.
   references to the manifest in any ref, tree identical to the pre-rewrite
   tip, tag still annotated, repo still public, Release intact. The Hugging Face
   model and dataset repos never held the file.
-- **Residual (owner action).** GitHub keeps unreachable objects fetchable by
-  SHA until it garbage-collects them. The old blob
+- **Residual.** GitHub keeps unreachable objects fetchable by SHA until it
+  garbage-collects them. The old blob
   `20f88341fba86350fd03c355a25903c7503a1d75` and the pre-rewrite commits (for
-  example `2836a1e`, `b3922ae`) were still served by the API after the push. A
-  full purge needs a GitHub Support request for a server-side gc of this
-  repository; it cannot be done from the CLI. Any pre-2026-12-08 clone or
-  fork also still holds the file.
+  example `2836a1e`, `b3922ae`) were still served by the API after the push, and
+  any pre-2026-12-08 clone still holds the file (no forks exist). GitHub's
+  guidance is that Support only assists with removing *sensitive* data (secrets,
+  personal data, and intellectual property that cannot be rotated) and will not
+  remove non-sensitive data, so an optional Support request may be declined.
+  The exposure is low: 176 transcripts of a dataset that is public at its
+  source, attributed and labelled CC-BY-NC-4.0 in this repository.
 
 ## D39 — Paper and citation (2026-12-08)
 

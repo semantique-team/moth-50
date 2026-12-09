@@ -77,6 +77,9 @@ still builds.
 
 ## Before submitting to arXiv
 
+The bundle, the form fields and the owner decisions are in [`ARXIV.md`](ARXIV.md);
+`python paper/make_arxiv_bundle.py` builds and self-checks the archive.
+
 1. Confirm the author names and affiliation in `main.tex`.
 2. Choose the primary category (`cs.CL` or `cs.SD` are the natural choices) and
    the arXiv licence.
