@@ -1,7 +1,7 @@
 MOTH-50 — third-party notices
 
 The evaluation code in vendor/moth-stt/ is copied from:
-  https://github.com/semantique-team/moth-stt
+  https://github.com/semantique-team/moth-20 (formerly moth-stt)
   commit f3ecd1b0f4f0c5c044fa637e5fb5dd8a0c798d97
   Apache License 2.0 (see LICENSE)
 
@@ -10,9 +10,9 @@ The recorded dataset used by this project is:
   audio and transcripts CC BY 4.0
   https://huggingface.co/datasets/semantique-team/moth-cs
 
-The Moth model and paper are:
-  https://huggingface.co/semantique-team/moth-stt
-  https://github.com/semantique-team/moth-stt
+The Moth-20 model and paper are:
+  https://huggingface.co/semantique-team/moth-20
+  https://github.com/semantique-team/moth-20
 
 The MOTH-50 paper is:
   paper/main.pdf (LaTeX source in paper/)

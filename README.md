@@ -55,7 +55,7 @@ top-k 10, LM weight 0.55, token bonus 2.7.
 | FLEURS-EN test (filtered) | 525 | **28.20 %** | — | report-only, read once |
 | CS-FLEURS-READ IT–EN | 176 | **34.81 %** [32.89–36.81] | — | external, one speaker, read once; **CC-BY-NC-4.0, test-only, not redistributed** |
 
-On the same repeated T-600, Moth-20 (`moth-stt` 0.8.1) scores 24.08 / 55.23, with FLEURS-IT
+On the same repeated T-600, Moth-20 (`0.8.1`, formerly `moth-stt`) scores 24.08 / 55.23, with FLEURS-IT
 20.16 and FLEURS-EN 49.81. T-600 is a **comparability guard, not an untouched test**; S3 was
 never trained but has been evaluated repeatedly. FLEURS and CS-FLEURS were read once,
 report-only, and never used to select anything. Full precision, paired CIs, per-speaker rows
@@ -244,6 +244,5 @@ Published at <https://huggingface.co/semantique-team/moth-50>, with the live dem
 and the model card.
 
 `MOTH-50` is the model and display name; `moth-50` is the repository and package path. The
-previous model, Moth-20, is the archived [`moth-stt`](https://github.com/semantique-team/moth-stt)
-0.8.1; its repository name is deliberately unchanged because it is published, archived and
-cited.
+previous model, Moth-20, is [`moth-20`](https://github.com/semantique-team/moth-20)
+0.8.1 (renamed from `moth-stt` on 2026-12-21; its model weights and release record are unchanged).

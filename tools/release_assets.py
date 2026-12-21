@@ -25,9 +25,9 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 
-#: Hugging Face revision of the published ``semantique-team/moth-stt`` 0.8.1 release.
+#: Hugging Face revision of the published ``semantique-team/moth-20`` 0.8.1 release (formerly ``moth-stt``).
 MOTH_081_REVISION = "1257327e3622f3ac6c5653a32f87b793049c36b7"
-MOTH_081_URL = f"https://huggingface.co/semantique-team/moth-stt/resolve/{MOTH_081_REVISION}"
+MOTH_081_URL = f"https://huggingface.co/semantique-team/moth-20/resolve/{MOTH_081_REVISION}"
 MOTH_081_DIR = REPO / "data/raw/moth-0.8.1"
 
 #: ``snakers4/silero-vad`` commit ``add v6.2 model``: its ``silero_vad.onnx`` is the

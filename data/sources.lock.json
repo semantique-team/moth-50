@@ -109,8 +109,8 @@
     {
       "id": "moth-0.8.1-lm-a3",
       "role": "decoder LM shipped in every MOTH-50 release and used by every gate readout",
-      "version": "Moth 0.8.1 (E-031 A3, terms x3)",
-      "url": "https://huggingface.co/semantique-team/moth-stt",
+      "version": "Moth-20 0.8.1 (E-031 A3, terms x3)",
+      "url": "https://huggingface.co/semantique-team/moth-20",
       "revision": "1257327e3622f3ac6c5653a32f87b793049c36b7",
       "file": "lm_bpe3.bin",
       "bytes": 5381992,
@@ -122,8 +122,8 @@
     {
       "id": "moth-0.8.1-model",
       "role": "reference acoustic graph for the S1-dev no-regression readout; never shipped by MOTH-50",
-      "version": "Moth 0.8.1 INT8",
-      "url": "https://huggingface.co/semantique-team/moth-stt",
+      "version": "Moth-20 0.8.1 INT8",
+      "url": "https://huggingface.co/semantique-team/moth-20",
       "revision": "1257327e3622f3ac6c5653a32f87b793049c36b7",
       "file": "model.int8.onnx",
       "bytes": 11910677,
